@@ -3,11 +3,14 @@
 # =============================================================
 
 import os
+import argparse
 import json
 import random
 import socket
 import time
 from typing import Dict, Any
+
+from rl.inference import RLMoveSelector
 
 HOST = "127.0.0.1"
 PORT = 50555
@@ -56,15 +59,66 @@ def render_json_board(state):
     print("===================")
 
 
+def parse_args():
+    parser = argparse.ArgumentParser(description="Chinese Checkers network player")
+    parser.add_argument("--name", default=None)
+    parser.add_argument(
+        "--agent",
+        choices=["ppo", "random", "human"],
+        default="ppo",
+        help="ppo uses the trained masked policy with random fallback; random preserves a simple baseline.",
+    )
+    parser.add_argument("--checkpoint-dir", default=None)
+    parser.add_argument("--checkpoint-path", default=None)
+    parser.add_argument("--deterministic", action="store_true")
+    parser.add_argument("--no-random-fallback", action="store_true")
+    parser.add_argument("--auto-start", action="store_true")
+    parser.add_argument("--move-delay", type=float, default=0.0)
+    parser.add_argument("--seed", type=int, default=7)
+    return parser.parse_args()
+
+
+def select_human_move(legal_moves):
+    print("Legal moves:")
+    for pin_id, moves in legal_moves.items():
+        if moves:
+            print(f"  pin {pin_id}: {moves}")
+    while True:
+        raw = input("Enter move as pin_id,to_index: ").strip()
+        try:
+            pin_id_raw, to_index_raw = raw.split(",", 1)
+            pin_id = int(pin_id_raw)
+            to_index = int(to_index_raw)
+        except ValueError:
+            print("Use format pin_id,to_index, for example 2,66")
+            continue
+        if to_index in [int(x) for x in legal_moves.get(str(pin_id), legal_moves.get(pin_id, []))]:
+            return pin_id, to_index
+        print("That move is not legal.")
+
+
+def select_random_move(legal_moves, rng):
+    movable = [(pid, moves) for pid, moves in legal_moves.items() if moves]
+    if not movable:
+        raise ValueError("No legal moves available")
+    pid, moves = rng.choice(movable)
+    return int(pid), int(rng.choice(moves))
+
+
 # =============================================================
 # Main client loop
 # =============================================================
 def main():
+    args = parse_args()
+    rng = random.Random(args.seed)
+    selector = None
     timeoutnotice_move = -1
     print("==== Player ====")
-    name = input("Enter name: ").strip()
+    name = args.name or input("Enter name: ").strip()
     if not name:
         return
+    if "random" in name.lower():
+        args.agent = "random"
 
     # JOIN GAME
     r = rpc({"op": "join", "player_name": name})
@@ -86,7 +140,8 @@ def main():
         print("Waiting for players...")
         time.sleep(0.5)
 
-    input("Press ENTER to send START...")
+    if not args.auto_start:
+        input("Press ENTER to send START...")
     rpc({"op": "start", "game_id": game_id, "player_id": player_id})
     print("Sent START")
 
@@ -98,6 +153,20 @@ def main():
         time.sleep(0.5)
 
     print("=== GAME STARTED ===\n")
+    if args.agent == "ppo":
+        selector = RLMoveSelector(
+            checkpoint_dir=args.checkpoint_dir,
+            checkpoint_path=args.checkpoint_path,
+            deterministic=args.deterministic,
+            allow_random_fallback=not args.no_random_fallback,
+            seed=args.seed,
+        )
+        print(
+            "Agent mode: PPO "
+            f"({'checkpoint' if selector.using_trained_policy else 'random fallback'})"
+        )
+    else:
+        print(f"Agent mode: {args.agent}")
 
     last_move_seen = 0
 
@@ -147,7 +216,7 @@ def main():
             last_move_seen = state["move_count"]
 
         
-        # If it's our turn, choose a random move
+        # If it's our turn, choose a move
         if state.get("current_turn_colour") == colour and state["status"] == "PLAYING":
             print("\nMy turn")
             '''------------PLAYING LOGIC-----------'''
@@ -174,12 +243,21 @@ def main():
                 time.sleep(0.5)
                 continue
 
-            pid, moves = random.choice(movable)
-            to_index = random.choice(moves)
+            try:
+                if args.agent == "ppo":
+                    pid, to_index = selector.select_from_state(state, colour, legal_moves)
+                elif args.agent == "human":
+                    pid, to_index = select_human_move(legal_moves)
+                else:
+                    pid, to_index = select_random_move(legal_moves, rng)
+            except Exception as exc:
+                print("Could not select move:", exc)
+                time.sleep(0.5)
+                continue
 
-            delay = random.randint(1, 12)
-            print("Randomized delay:", delay)
-            time.sleep(delay)
+            if args.move_delay > 0:
+                print("Move delay:", args.move_delay)
+                time.sleep(args.move_delay)
             '''-----------------PLAYING LOGIC----------------'''
 
             mv = rpc({

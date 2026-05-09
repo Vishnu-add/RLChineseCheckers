@@ -1,0 +1,316 @@
+"""RL-friendly wrappers around the existing Chinese Checkers game objects."""
+
+from __future__ import annotations
+
+import contextlib
+import io
+import random
+from typing import Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
+
+import numpy as np
+
+from checkers_board import HexBoard
+from checkers_pins import Pin
+
+from .action_space import ChineseCheckersActionSpace
+
+
+COLOUR_ORDER = ["red", "lawn green", "yellow", "blue", "gray0", "purple"]
+
+
+def make_quiet_board() -> HexBoard:
+    """Create a board without letting debug prints pollute training logs."""
+    with contextlib.redirect_stdout(io.StringIO()):
+        return HexBoard(R=4, hole_radius=16, spacing=34)
+
+
+class ChineseCheckersStateEncoder:
+    """
+    Encodes the current board into a vector observation for a shared policy.
+
+    The representation is from the active player's point of view:
+      - own pins
+      - all opponent pins
+      - empty cells
+      - own starting triangle
+      - target triangle
+      - current-player colour one-hot
+      - normalized move count
+    """
+
+    feature_planes = 5
+
+    def __init__(self, board: Optional[HexBoard] = None, max_steps: int = 500):
+        self.board = board if board is not None else make_quiet_board()
+        self.max_steps = max(1, int(max_steps))
+        self.board_size = len(self.board.cells)
+        self.observation_dim = self.board_size * self.feature_planes + len(COLOUR_ORDER) + 1
+
+    def _entry_to_index(self, entry) -> int:
+        if hasattr(entry, "axialindex"):
+            return int(entry.axialindex)
+        return int(entry)
+
+    def _indices(self, entries: Iterable) -> List[int]:
+        return [self._entry_to_index(entry) for entry in entries]
+
+    def encode(
+        self,
+        pins_by_colour: Mapping[str, Iterable],
+        current_colour: str,
+        move_count: int = 0,
+    ) -> np.ndarray:
+        """Return a float32 observation vector for the supplied public state."""
+        obs = np.zeros(self.observation_dim, dtype=np.float32)
+        board_size = self.board_size
+
+        indexed = {
+            colour: self._indices(entries)
+            for colour, entries in (pins_by_colour or {}).items()
+        }
+        own = set(indexed.get(current_colour, []))
+        occupied = {
+            idx
+            for indices in indexed.values()
+            for idx in indices
+            if 0 <= idx < board_size
+        }
+        opponents = occupied - own
+
+        def set_plane(plane: int, indices: Iterable[int], value: float = 1.0):
+            offset = plane * board_size
+            for idx in indices:
+                if 0 <= idx < board_size:
+                    obs[offset + idx] = value
+
+        set_plane(0, own)
+        set_plane(1, opponents)
+        set_plane(2, (idx for idx in range(board_size) if idx not in occupied))
+        set_plane(3, self.board.axial_of_colour(current_colour))
+        target_colour = self.board.colour_opposites.get(current_colour)
+        if target_colour:
+            set_plane(4, self.board.axial_of_colour(target_colour))
+
+        colour_offset = board_size * self.feature_planes
+        if current_colour in COLOUR_ORDER:
+            obs[colour_offset + COLOUR_ORDER.index(current_colour)] = 1.0
+        obs[-1] = min(float(move_count) / float(self.max_steps), 1.0)
+        return obs
+
+
+class RLChineseCheckersEnv:
+    """
+    Self-play environment using the existing board, pins, and move generator.
+
+    This is intentionally not a full rewrite into Gym/PettingZoo. It provides
+    the small interface the PPO trainer needs while keeping current game logic
+    untouched: reset(), step(action), get_valid_actions(), get_observation().
+    """
+
+    def __init__(
+        self,
+        colours: Sequence[str] = ("red", "blue"),
+        max_steps: int = 500,
+        win_reward: float = 1.0,
+        illegal_reward: float = -1.0,
+        step_penalty: float = 0.005,
+        seed: Optional[int] = None,
+    ):
+        if len(colours) < 2:
+            raise ValueError("RL self-play requires at least two colours")
+        self.colours = tuple(colours)
+        self.max_steps = int(max_steps)
+        self.win_reward = float(win_reward)
+        self.illegal_reward = float(illegal_reward)
+        self.step_penalty = float(step_penalty)
+        self.rng = random.Random(seed)
+
+        self.board: HexBoard = make_quiet_board()
+        self.encoder = ChineseCheckersStateEncoder(self.board, max_steps=self.max_steps)
+        self.action_space = ChineseCheckersActionSpace(self.encoder.board_size)
+        self.observation_dim = self.encoder.observation_dim
+
+        self.pins_by_colour: Dict[str, List[Pin]] = {}
+        self.turn_order: List[str] = []
+        self.current_turn_index = 0
+        self.move_count = 0
+        self.done = False
+        self.winner: Optional[str] = None
+        self.reset(seed=seed)
+
+    def reset(self, seed: Optional[int] = None) -> np.ndarray:
+        """Start a new self-play game and return the first observation."""
+        if seed is not None:
+            self.rng.seed(seed)
+        self.board = make_quiet_board()
+        self.encoder = ChineseCheckersStateEncoder(self.board, max_steps=self.max_steps)
+        self.action_space = ChineseCheckersActionSpace(self.encoder.board_size)
+        self.pins_by_colour = {}
+        for colour in self.colours:
+            starts = self.board.axial_of_colour(colour)[:10]
+            self.pins_by_colour[colour] = [
+                Pin(self.board, starts[i], id=i, color=colour)
+                for i in range(len(starts))
+            ]
+        self.turn_order = self._compute_turn_order(self.colours)
+        self.current_turn_index = 0
+        self.move_count = 0
+        self.done = False
+        self.winner = None
+        return self.get_observation()
+
+    def _compute_turn_order(self, colours: Sequence[str]) -> List[str]:
+        present = list(colours)
+        first = present[0]
+        if first in COLOUR_ORDER:
+            start = COLOUR_ORDER.index(first)
+            rotated = COLOUR_ORDER[start:] + COLOUR_ORDER[:start]
+            return [colour for colour in rotated if colour in present]
+        return present
+
+    @property
+    def current_colour(self) -> str:
+        return self.turn_order[self.current_turn_index]
+
+    def _advance_turn(self):
+        self.current_turn_index = (self.current_turn_index + 1) % len(self.turn_order)
+
+    def get_observation(self, colour: Optional[str] = None) -> np.ndarray:
+        """Return an observation for colour, defaulting to the active player."""
+        return self.encoder.encode(
+            self.pins_by_colour,
+            colour or self.current_colour,
+            move_count=self.move_count,
+        )
+
+    def get_valid_actions(self, colour: Optional[str] = None) -> np.ndarray:
+        """Return the legal-action mask for colour, defaulting to current turn."""
+        return self.action_space.mask_from_legal_moves(self.legal_moves(colour))
+
+    def action_mask(self) -> np.ndarray:
+        """Compatibility alias used by inference/training code."""
+        return self.get_valid_actions()
+
+    def legal_moves(self, colour: Optional[str] = None) -> Dict[int, List[int]]:
+        """Return existing-engine legal moves as {pin_id: [to_index, ...]}."""
+        selected = colour or self.current_colour
+        return {
+            pin.id: pin.getPossibleMoves()
+            for pin in self.pins_by_colour.get(selected, [])
+        }
+
+    def _has_any_legal_move(self, colour: str) -> bool:
+        return any(bool(moves) for moves in self.legal_moves(colour).values())
+
+    def _axial_distance(self, a_idx: int, b_idx: int) -> int:
+        a = self.board.cells[a_idx]
+        b = self.board.cells[b_idx]
+        dq = abs(a.q - b.q)
+        dr = abs(a.r - b.r)
+        ds = abs((-a.q - a.r) - (-b.q - b.r))
+        return max(dq, dr, ds)
+
+    def progress_score(self, colour: str) -> float:
+        """Dense shaping signal: target occupancy plus distance progress."""
+        target_colour = self.board.colour_opposites[colour]
+        target_indices = self.board.axial_of_colour(target_colour)
+        pins = self.pins_by_colour[colour]
+        pins_in_goal = 0
+        total_distance = 0
+        for pin in pins:
+            if self.board.cells[pin.axialindex].postype == target_colour:
+                pins_in_goal += 1
+            else:
+                total_distance += min(
+                    self._axial_distance(pin.axialindex, target)
+                    for target in target_indices
+                )
+        return float(pins_in_goal * 2.0 - total_distance * 0.1)
+
+    def check_win(self, colour: str) -> bool:
+        target_colour = self.board.colour_opposites[colour]
+        return all(
+            self.board.cells[pin.axialindex].postype == target_colour
+            for pin in self.pins_by_colour[colour]
+        )
+
+    def step(self, action_id: int):
+        """
+        Apply a discrete action and return (obs, reward, done, info).
+
+        Invalid moves are impossible when callers use get_valid_actions(); they
+        still receive a terminal penalty so training failures are visible.
+        """
+        if self.done:
+            raise RuntimeError("step() called after the episode has finished")
+
+        colour = self.current_colour
+        mask = self.get_valid_actions(colour)
+        if not mask.any():
+            self.done = True
+            return self.get_observation(colour), -0.25, True, {
+                "colour": colour,
+                "draw": True,
+                "winner": None,
+            }
+
+        action_id = int(action_id)
+        if action_id < 0 or action_id >= self.action_space.n or not bool(mask[action_id]):
+            self.done = True
+            return self.get_observation(colour), self.illegal_reward, True, {
+                "colour": colour,
+                "illegal_action": action_id,
+                "winner": None,
+            }
+
+        decoded = self.action_space.decode(action_id)
+        pin = self.pins_by_colour[colour][decoded.pin_id]
+        before = self.progress_score(colour)
+        from_index = pin.axialindex
+        with contextlib.redirect_stdout(io.StringIO()):
+            moved_ok = pin.placePin(decoded.to_index)
+
+        if not moved_ok:
+            self.done = True
+            return self.get_observation(colour), self.illegal_reward, True, {
+                "colour": colour,
+                "illegal_action": action_id,
+                "winner": None,
+            }
+
+        self.move_count += 1
+        after = self.progress_score(colour)
+        reward = (after - before) - self.step_penalty
+        info = {
+            "colour": colour,
+            "pin_id": decoded.pin_id,
+            "from_index": from_index,
+            "to_index": decoded.to_index,
+            "winner": None,
+        }
+
+        if self.check_win(colour):
+            self.done = True
+            self.winner = colour
+            reward += self.win_reward
+            info["winner"] = colour
+        elif self.move_count >= self.max_steps:
+            self.done = True
+            info["truncated"] = True
+        else:
+            skipped = 0
+            self._advance_turn()
+            while not self._has_any_legal_move(self.current_colour) and skipped < len(self.turn_order):
+                self._advance_turn()
+                skipped += 1
+            if skipped >= len(self.turn_order):
+                self.done = True
+                info["draw"] = True
+
+        return self.get_observation(), float(reward), self.done, info
+
+    def render_ascii(self):
+        """Print the current board with the existing ASCII renderer."""
+        pins = [pin for pins in self.pins_by_colour.values() for pin in pins]
+        self.board.print_ascii(pins=pins)
+

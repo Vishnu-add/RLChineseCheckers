@@ -1,0 +1,597 @@
+[2026-05-09 13:18:20] GAME CREATED
+[2026-05-09 13:18:38] PLAYER JOINED: Agent1 as yellow
+[2026-05-09 13:18:55] PLAYER JOINED: Agent2 as purple
+[2026-05-09 13:19:03] PLAYER START: Agent1 (yellow)
+[2026-05-09 13:19:05] PLAYER START: Agent2 (purple)
+[2026-05-09 13:19:05] GAME START — turn order ['yellow', 'purple']
+[2026-05-09 13:19:11] MOVE 1: Agent1 (yellow) 24->47 [0.24ms]
+[2026-05-09 13:19:11] SCORE Agent1 (yellow): Final=186.6, Time=94.6, Moves(1)=0.0, Pins(0)=0.0, Dist=92.0
+[2026-05-09 13:19:11] SCORE Agent2 (purple): Final=0.0, Time=0.0, Moves(0)=0.0, Pins(0)=0.0, Dist=0.0
+[2026-05-09 13:19:11] MOVE 2: Agent2 (purple) 84->83 [0.20ms]
+[2026-05-09 13:19:11] SCORE Agent1 (yellow): Final=186.6, Time=94.6, Moves(1)=0.0, Pins(0)=0.0, Dist=92.0
+[2026-05-09 13:19:11] SCORE Agent2 (purple): Final=190.6, Time=99.6, Moves(1)=0.0, Pins(0)=0.0, Dist=91.0
+[2026-05-09 13:19:11] MOVE 3: Agent1 (yellow) 47->26 [0.14ms]
+[2026-05-09 13:19:11] SCORE Agent1 (yellow): Final=186.4, Time=94.4, Moves(2)=0.0, Pins(0)=0.0, Dist=92.0
+[2026-05-09 13:19:11] SCORE Agent2 (purple): Final=190.6, Time=99.6, Moves(1)=0.0, Pins(0)=0.0, Dist=91.0
+[2026-05-09 13:19:12] MOVE 4: Agent2 (purple) 83->73 [0.18ms]
+[2026-05-09 13:19:12] SCORE Agent1 (yellow): Final=186.4, Time=94.4, Moves(2)=0.0, Pins(0)=0.0, Dist=92.0
+[2026-05-09 13:19:12] SCORE Agent2 (purple): Final=190.2, Time=99.2, Moves(2)=0.0, Pins(0)=0.0, Dist=91.0
+[2026-05-09 13:19:12] MOVE 5: Agent1 (yellow) 25->24 [0.29ms]
+[2026-05-09 13:19:12] SCORE Agent1 (yellow): Final=185.3, Time=94.3, Moves(3)=0.0, Pins(0)=0.0, Dist=91.0
+[2026-05-09 13:19:12] SCORE Agent2 (purple): Final=190.2, Time=99.2, Moves(2)=0.0, Pins(0)=0.0, Dist=91.0
+[2026-05-09 13:19:12] MOVE 6: Agent2 (purple) 85->64 [0.16ms]
+[2026-05-09 13:19:12] SCORE Agent1 (yellow): Final=185.3, Time=94.3, Moves(3)=0.0, Pins(0)=0.0, Dist=91.0
+[2026-05-09 13:19:12] SCORE Agent2 (purple): Final=191.8, Time=98.8, Moves(3)=0.0, Pins(0)=0.0, Dist=93.0
+[2026-05-09 13:19:12] MOVE 7: Agent1 (yellow) 24->47 [1.76ms]
+[2026-05-09 13:19:12] SCORE Agent1 (yellow): Final=187.2, Time=94.2, Moves(4)=0.0, Pins(0)=0.0, Dist=93.0
+[2026-05-09 13:19:12] SCORE Agent2 (purple): Final=191.8, Time=98.8, Moves(3)=0.0, Pins(0)=0.0, Dist=93.0
+[2026-05-09 13:19:13] MOVE 8: Agent2 (purple) 109->84 [0.16ms]
+[2026-05-09 13:19:13] SCORE Agent1 (yellow): Final=187.2, Time=94.2, Moves(4)=0.0, Pins(0)=0.0, Dist=93.0
+[2026-05-09 13:19:13] SCORE Agent2 (purple): Final=193.4, Time=98.4, Moves(4)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:19:13] MOVE 9: Agent1 (yellow) 36->37 [0.36ms]
+[2026-05-09 13:19:13] SCORE Agent1 (yellow): Final=188.1, Time=94.1, Moves(5)=0.0, Pins(0)=0.0, Dist=94.0
+[2026-05-09 13:19:13] SCORE Agent2 (purple): Final=193.4, Time=98.4, Moves(4)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:19:13] MOVE 10: Agent2 (purple) 110->83 [0.12ms]
+[2026-05-09 13:19:13] SCORE Agent1 (yellow): Final=188.1, Time=94.1, Moves(5)=0.0, Pins(0)=0.0, Dist=94.0
+[2026-05-09 13:19:13] SCORE Agent2 (purple): Final=197.0, Time=98.0, Moves(5)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:13] MOVE 11: Agent1 (yellow) 35->36 [0.15ms]
+[2026-05-09 13:19:13] SCORE Agent1 (yellow): Final=189.0, Time=94.0, Moves(6)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:19:13] SCORE Agent2 (purple): Final=197.0, Time=98.0, Moves(5)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:14] MOVE 12: Agent2 (purple) 95->94 [0.11ms]
+[2026-05-09 13:19:14] SCORE Agent1 (yellow): Final=189.0, Time=94.0, Moves(6)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:19:14] SCORE Agent2 (purple): Final=197.5, Time=97.5, Moves(6)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:14] MOVE 13: Agent1 (yellow) 23->35 [0.17ms]
+[2026-05-09 13:19:14] SCORE Agent1 (yellow): Final=190.0, Time=94.0, Moves(7)=0.0, Pins(0)=0.0, Dist=96.0
+[2026-05-09 13:19:14] SCORE Agent2 (purple): Final=197.5, Time=97.5, Moves(6)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:14] MOVE 14: Agent2 (purple) 74->95 [0.14ms]
+[2026-05-09 13:19:14] SCORE Agent1 (yellow): Final=190.0, Time=94.0, Moves(7)=0.0, Pins(0)=0.0, Dist=96.0
+[2026-05-09 13:19:14] SCORE Agent2 (purple): Final=197.0, Time=97.0, Moves(7)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:14] MOVE 15: Agent1 (yellow) 10->23 [0.13ms]
+[2026-05-09 13:19:14] SCORE Agent1 (yellow): Final=190.9, Time=93.9, Moves(8)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:14] SCORE Agent2 (purple): Final=197.0, Time=97.0, Moves(7)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:15] MOVE 16: Agent2 (purple) 83->85 [0.11ms]
+[2026-05-09 13:19:15] SCORE Agent1 (yellow): Final=190.9, Time=93.9, Moves(8)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:15] SCORE Agent2 (purple): Final=194.6, Time=96.6, Moves(8)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:19:15] MOVE 17: Agent1 (yellow) 36->38 [0.14ms]
+[2026-05-09 13:19:15] SCORE Agent1 (yellow): Final=192.9, Time=93.9, Moves(9)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:15] SCORE Agent2 (purple): Final=194.6, Time=96.6, Moves(8)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:19:15] MOVE 18: Agent2 (purple) 73->74 [0.12ms]
+[2026-05-09 13:19:15] SCORE Agent1 (yellow): Final=192.9, Time=93.9, Moves(9)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:15] SCORE Agent2 (purple): Final=193.1, Time=96.1, Moves(9)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:15] MOVE 19: Agent1 (yellow) 13->25 [1.57ms]
+[2026-05-09 13:19:15] SCORE Agent1 (yellow): Final=192.8, Time=93.8, Moves(10)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:15] SCORE Agent2 (purple): Final=193.1, Time=96.1, Moves(9)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:16] MOVE 20: Agent2 (purple) 64->63 [0.10ms]
+[2026-05-09 13:19:16] SCORE Agent1 (yellow): Final=192.8, Time=93.8, Moves(10)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:16] SCORE Agent2 (purple): Final=193.7, Time=95.7, Moves(10)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:19:16] MOVE 21: Agent1 (yellow) 38->36 [0.10ms]
+[2026-05-09 13:19:16] SCORE Agent1 (yellow): Final=190.7, Time=93.7, Moves(11)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:16] SCORE Agent2 (purple): Final=193.7, Time=95.7, Moves(10)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:19:16] MOVE 22: Agent2 (purple) 63->64 [0.20ms]
+[2026-05-09 13:19:16] SCORE Agent1 (yellow): Final=190.7, Time=93.7, Moves(11)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:16] SCORE Agent2 (purple): Final=192.3, Time=95.3, Moves(11)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:16] MOVE 23: Agent1 (yellow) 36->38 [0.13ms]
+[2026-05-09 13:19:16] SCORE Agent1 (yellow): Final=192.6, Time=93.6, Moves(12)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:16] SCORE Agent2 (purple): Final=192.3, Time=95.3, Moves(11)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:17] MOVE 24: Agent2 (purple) 96->55 [0.10ms]
+[2026-05-09 13:19:17] SCORE Agent1 (yellow): Final=192.6, Time=93.6, Moves(12)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:17] SCORE Agent2 (purple): Final=193.8, Time=94.8, Moves(12)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:17] MOVE 25: Agent1 (yellow) 38->13 [0.14ms]
+[2026-05-09 13:19:17] SCORE Agent1 (yellow): Final=190.6, Time=93.6, Moves(13)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:17] SCORE Agent2 (purple): Final=193.8, Time=94.8, Moves(12)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:17] MOVE 26: Agent2 (purple) 107->109 [0.15ms]
+[2026-05-09 13:19:17] SCORE Agent1 (yellow): Final=190.6, Time=93.6, Moves(13)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:17] SCORE Agent2 (purple): Final=191.4, Time=94.4, Moves(13)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:17] MOVE 27: Agent1 (yellow) 47->56 [0.16ms]
+[2026-05-09 13:19:17] SCORE Agent1 (yellow): Final=190.5, Time=93.5, Moves(14)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:17] SCORE Agent2 (purple): Final=191.4, Time=94.4, Moves(13)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:18] MOVE 28: Agent2 (purple) 95->107 [3.49ms]
+[2026-05-09 13:19:18] SCORE Agent1 (yellow): Final=190.5, Time=93.5, Moves(14)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:18] SCORE Agent2 (purple): Final=190.9, Time=93.9, Moves(14)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:18] MOVE 29: Agent1 (yellow) 35->10 [0.17ms]
+[2026-05-09 13:19:18] SCORE Agent1 (yellow): Final=188.4, Time=93.4, Moves(15)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:19:18] SCORE Agent2 (purple): Final=190.9, Time=93.9, Moves(14)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:18] MOVE 30: Agent2 (purple) 64->54 [0.17ms]
+[2026-05-09 13:19:18] SCORE Agent1 (yellow): Final=188.4, Time=93.4, Moves(15)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:19:18] SCORE Agent2 (purple): Final=191.5, Time=93.5, Moves(15)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:19:18] MOVE 31: Agent1 (yellow) 13->38 [0.17ms]
+[2026-05-09 13:19:18] SCORE Agent1 (yellow): Final=190.4, Time=93.4, Moves(16)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:18] SCORE Agent2 (purple): Final=191.5, Time=93.5, Moves(15)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:19:19] MOVE 32: Agent2 (purple) 85->83 [0.14ms]
+[2026-05-09 13:19:19] SCORE Agent1 (yellow): Final=190.4, Time=93.4, Moves(16)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:19] SCORE Agent2 (purple): Final=193.0, Time=93.0, Moves(16)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:19] MOVE 33: Agent1 (yellow) 25->48 [0.68ms]
+[2026-05-09 13:19:19] SCORE Agent1 (yellow): Final=192.3, Time=93.3, Moves(17)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:19] SCORE Agent2 (purple): Final=193.0, Time=93.0, Moves(16)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:19] MOVE 34: Agent2 (purple) 54->63 [0.11ms]
+[2026-05-09 13:19:19] SCORE Agent1 (yellow): Final=192.3, Time=93.3, Moves(17)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:19] SCORE Agent2 (purple): Final=192.6, Time=92.6, Moves(17)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:20] MOVE 35: Agent1 (yellow) 56->35 [0.17ms]
+[2026-05-09 13:19:20] SCORE Agent1 (yellow): Final=190.2, Time=93.2, Moves(18)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:20] SCORE Agent2 (purple): Final=192.6, Time=92.6, Moves(17)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:20] MOVE 36: Agent2 (purple) 83->72 [0.18ms]
+[2026-05-09 13:19:20] SCORE Agent1 (yellow): Final=190.2, Time=93.2, Moves(18)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:19:20] SCORE Agent2 (purple): Final=193.2, Time=92.2, Moves(18)=0.0, Pins(0)=0.0, Dist=101.0
+[2026-05-09 13:19:20] MOVE 37: Agent1 (yellow) 38->13 [0.12ms]
+[2026-05-09 13:19:20] SCORE Agent1 (yellow): Final=188.1, Time=93.1, Moves(19)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:19:20] SCORE Agent2 (purple): Final=193.2, Time=92.2, Moves(18)=0.0, Pins(0)=0.0, Dist=101.0
+[2026-05-09 13:19:20] MOVE 38: Agent2 (purple) 109->110 [0.12ms]
+[2026-05-09 13:19:20] SCORE Agent1 (yellow): Final=188.1, Time=93.1, Moves(19)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:19:20] SCORE Agent2 (purple): Final=191.7, Time=91.7, Moves(19)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:21] MOVE 39: Agent1 (yellow) 46->56 [0.13ms]
+[2026-05-09 13:19:21] SCORE Agent1 (yellow): Final=189.1, Time=93.1, Moves(20)=0.0, Pins(0)=0.0, Dist=96.0
+[2026-05-09 13:19:21] SCORE Agent2 (purple): Final=191.7, Time=91.7, Moves(19)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:21] MOVE 40: Agent2 (purple) 72->71 [0.10ms]
+[2026-05-09 13:19:21] SCORE Agent1 (yellow): Final=189.1, Time=93.1, Moves(20)=0.0, Pins(0)=0.0, Dist=96.0
+[2026-05-09 13:19:21] SCORE Agent2 (purple): Final=192.3, Time=91.3, Moves(20)=0.0, Pins(0)=0.0, Dist=101.0
+[2026-05-09 13:19:21] MOVE 41: Agent1 (yellow) 26->49 [0.18ms]
+[2026-05-09 13:19:21] SCORE Agent1 (yellow): Final=191.0, Time=93.0, Moves(21)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:19:21] SCORE Agent2 (purple): Final=192.3, Time=91.3, Moves(20)=0.0, Pins(0)=0.0, Dist=101.0
+[2026-05-09 13:19:21] MOVE 42: Agent2 (purple) 110->83 [0.11ms]
+[2026-05-09 13:19:21] SCORE Agent1 (yellow): Final=191.0, Time=93.0, Moves(21)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:19:21] SCORE Agent2 (purple): Final=195.8, Time=90.8, Moves(21)=0.0, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:22] MOVE 43: Agent1 (yellow) 23->46 [0.12ms]
+[2026-05-09 13:19:22] SCORE Agent1 (yellow): Final=192.9, Time=92.9, Moves(22)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:22] SCORE Agent2 (purple): Final=195.8, Time=90.8, Moves(21)=0.0, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:22] MOVE 44: Agent2 (purple) 74->73 [0.14ms]
+[2026-05-09 13:19:22] SCORE Agent1 (yellow): Final=192.9, Time=92.9, Moves(22)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:22] SCORE Agent2 (purple): Final=196.4, Time=90.4, Moves(22)=0.0, Pins(0)=0.0, Dist=106.0
+[2026-05-09 13:19:22] MOVE 45: Agent1 (yellow) 11->23 [0.12ms]
+[2026-05-09 13:19:22] SCORE Agent1 (yellow): Final=192.8, Time=92.8, Moves(23)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:22] SCORE Agent2 (purple): Final=196.4, Time=90.4, Moves(22)=0.0, Pins(0)=0.0, Dist=106.0
+[2026-05-09 13:19:23] MOVE 46: Agent2 (purple) 71->81 [0.11ms]
+[2026-05-09 13:19:23] SCORE Agent1 (yellow): Final=192.8, Time=92.8, Moves(23)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:23] SCORE Agent2 (purple): Final=196.0, Time=90.0, Moves(23)=0.0, Pins(0)=0.0, Dist=106.0
+[2026-05-09 13:19:23] MOVE 47: Agent1 (yellow) 13->11 [0.13ms]
+[2026-05-09 13:19:23] SCORE Agent1 (yellow): Final=190.7, Time=92.7, Moves(24)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:19:23] SCORE Agent2 (purple): Final=196.0, Time=90.0, Moves(23)=0.0, Pins(0)=0.0, Dist=106.0
+[2026-05-09 13:19:23] MOVE 48: Agent2 (purple) 81->80 [0.13ms]
+[2026-05-09 13:19:23] SCORE Agent1 (yellow): Final=190.7, Time=92.7, Moves(24)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:19:23] SCORE Agent2 (purple): Final=196.6, Time=89.6, Moves(24)=0.0, Pins(0)=0.0, Dist=107.0
+[2026-05-09 13:19:23] MOVE 49: Agent1 (yellow) 23->24 [0.11ms]
+[2026-05-09 13:19:23] SCORE Agent1 (yellow): Final=191.6, Time=92.6, Moves(25)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:23] SCORE Agent2 (purple): Final=196.6, Time=89.6, Moves(24)=0.0, Pins(0)=0.0, Dist=107.0
+[2026-05-09 13:19:24] MOVE 50: Agent2 (purple) 84->82 [0.18ms]
+[2026-05-09 13:19:24] SCORE Agent1 (yellow): Final=191.6, Time=92.6, Moves(25)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:19:24] SCORE Agent2 (purple): Final=198.2, Time=89.2, Moves(25)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:19:24] MOVE 51: Agent1 (yellow) 24->25 [0.09ms]
+[2026-05-09 13:19:24] SCORE Agent1 (yellow): Final=192.5, Time=92.5, Moves(26)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:24] SCORE Agent2 (purple): Final=198.2, Time=89.2, Moves(25)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:19:24] MOVE 52: Agent2 (purple) 55->64 [0.13ms]
+[2026-05-09 13:19:24] SCORE Agent1 (yellow): Final=192.5, Time=92.5, Moves(26)=0.0, Pins(0)=0.0, Dist=100.0
+[2026-05-09 13:19:24] SCORE Agent2 (purple): Final=197.7, Time=88.7, Moves(26)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:19:24] MOVE 53: Agent1 (yellow) 11->36 [0.15ms]
+[2026-05-09 13:19:24] SCORE Agent1 (yellow): Final=194.5, Time=92.5, Moves(27)=0.0, Pins(0)=0.0, Dist=102.0
+[2026-05-09 13:19:24] SCORE Agent2 (purple): Final=197.7, Time=88.7, Moves(26)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:19:25] MOVE 54: Agent2 (purple) 80->70 [0.12ms]
+[2026-05-09 13:19:25] SCORE Agent1 (yellow): Final=194.5, Time=92.5, Moves(27)=0.0, Pins(0)=0.0, Dist=102.0
+[2026-05-09 13:19:25] SCORE Agent2 (purple): Final=197.3, Time=88.3, Moves(27)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:19:25] MOVE 55: Agent1 (yellow) 37->38 [0.10ms]
+[2026-05-09 13:19:25] SCORE Agent1 (yellow): Final=195.4, Time=92.4, Moves(28)=0.0, Pins(0)=0.0, Dist=103.0
+[2026-05-09 13:19:25] SCORE Agent2 (purple): Final=197.3, Time=88.3, Moves(27)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:19:25] MOVE 56: Agent2 (purple) 70->60 [0.11ms]
+[2026-05-09 13:19:25] SCORE Agent1 (yellow): Final=195.4, Time=92.4, Moves(28)=0.0, Pins(0)=0.0, Dist=103.0
+[2026-05-09 13:19:25] SCORE Agent2 (purple): Final=197.8, Time=87.8, Moves(28)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:25] MOVE 57: Agent1 (yellow) 49->58 [0.23ms]
+[2026-05-09 13:19:25] SCORE Agent1 (yellow): Final=195.3, Time=92.3, Moves(29)=0.0, Pins(0)=0.0, Dist=103.0
+[2026-05-09 13:19:25] SCORE Agent2 (purple): Final=197.8, Time=87.8, Moves(28)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:26] MOVE 58: Agent2 (purple) 64->55 [0.15ms]
+[2026-05-09 13:19:26] SCORE Agent1 (yellow): Final=195.3, Time=92.3, Moves(29)=0.0, Pins(0)=0.0, Dist=103.0
+[2026-05-09 13:19:26] SCORE Agent2 (purple): Final=197.4, Time=87.4, Moves(29)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:26] MOVE 59: Agent1 (yellow) 46->47 [0.11ms]
+[2026-05-09 13:19:26] SCORE Agent1 (yellow): Final=196.3, Time=92.3, Moves(30)=0.0, Pins(0)=0.0, Dist=104.0
+[2026-05-09 13:19:26] SCORE Agent2 (purple): Final=197.4, Time=87.4, Moves(29)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:26] MOVE 60: Agent2 (purple) 82->81 [0.11ms]
+[2026-05-09 13:19:26] SCORE Agent1 (yellow): Final=196.3, Time=92.3, Moves(30)=0.0, Pins(0)=0.0, Dist=104.0
+[2026-05-09 13:19:26] SCORE Agent2 (purple): Final=197.9, Time=86.9, Moves(30)=0.0, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:26] MOVE 61: Agent1 (yellow) 35->24 [0.20ms]
+[2026-05-09 13:19:26] SCORE Agent1 (yellow): Final=196.2, Time=92.2, Moves(31)=0.0, Pins(0)=0.0, Dist=104.0
+[2026-05-09 13:19:26] SCORE Agent2 (purple): Final=197.9, Time=86.9, Moves(30)=0.0, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:27] MOVE 62: Agent2 (purple) 107->80 [0.15ms]
+[2026-05-09 13:19:27] SCORE Agent1 (yellow): Final=196.2, Time=92.2, Moves(31)=0.0, Pins(0)=0.0, Dist=104.0
+[2026-05-09 13:19:27] SCORE Agent2 (purple): Final=201.5, Time=86.5, Moves(31)=0.0, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:27] MOVE 63: Agent1 (yellow) 25->37 [0.12ms]
+[2026-05-09 13:19:27] SCORE Agent1 (yellow): Final=197.2, Time=92.2, Moves(32)=0.0, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:27] SCORE Agent2 (purple): Final=201.5, Time=86.5, Moves(31)=0.0, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:27] MOVE 64: Agent2 (purple) 80->70 [0.18ms]
+[2026-05-09 13:19:27] SCORE Agent1 (yellow): Final=197.2, Time=92.2, Moves(32)=0.0, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:27] SCORE Agent2 (purple): Final=201.0, Time=86.0, Moves(32)=0.0, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:27] MOVE 65: Agent1 (yellow) 36->13 [0.18ms]
+[2026-05-09 13:19:27] SCORE Agent1 (yellow): Final=197.1, Time=92.1, Moves(33)=0.0, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:27] SCORE Agent2 (purple): Final=201.0, Time=86.0, Moves(32)=0.0, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:28] MOVE 66: Agent2 (purple) 60->51 [0.14ms]
+[2026-05-09 13:19:28] SCORE Agent1 (yellow): Final=197.1, Time=92.1, Moves(33)=0.0, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:28] SCORE Agent2 (purple): Final=200.6, Time=85.5, Moves(33)=0.0, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:28] MOVE 67: Agent1 (yellow) 38->36 [0.17ms]
+[2026-05-09 13:19:28] SCORE Agent1 (yellow): Final=195.0, Time=92.0, Moves(34)=0.0, Pins(0)=0.0, Dist=103.0
+[2026-05-09 13:19:28] SCORE Agent2 (purple): Final=200.6, Time=85.5, Moves(33)=0.0, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:28] MOVE 68: Agent2 (purple) 70->60 [0.42ms]
+[2026-05-09 13:19:28] SCORE Agent1 (yellow): Final=195.0, Time=92.0, Moves(34)=0.0, Pins(0)=0.0, Dist=103.0
+[2026-05-09 13:19:28] SCORE Agent2 (purple): Final=201.1, Time=85.1, Moves(34)=0.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:28] MOVE 69: Agent1 (yellow) 10->11 [0.21ms]
+[2026-05-09 13:19:28] SCORE Agent1 (yellow): Final=196.0, Time=91.9, Moves(35)=0.0, Pins(0)=0.0, Dist=104.0
+[2026-05-09 13:19:28] SCORE Agent2 (purple): Final=201.1, Time=85.1, Moves(34)=0.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:29] MOVE 70: Agent2 (purple) 51->40 [0.11ms]
+[2026-05-09 13:19:29] SCORE Agent1 (yellow): Final=196.0, Time=91.9, Moves(35)=0.0, Pins(0)=0.0, Dist=104.0
+[2026-05-09 13:19:29] SCORE Agent2 (purple): Final=201.7, Time=84.7, Moves(35)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:19:29] MOVE 71: Agent1 (yellow) 47->46 [0.11ms]
+[2026-05-09 13:19:29] SCORE Agent1 (yellow): Final=194.9, Time=91.8, Moves(36)=0.1, Pins(0)=0.0, Dist=103.0
+[2026-05-09 13:19:29] SCORE Agent2 (purple): Final=201.7, Time=84.7, Moves(35)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:19:29] MOVE 72: Agent2 (purple) 81->80 [0.11ms]
+[2026-05-09 13:19:29] SCORE Agent1 (yellow): Final=194.9, Time=91.8, Moves(36)=0.1, Pins(0)=0.0, Dist=103.0
+[2026-05-09 13:19:29] SCORE Agent2 (purple): Final=202.3, Time=84.3, Moves(36)=0.1, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:19:29] MOVE 73: Agent1 (yellow) 24->65 [0.19ms]
+[2026-05-09 13:19:29] SCORE Agent1 (yellow): Final=196.8, Time=91.7, Moves(37)=0.1, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:29] SCORE Agent2 (purple): Final=202.3, Time=84.3, Moves(36)=0.1, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:19:30] MOVE 74: Agent2 (purple) 97->85 [0.15ms]
+[2026-05-09 13:19:30] SCORE Agent1 (yellow): Final=196.8, Time=91.7, Moves(37)=0.1, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:30] SCORE Agent2 (purple): Final=203.0, Time=83.8, Moves(37)=0.1, Pins(0)=0.0, Dist=119.0
+[2026-05-09 13:19:30] MOVE 75: Agent1 (yellow) 65->75 [0.17ms]
+[2026-05-09 13:19:30] SCORE Agent1 (yellow): Final=196.8, Time=91.6, Moves(38)=0.2, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:30] SCORE Agent2 (purple): Final=203.0, Time=83.8, Moves(37)=0.1, Pins(0)=0.0, Dist=119.0
+[2026-05-09 13:19:30] MOVE 76: Agent2 (purple) 80->92 [0.13ms]
+[2026-05-09 13:19:30] SCORE Agent1 (yellow): Final=196.8, Time=91.6, Moves(38)=0.2, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:30] SCORE Agent2 (purple): Final=201.6, Time=83.4, Moves(38)=0.2, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:19:30] MOVE 77: Agent1 (yellow) 75->65 [0.11ms]
+[2026-05-09 13:19:30] SCORE Agent1 (yellow): Final=196.9, Time=91.6, Moves(39)=0.3, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:30] SCORE Agent2 (purple): Final=201.6, Time=83.4, Moves(38)=0.2, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:19:31] MOVE 78: Agent2 (purple) 92->91 [0.09ms]
+[2026-05-09 13:19:31] SCORE Agent1 (yellow): Final=196.9, Time=91.6, Moves(39)=0.3, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:31] SCORE Agent2 (purple): Final=202.2, Time=82.9, Moves(39)=0.3, Pins(0)=0.0, Dist=119.0
+[2026-05-09 13:19:31] MOVE 79: Agent1 (yellow) 48->57 [0.10ms]
+[2026-05-09 13:19:31] SCORE Agent1 (yellow): Final=197.0, Time=91.5, Moves(40)=0.5, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:31] SCORE Agent2 (purple): Final=202.2, Time=82.9, Moves(39)=0.3, Pins(0)=0.0, Dist=119.0
+[2026-05-09 13:19:31] MOVE 80: Agent2 (purple) 60->70 [0.56ms]
+[2026-05-09 13:19:31] SCORE Agent1 (yellow): Final=197.0, Time=91.5, Moves(40)=0.5, Pins(0)=0.0, Dist=105.0
+[2026-05-09 13:19:31] SCORE Agent2 (purple): Final=200.9, Time=82.4, Moves(40)=0.5, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:19:31] MOVE 81: Agent1 (yellow) 36->47 [0.15ms]
+[2026-05-09 13:19:31] SCORE Agent1 (yellow): Final=198.1, Time=91.5, Moves(41)=0.6, Pins(0)=0.0, Dist=106.0
+[2026-05-09 13:19:31] SCORE Agent2 (purple): Final=200.9, Time=82.4, Moves(40)=0.5, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:19:32] MOVE 82: Agent2 (purple) 70->60 [0.11ms]
+[2026-05-09 13:19:32] SCORE Agent1 (yellow): Final=198.1, Time=91.5, Moves(41)=0.6, Pins(0)=0.0, Dist=106.0
+[2026-05-09 13:19:32] SCORE Agent2 (purple): Final=201.5, Time=81.9, Moves(41)=0.6, Pins(0)=0.0, Dist=119.0
+[2026-05-09 13:19:32] MOVE 83: Agent1 (yellow) 46->25 [0.16ms]
+[2026-05-09 13:19:32] SCORE Agent1 (yellow): Final=198.2, Time=91.5, Moves(42)=0.8, Pins(0)=0.0, Dist=106.0
+[2026-05-09 13:19:32] SCORE Agent2 (purple): Final=201.5, Time=81.9, Moves(41)=0.6, Pins(0)=0.0, Dist=119.0
+[2026-05-09 13:19:32] MOVE 84: Agent2 (purple) 91->80 [0.16ms]
+[2026-05-09 13:19:32] SCORE Agent1 (yellow): Final=198.2, Time=91.5, Moves(42)=0.8, Pins(0)=0.0, Dist=106.0
+[2026-05-09 13:19:32] SCORE Agent2 (purple): Final=201.2, Time=81.5, Moves(42)=0.8, Pins(0)=0.0, Dist=119.0
+[2026-05-09 13:19:33] MOVE 85: Agent1 (yellow) 57->61 [8.22ms]
+[2026-05-09 13:19:33] SCORE Agent1 (yellow): Final=202.2, Time=91.3, Moves(43)=0.9, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:33] SCORE Agent2 (purple): Final=201.2, Time=81.5, Moves(42)=0.8, Pins(0)=0.0, Dist=119.0
+[2026-05-09 13:19:33] MOVE 86: Agent2 (purple) 80->81 [0.24ms]
+[2026-05-09 13:19:33] SCORE Agent1 (yellow): Final=202.2, Time=91.3, Moves(43)=0.9, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:33] SCORE Agent2 (purple): Final=200.0, Time=81.1, Moves(43)=0.9, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:19:33] MOVE 87: Agent1 (yellow) 13->38 [0.12ms]
+[2026-05-09 13:19:33] SCORE Agent1 (yellow): Final=204.2, Time=91.2, Moves(44)=1.0, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:33] SCORE Agent2 (purple): Final=200.0, Time=81.1, Moves(43)=0.9, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:19:34] MOVE 88: Agent2 (purple) 81->80 [0.13ms]
+[2026-05-09 13:19:34] SCORE Agent1 (yellow): Final=204.2, Time=91.2, Moves(44)=1.0, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:34] SCORE Agent2 (purple): Final=200.6, Time=80.7, Moves(44)=1.0, Pins(0)=0.0, Dist=119.0
+[2026-05-09 13:19:34] MOVE 89: Agent1 (yellow) 47->24 [0.18ms]
+[2026-05-09 13:19:34] SCORE Agent1 (yellow): Final=202.1, Time=91.1, Moves(45)=1.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:34] SCORE Agent2 (purple): Final=200.6, Time=80.7, Moves(44)=1.0, Pins(0)=0.0, Dist=119.0
+[2026-05-09 13:19:34] MOVE 90: Agent2 (purple) 80->81 [0.14ms]
+[2026-05-09 13:19:34] SCORE Agent1 (yellow): Final=202.1, Time=91.1, Moves(45)=1.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:34] SCORE Agent2 (purple): Final=199.2, Time=80.2, Moves(45)=1.0, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:19:34] MOVE 91: Agent1 (yellow) 24->36 [0.16ms]
+[2026-05-09 13:19:34] SCORE Agent1 (yellow): Final=203.0, Time=91.0, Moves(46)=1.0, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:34] SCORE Agent2 (purple): Final=199.2, Time=80.2, Moves(45)=1.0, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:19:35] MOVE 92: Agent2 (purple) 94->95 [0.14ms]
+[2026-05-09 13:19:35] SCORE Agent1 (yellow): Final=203.0, Time=91.0, Moves(46)=1.0, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:35] SCORE Agent2 (purple): Final=197.8, Time=79.8, Moves(46)=1.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:19:35] MOVE 93: Agent1 (yellow) 56->75 [0.17ms]
+[2026-05-09 13:19:35] SCORE Agent1 (yellow): Final=202.9, Time=90.9, Moves(47)=1.0, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:35] SCORE Agent2 (purple): Final=197.8, Time=79.8, Moves(46)=1.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:19:35] MOVE 94: Agent2 (purple) 73->74 [0.28ms]
+[2026-05-09 13:19:35] SCORE Agent1 (yellow): Final=202.9, Time=90.9, Moves(47)=1.0, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:35] SCORE Agent2 (purple): Final=196.3, Time=79.3, Moves(47)=1.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:35] MOVE 95: Agent1 (yellow) 25->48 [0.13ms]
+[2026-05-09 13:19:35] SCORE Agent1 (yellow): Final=204.9, Time=90.9, Moves(48)=1.0, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:35] SCORE Agent2 (purple): Final=196.3, Time=79.3, Moves(47)=1.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:36] MOVE 96: Agent2 (purple) 60->70 [0.17ms]
+[2026-05-09 13:19:36] SCORE Agent1 (yellow): Final=204.9, Time=90.9, Moves(48)=1.0, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:36] SCORE Agent2 (purple): Final=194.8, Time=78.8, Moves(48)=1.0, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:36] MOVE 97: Agent1 (yellow) 61->80 [0.16ms]
+[2026-05-09 13:19:36] SCORE Agent1 (yellow): Final=204.8, Time=90.9, Moves(49)=1.0, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:36] SCORE Agent2 (purple): Final=194.8, Time=78.8, Moves(48)=1.0, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:36] MOVE 98: Agent2 (purple) 70->60 [0.10ms]
+[2026-05-09 13:19:36] SCORE Agent1 (yellow): Final=204.8, Time=90.9, Moves(49)=1.0, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:36] SCORE Agent2 (purple): Final=195.3, Time=78.3, Moves(49)=1.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:36] MOVE 99: Agent1 (yellow) 37->25 [0.15ms]
+[2026-05-09 13:19:36] SCORE Agent1 (yellow): Final=203.8, Time=90.8, Moves(50)=1.0, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:36] SCORE Agent2 (purple): Final=195.3, Time=78.3, Moves(49)=1.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:37] MOVE 100: Agent2 (purple) 40->29 [0.11ms]
+[2026-05-09 13:19:37] SCORE Agent1 (yellow): Final=203.8, Time=90.8, Moves(50)=1.0, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:37] SCORE Agent2 (purple): Final=194.8, Time=77.8, Moves(50)=1.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:37] MOVE 101: Agent1 (yellow) 58->37 [0.16ms]
+[2026-05-09 13:19:37] SCORE Agent1 (yellow): Final=201.8, Time=90.8, Moves(51)=0.9, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:37] SCORE Agent2 (purple): Final=194.8, Time=77.8, Moves(50)=1.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:37] MOVE 102: Agent2 (purple) 29->40 [0.19ms]
+[2026-05-09 13:19:37] SCORE Agent1 (yellow): Final=201.8, Time=90.8, Moves(51)=0.9, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:37] SCORE Agent2 (purple): Final=194.2, Time=77.3, Moves(51)=0.9, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:38] MOVE 103: Agent1 (yellow) 37->41 [0.10ms]
+[2026-05-09 13:19:38] SCORE Agent1 (yellow): Final=205.2, Time=90.3, Moves(52)=0.9, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:38] SCORE Agent2 (purple): Final=194.2, Time=77.3, Moves(51)=0.9, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:38] MOVE 104: Agent2 (purple) 74->73 [0.12ms]
+[2026-05-09 13:19:38] SCORE Agent1 (yellow): Final=205.2, Time=90.3, Moves(52)=0.9, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:38] SCORE Agent2 (purple): Final=194.7, Time=76.8, Moves(52)=0.9, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:19:39] MOVE 105: Agent1 (yellow) 41->52 [0.11ms]
+[2026-05-09 13:19:39] SCORE Agent1 (yellow): Final=205.7, Time=89.8, Moves(53)=0.9, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:39] SCORE Agent2 (purple): Final=194.7, Time=76.8, Moves(52)=0.9, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:19:39] MOVE 106: Agent2 (purple) 40->51 [0.13ms]
+[2026-05-09 13:19:39] SCORE Agent1 (yellow): Final=205.7, Time=89.8, Moves(53)=0.9, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:39] SCORE Agent2 (purple): Final=193.7, Time=76.8, Moves(53)=0.9, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:39] MOVE 107: Agent1 (yellow) 52->41 [0.13ms]
+[2026-05-09 13:19:39] SCORE Agent1 (yellow): Final=204.2, Time=89.3, Moves(54)=0.9, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:39] SCORE Agent2 (purple): Final=193.7, Time=76.8, Moves(53)=0.9, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:39] MOVE 108: Agent2 (purple) 51->92 [0.13ms]
+[2026-05-09 13:19:39] SCORE Agent1 (yellow): Final=204.2, Time=89.3, Moves(54)=0.9, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:39] SCORE Agent2 (purple): Final=191.6, Time=76.8, Moves(54)=0.9, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:40] MOVE 109: Agent1 (yellow) 12->10 [0.10ms]
+[2026-05-09 13:19:40] SCORE Agent1 (yellow): Final=201.6, Time=88.8, Moves(55)=0.9, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:40] SCORE Agent2 (purple): Final=191.6, Time=76.8, Moves(54)=0.9, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:40] MOVE 110: Agent2 (purple) 63->109 [0.12ms]
+[2026-05-09 13:19:40] SCORE Agent1 (yellow): Final=201.6, Time=88.8, Moves(55)=0.9, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:40] SCORE Agent2 (purple): Final=187.1, Time=76.2, Moves(55)=0.9, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:41] MOVE 111: Agent1 (yellow) 41->52 [0.12ms]
+[2026-05-09 13:19:41] SCORE Agent1 (yellow): Final=202.1, Time=88.3, Moves(56)=0.8, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:41] SCORE Agent2 (purple): Final=187.1, Time=76.2, Moves(55)=0.9, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:41] MOVE 112: Agent2 (purple) 60->70 [0.17ms]
+[2026-05-09 13:19:41] SCORE Agent1 (yellow): Final=202.1, Time=88.3, Moves(56)=0.8, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:41] SCORE Agent2 (purple): Final=185.5, Time=75.7, Moves(56)=0.8, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:19:42] MOVE 113: Agent1 (yellow) 52->41 [0.10ms]
+[2026-05-09 13:19:42] SCORE Agent1 (yellow): Final=200.5, Time=87.7, Moves(57)=0.8, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:42] SCORE Agent2 (purple): Final=185.5, Time=75.7, Moves(56)=0.8, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:19:43] MOVE 114: Agent2 (purple) 70->60 [0.12ms]
+[2026-05-09 13:19:43] SCORE Agent1 (yellow): Final=200.5, Time=87.7, Moves(57)=0.8, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:43] SCORE Agent2 (purple): Final=186.0, Time=75.2, Moves(57)=0.8, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:43] MOVE 115: Agent1 (yellow) 80->91 [0.10ms]
+[2026-05-09 13:19:43] SCORE Agent1 (yellow): Final=200.0, Time=87.2, Moves(58)=0.8, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:43] SCORE Agent2 (purple): Final=186.0, Time=75.2, Moves(57)=0.8, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:43] MOVE 116: Agent2 (purple) 92->80 [0.13ms]
+[2026-05-09 13:19:43] SCORE Agent1 (yellow): Final=200.0, Time=87.2, Moves(58)=0.8, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:43] SCORE Agent2 (purple): Final=186.9, Time=75.2, Moves(58)=0.8, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:44] MOVE 117: Agent1 (yellow) 41->40 [0.15ms]
+[2026-05-09 13:19:44] SCORE Agent1 (yellow): Final=198.4, Time=86.7, Moves(59)=0.7, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:44] SCORE Agent2 (purple): Final=186.9, Time=75.2, Moves(58)=0.8, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:44] MOVE 118: Agent2 (purple) 80->92 [0.11ms]
+[2026-05-09 13:19:44] SCORE Agent1 (yellow): Final=198.4, Time=86.7, Moves(59)=0.7, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:44] SCORE Agent2 (purple): Final=185.9, Time=75.1, Moves(59)=0.7, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:44] MOVE 119: Agent1 (yellow) 40->41 [0.14ms]
+[2026-05-09 13:19:44] SCORE Agent1 (yellow): Final=198.9, Time=86.2, Moves(60)=0.7, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:44] SCORE Agent2 (purple): Final=185.9, Time=75.1, Moves(59)=0.7, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:19:44] MOVE 120: Agent2 (purple) 92->90 [0.10ms]
+[2026-05-09 13:19:44] SCORE Agent1 (yellow): Final=198.9, Time=86.2, Moves(60)=0.7, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:44] SCORE Agent2 (purple): Final=187.8, Time=75.1, Moves(60)=0.7, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:45] MOVE 121: Agent1 (yellow) 41->52 [0.12ms]
+[2026-05-09 13:19:45] SCORE Agent1 (yellow): Final=199.3, Time=85.7, Moves(61)=0.7, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:45] SCORE Agent2 (purple): Final=187.8, Time=75.1, Moves(60)=0.7, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:45] MOVE 122: Agent2 (purple) 81->80 [0.11ms]
+[2026-05-09 13:19:45] SCORE Agent1 (yellow): Final=199.3, Time=85.7, Moves(61)=0.7, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:45] SCORE Agent2 (purple): Final=188.3, Time=74.6, Moves(61)=0.7, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:46] MOVE 123: Agent1 (yellow) 52->41 [0.16ms]
+[2026-05-09 13:19:46] SCORE Agent1 (yellow): Final=197.8, Time=85.1, Moves(62)=0.6, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:46] SCORE Agent2 (purple): Final=188.3, Time=74.6, Moves(61)=0.7, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:46] MOVE 124: Agent2 (purple) 109->107 [0.25ms]
+[2026-05-09 13:19:46] SCORE Agent1 (yellow): Final=197.8, Time=85.1, Moves(62)=0.6, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:46] SCORE Agent2 (purple): Final=189.8, Time=74.1, Moves(62)=0.6, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:46] MOVE 125: Agent1 (yellow) 25->37 [0.37ms]
+[2026-05-09 13:19:46] SCORE Agent1 (yellow): Final=198.7, Time=85.1, Moves(63)=0.6, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:46] SCORE Agent2 (purple): Final=189.8, Time=74.1, Moves(62)=0.6, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:47] MOVE 126: Agent2 (purple) 73->63 [0.14ms]
+[2026-05-09 13:19:47] SCORE Agent1 (yellow): Final=198.7, Time=85.1, Moves(63)=0.6, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:47] SCORE Agent2 (purple): Final=190.2, Time=73.6, Moves(63)=0.6, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:47] MOVE 127: Agent1 (yellow) 41->52 [0.44ms]
+[2026-05-09 13:19:47] SCORE Agent1 (yellow): Final=199.6, Time=85.1, Moves(64)=0.6, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:47] SCORE Agent2 (purple): Final=190.2, Time=73.6, Moves(63)=0.6, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:47] MOVE 128: Agent2 (purple) 90->102 [0.26ms]
+[2026-05-09 13:19:47] SCORE Agent1 (yellow): Final=199.6, Time=85.1, Moves(64)=0.6, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:47] SCORE Agent2 (purple): Final=189.7, Time=73.1, Moves(64)=0.6, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:47] MOVE 129: Agent1 (yellow) 52->41 [0.12ms]
+[2026-05-09 13:19:47] SCORE Agent1 (yellow): Final=198.6, Time=85.0, Moves(65)=0.5, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:47] SCORE Agent2 (purple): Final=189.7, Time=73.1, Moves(64)=0.6, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:48] MOVE 130: Agent2 (purple) 85->84 [0.11ms]
+[2026-05-09 13:19:48] SCORE Agent1 (yellow): Final=198.6, Time=85.0, Moves(65)=0.5, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:48] SCORE Agent2 (purple): Final=190.2, Time=72.6, Moves(65)=0.5, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:19:48] MOVE 131: Agent1 (yellow) 75->76 [0.20ms]
+[2026-05-09 13:19:48] SCORE Agent1 (yellow): Final=199.5, Time=85.0, Moves(66)=0.5, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:48] SCORE Agent2 (purple): Final=190.2, Time=72.6, Moves(65)=0.5, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:19:48] MOVE 132: Agent2 (purple) 107->109 [0.13ms]
+[2026-05-09 13:19:48] SCORE Agent1 (yellow): Final=199.5, Time=85.0, Moves(66)=0.5, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:48] SCORE Agent2 (purple): Final=187.6, Time=72.1, Moves(66)=0.5, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:48] MOVE 133: Agent1 (yellow) 91->90 [0.11ms]
+[2026-05-09 13:19:48] SCORE Agent1 (yellow): Final=198.4, Time=85.0, Moves(67)=0.5, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:48] SCORE Agent2 (purple): Final=187.6, Time=72.1, Moves(66)=0.5, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:49] MOVE 134: Agent2 (purple) 55->64 [0.12ms]
+[2026-05-09 13:19:49] SCORE Agent1 (yellow): Final=198.4, Time=85.0, Moves(67)=0.5, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:49] SCORE Agent2 (purple): Final=187.1, Time=71.6, Moves(67)=0.5, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:49] MOVE 135: Agent1 (yellow) 36->35 [0.15ms]
+[2026-05-09 13:19:49] SCORE Agent1 (yellow): Final=197.4, Time=84.9, Moves(68)=0.4, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:49] SCORE Agent2 (purple): Final=187.1, Time=71.6, Moves(67)=0.5, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:49] MOVE 136: Agent2 (purple) 80->91 [0.12ms]
+[2026-05-09 13:19:49] SCORE Agent1 (yellow): Final=197.4, Time=84.9, Moves(68)=0.4, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:49] SCORE Agent2 (purple): Final=186.6, Time=71.2, Moves(68)=0.4, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:49] MOVE 137: Agent1 (yellow) 38->49 [0.12ms]
+[2026-05-09 13:19:49] SCORE Agent1 (yellow): Final=198.3, Time=84.9, Moves(69)=0.4, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:49] SCORE Agent2 (purple): Final=186.6, Time=71.2, Moves(68)=0.4, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:50] MOVE 138: Agent2 (purple) 64->55 [0.12ms]
+[2026-05-09 13:19:50] SCORE Agent1 (yellow): Final=198.3, Time=84.9, Moves(69)=0.4, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:50] SCORE Agent2 (purple): Final=186.1, Time=70.6, Moves(69)=0.4, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:50] MOVE 139: Agent1 (yellow) 48->47 [0.14ms]
+[2026-05-09 13:19:50] SCORE Agent1 (yellow): Final=197.3, Time=84.9, Moves(70)=0.4, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:50] SCORE Agent2 (purple): Final=186.1, Time=70.6, Moves(69)=0.4, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:50] MOVE 140: Agent2 (purple) 102->111 [0.88ms]
+[2026-05-09 13:19:50] SCORE Agent1 (yellow): Final=197.3, Time=84.9, Moves(70)=0.4, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:50] SCORE Agent2 (purple): Final=184.5, Time=70.1, Moves(70)=0.4, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:51] MOVE 141: Agent1 (yellow) 49->38 [0.18ms]
+[2026-05-09 13:19:51] SCORE Agent1 (yellow): Final=195.8, Time=84.4, Moves(71)=0.4, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:51] SCORE Agent2 (purple): Final=184.5, Time=70.1, Moves(70)=0.4, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:51] MOVE 142: Agent2 (purple) 111->112 [0.24ms]
+[2026-05-09 13:19:51] SCORE Agent1 (yellow): Final=195.8, Time=84.4, Moves(71)=0.4, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:51] SCORE Agent2 (purple): Final=183.4, Time=70.1, Moves(71)=0.4, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:51] MOVE 143: Agent1 (yellow) 41->52 [0.33ms]
+[2026-05-09 13:19:51] SCORE Agent1 (yellow): Final=196.3, Time=83.9, Moves(72)=0.3, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:51] SCORE Agent2 (purple): Final=183.4, Time=70.1, Moves(71)=0.4, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:52] MOVE 144: Agent2 (purple) 63->73 [0.13ms]
+[2026-05-09 13:19:52] SCORE Agent1 (yellow): Final=196.3, Time=83.9, Moves(72)=0.3, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:52] SCORE Agent2 (purple): Final=182.3, Time=70.0, Moves(72)=0.3, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:52] MOVE 145: Agent1 (yellow) 52->41 [0.28ms]
+[2026-05-09 13:19:52] SCORE Agent1 (yellow): Final=194.8, Time=83.5, Moves(73)=0.3, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:52] SCORE Agent2 (purple): Final=182.3, Time=70.0, Moves(72)=0.3, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:52] MOVE 146: Agent2 (purple) 60->70 [0.13ms]
+[2026-05-09 13:19:52] SCORE Agent1 (yellow): Final=194.8, Time=83.5, Moves(73)=0.3, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:52] SCORE Agent2 (purple): Final=181.2, Time=69.9, Moves(73)=0.3, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:53] MOVE 147: Agent1 (yellow) 37->77 [0.26ms]
+[2026-05-09 13:19:53] SCORE Agent1 (yellow): Final=196.3, Time=83.0, Moves(74)=0.3, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:53] SCORE Agent2 (purple): Final=181.2, Time=69.9, Moves(73)=0.3, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:53] MOVE 148: Agent2 (purple) 70->60 [0.15ms]
+[2026-05-09 13:19:53] SCORE Agent1 (yellow): Final=196.3, Time=83.0, Moves(74)=0.3, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:53] SCORE Agent2 (purple): Final=182.1, Time=69.8, Moves(74)=0.3, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:53] MOVE 149: Agent1 (yellow) 77->88 [0.14ms]
+[2026-05-09 13:19:53] SCORE Agent1 (yellow): Final=195.9, Time=82.6, Moves(75)=0.2, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:53] SCORE Agent2 (purple): Final=182.1, Time=69.8, Moves(74)=0.3, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:53] MOVE 150: Agent2 (purple) 109->107 [0.16ms]
+[2026-05-09 13:19:53] SCORE Agent1 (yellow): Final=195.9, Time=82.6, Moves(75)=0.2, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:53] SCORE Agent2 (purple): Final=183.9, Time=69.7, Moves(75)=0.2, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:54] MOVE 151: Agent1 (yellow) 47->56 [0.17ms]
+[2026-05-09 13:19:54] SCORE Agent1 (yellow): Final=195.4, Time=82.2, Moves(76)=0.2, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:54] SCORE Agent2 (purple): Final=183.9, Time=69.7, Moves(75)=0.2, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:54] MOVE 152: Agent2 (purple) 91->80 [0.11ms]
+[2026-05-09 13:19:54] SCORE Agent1 (yellow): Final=195.4, Time=82.2, Moves(76)=0.2, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:54] SCORE Agent2 (purple): Final=183.8, Time=69.6, Moves(76)=0.2, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:54] MOVE 153: Agent1 (yellow) 38->48 [0.10ms]
+[2026-05-09 13:19:54] SCORE Agent1 (yellow): Final=195.0, Time=81.8, Moves(77)=0.2, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:54] SCORE Agent2 (purple): Final=183.8, Time=69.6, Moves(76)=0.2, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:54] MOVE 154: Agent2 (purple) 60->70 [1.44ms]
+[2026-05-09 13:19:54] SCORE Agent1 (yellow): Final=195.0, Time=81.8, Moves(77)=0.2, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:54] SCORE Agent2 (purple): Final=182.7, Time=69.5, Moves(77)=0.2, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:55] MOVE 155: Agent1 (yellow) 56->46 [0.10ms]
+[2026-05-09 13:19:55] SCORE Agent1 (yellow): Final=193.5, Time=81.3, Moves(78)=0.2, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:55] SCORE Agent2 (purple): Final=182.7, Time=69.5, Moves(77)=0.2, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:55] MOVE 156: Agent2 (purple) 70->60 [0.12ms]
+[2026-05-09 13:19:55] SCORE Agent1 (yellow): Final=193.5, Time=81.3, Moves(78)=0.2, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:55] SCORE Agent2 (purple): Final=183.5, Time=69.4, Moves(78)=0.2, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:55] MOVE 157: Agent1 (yellow) 65->56 [0.14ms]
+[2026-05-09 13:19:55] SCORE Agent1 (yellow): Final=193.1, Time=80.9, Moves(79)=0.2, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:55] SCORE Agent2 (purple): Final=183.5, Time=69.4, Moves(78)=0.2, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:55] MOVE 158: Agent2 (purple) 112->116 [0.24ms]
+[2026-05-09 13:19:55] SCORE Agent1 (yellow): Final=193.1, Time=80.9, Moves(79)=0.2, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:55] SCORE Agent2 (purple): Final=182.4, Time=69.2, Moves(79)=0.2, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:56] MOVE 159: Agent1 (yellow) 56->65 [0.21ms]
+[2026-05-09 13:19:56] SCORE Agent1 (yellow): Final=192.7, Time=80.6, Moves(80)=0.2, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:56] SCORE Agent2 (purple): Final=182.4, Time=69.2, Moves(79)=0.2, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:56] MOVE 160: Agent2 (purple) 116->112 [1.47ms]
+[2026-05-09 13:19:56] SCORE Agent1 (yellow): Final=192.7, Time=80.6, Moves(80)=0.2, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:56] SCORE Agent2 (purple): Final=183.2, Time=69.1, Moves(80)=0.2, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:56] MOVE 161: Agent1 (yellow) 41->52 [0.18ms]
+[2026-05-09 13:19:56] SCORE Agent1 (yellow): Final=193.3, Time=80.2, Moves(81)=0.1, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:56] SCORE Agent2 (purple): Final=183.2, Time=69.1, Moves(80)=0.2, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:56] MOVE 162: Agent2 (purple) 84->82 [0.11ms]
+[2026-05-09 13:19:56] SCORE Agent1 (yellow): Final=193.3, Time=80.2, Moves(81)=0.1, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:56] SCORE Agent2 (purple): Final=185.1, Time=68.9, Moves(81)=0.1, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:57] MOVE 163: Agent1 (yellow) 52->41 [0.12ms]
+[2026-05-09 13:19:57] SCORE Agent1 (yellow): Final=191.9, Time=79.8, Moves(82)=0.1, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:57] SCORE Agent2 (purple): Final=185.1, Time=68.9, Moves(81)=0.1, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:57] MOVE 164: Agent2 (purple) 60->70 [0.11ms]
+[2026-05-09 13:19:57] SCORE Agent1 (yellow): Final=191.9, Time=79.8, Moves(82)=0.1, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:57] SCORE Agent2 (purple): Final=183.9, Time=68.8, Moves(82)=0.1, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:57] MOVE 165: Agent1 (yellow) 48->47 [0.10ms]
+[2026-05-09 13:19:57] SCORE Agent1 (yellow): Final=190.5, Time=79.4, Moves(83)=0.1, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:57] SCORE Agent2 (purple): Final=183.9, Time=68.8, Moves(82)=0.1, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:57] MOVE 166: Agent2 (purple) 70->60 [1.63ms]
+[2026-05-09 13:19:57] SCORE Agent1 (yellow): Final=190.5, Time=79.4, Moves(83)=0.1, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:57] SCORE Agent2 (purple): Final=184.8, Time=68.7, Moves(83)=0.1, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:58] MOVE 167: Agent1 (yellow) 90->91 [0.10ms]
+[2026-05-09 13:19:58] SCORE Agent1 (yellow): Final=191.1, Time=79.0, Moves(84)=0.1, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:58] SCORE Agent2 (purple): Final=184.8, Time=68.7, Moves(83)=0.1, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:19:58] MOVE 168: Agent2 (purple) 80->81 [0.12ms]
+[2026-05-09 13:19:58] SCORE Agent1 (yellow): Final=191.1, Time=79.0, Moves(84)=0.1, Pins(0)=0.0, Dist=112.0
+[2026-05-09 13:19:58] SCORE Agent2 (purple): Final=183.6, Time=68.5, Moves(84)=0.1, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:58] MOVE 169: Agent1 (yellow) 91->90 [0.14ms]
+[2026-05-09 13:19:58] SCORE Agent1 (yellow): Final=189.8, Time=78.7, Moves(85)=0.1, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:58] SCORE Agent2 (purple): Final=183.6, Time=68.5, Moves(84)=0.1, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:19:58] MOVE 170: Agent2 (purple) 112->113 [0.18ms]
+[2026-05-09 13:19:58] SCORE Agent1 (yellow): Final=189.8, Time=78.7, Moves(85)=0.1, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:58] SCORE Agent2 (purple): Final=182.4, Time=68.3, Moves(85)=0.1, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:59] MOVE 171: Agent1 (yellow) 88->77 [0.15ms]
+[2026-05-09 13:19:59] SCORE Agent1 (yellow): Final=189.4, Time=78.3, Moves(86)=0.1, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:59] SCORE Agent2 (purple): Final=182.4, Time=68.3, Moves(85)=0.1, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:19:59] MOVE 172: Agent2 (purple) 60->70 [0.28ms]
+[2026-05-09 13:19:59] SCORE Agent1 (yellow): Final=189.4, Time=78.3, Moves(86)=0.1, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:59] SCORE Agent2 (purple): Final=181.2, Time=68.2, Moves(86)=0.1, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:19:59] MOVE 173: Agent1 (yellow) 41->51 [0.10ms]
+[2026-05-09 13:19:59] SCORE Agent1 (yellow): Final=189.0, Time=78.0, Moves(87)=0.1, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:19:59] SCORE Agent2 (purple): Final=181.2, Time=68.2, Moves(86)=0.1, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:00] MOVE 174: Agent2 (purple) 70->60 [0.13ms]
+[2026-05-09 13:20:00] SCORE Agent1 (yellow): Final=189.0, Time=78.0, Moves(87)=0.1, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:20:00] SCORE Agent2 (purple): Final=182.0, Time=68.0, Moves(87)=0.1, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:20:00] MOVE 175: Agent1 (yellow) 35->75 [0.15ms]
+[2026-05-09 13:20:00] SCORE Agent1 (yellow): Final=190.7, Time=77.6, Moves(88)=0.1, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:00] SCORE Agent2 (purple): Final=182.0, Time=68.0, Moves(87)=0.1, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:20:00] MOVE 176: Agent2 (purple) 113->112 [0.13ms]
+[2026-05-09 13:20:00] SCORE Agent1 (yellow): Final=190.7, Time=77.6, Moves(88)=0.1, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:00] SCORE Agent2 (purple): Final=182.8, Time=67.8, Moves(88)=0.1, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:20:00] MOVE 177: Agent1 (yellow) 51->41 [0.09ms]
+[2026-05-09 13:20:00] SCORE Agent1 (yellow): Final=190.4, Time=77.3, Moves(89)=0.1, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:00] SCORE Agent2 (purple): Final=182.8, Time=67.8, Moves(88)=0.1, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:20:01] MOVE 178: Agent2 (purple) 60->70 [0.11ms]
+[2026-05-09 13:20:01] SCORE Agent1 (yellow): Final=190.4, Time=77.3, Moves(89)=0.1, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:01] SCORE Agent2 (purple): Final=181.7, Time=67.6, Moves(89)=0.1, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:20:01] MOVE 179: Agent1 (yellow) 77->88 [0.12ms]
+[2026-05-09 13:20:01] SCORE Agent1 (yellow): Final=190.0, Time=77.0, Moves(90)=0.0, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:01] SCORE Agent2 (purple): Final=181.7, Time=67.6, Moves(89)=0.1, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:20:01] MOVE 180: Agent2 (purple) 70->60 [0.12ms]
+[2026-05-09 13:20:01] SCORE Agent1 (yellow): Final=190.0, Time=77.0, Moves(90)=0.0, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:01] SCORE Agent2 (purple): Final=182.5, Time=67.4, Moves(90)=0.0, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:20:01] MOVE 181: Agent1 (yellow) 90->91 [0.13ms]
+[2026-05-09 13:20:01] SCORE Agent1 (yellow): Final=190.7, Time=76.7, Moves(91)=0.0, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:20:01] SCORE Agent2 (purple): Final=182.5, Time=67.4, Moves(90)=0.0, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:20:02] MOVE 182: Agent2 (purple) 82->103 [0.16ms]
+[2026-05-09 13:20:02] SCORE Agent1 (yellow): Final=190.7, Time=76.7, Moves(91)=0.0, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:20:02] SCORE Agent2 (purple): Final=184.2, Time=67.2, Moves(91)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:20:02] MOVE 183: Agent1 (yellow) 41->51 [0.12ms]
+[2026-05-09 13:20:02] SCORE Agent1 (yellow): Final=190.4, Time=76.4, Moves(92)=0.0, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:20:02] SCORE Agent2 (purple): Final=184.2, Time=67.2, Moves(91)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:20:02] MOVE 184: Agent2 (purple) 103->90 [0.11ms]
+[2026-05-09 13:20:02] SCORE Agent1 (yellow): Final=190.4, Time=76.4, Moves(92)=0.0, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:20:02] SCORE Agent2 (purple): Final=185.0, Time=66.9, Moves(92)=0.0, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:20:02] MOVE 185: Agent1 (yellow) 51->41 [0.10ms]
+[2026-05-09 13:20:02] SCORE Agent1 (yellow): Final=190.1, Time=76.1, Moves(93)=0.0, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:20:02] SCORE Agent2 (purple): Final=185.0, Time=66.9, Moves(92)=0.0, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:20:03] MOVE 186: Agent2 (purple) 90->103 [0.10ms]
+[2026-05-09 13:20:03] SCORE Agent1 (yellow): Final=190.1, Time=76.1, Moves(93)=0.0, Pins(0)=0.0, Dist=114.0
+[2026-05-09 13:20:03] SCORE Agent2 (purple): Final=183.7, Time=66.7, Moves(93)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:20:03] MOVE 187: Agent1 (yellow) 91->90 [0.13ms]
+[2026-05-09 13:20:03] SCORE Agent1 (yellow): Final=188.8, Time=75.8, Moves(94)=0.0, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:03] SCORE Agent2 (purple): Final=183.7, Time=66.7, Moves(93)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:20:03] MOVE 188: Agent2 (purple) 73->63 [0.16ms]
+[2026-05-09 13:20:03] SCORE Agent1 (yellow): Final=188.8, Time=75.8, Moves(94)=0.0, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:03] SCORE Agent2 (purple): Final=184.5, Time=66.4, Moves(94)=0.0, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:20:04] MOVE 189: Agent1 (yellow) 41->51 [0.16ms]
+[2026-05-09 13:20:04] SCORE Agent1 (yellow): Final=188.6, Time=75.5, Moves(95)=0.0, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:04] SCORE Agent2 (purple): Final=184.5, Time=66.4, Moves(94)=0.0, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:20:04] MOVE 190: Agent2 (purple) 60->70 [0.14ms]
+[2026-05-09 13:20:04] SCORE Agent1 (yellow): Final=188.6, Time=75.5, Moves(95)=0.0, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:04] SCORE Agent2 (purple): Final=183.2, Time=66.2, Moves(95)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:20:04] MOVE 191: Agent1 (yellow) 51->41 [0.64ms]
+[2026-05-09 13:20:04] SCORE Agent1 (yellow): Final=188.3, Time=75.3, Moves(96)=0.0, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:04] SCORE Agent2 (purple): Final=183.2, Time=66.2, Moves(95)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:20:04] MOVE 192: Agent2 (purple) 70->60 [0.11ms]
+[2026-05-09 13:20:04] SCORE Agent1 (yellow): Final=188.3, Time=75.3, Moves(96)=0.0, Pins(0)=0.0, Dist=113.0
+[2026-05-09 13:20:04] SCORE Agent2 (purple): Final=184.0, Time=65.9, Moves(96)=0.0, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:20:05] MOVE 193: Agent1 (yellow) 46->48 [0.47ms]
+[2026-05-09 13:20:05] SCORE Agent1 (yellow): Final=190.0, Time=75.0, Moves(97)=0.0, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:20:05] SCORE Agent2 (purple): Final=184.0, Time=65.9, Moves(96)=0.0, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:20:05] MOVE 194: Agent2 (purple) 60->70 [0.13ms]
+[2026-05-09 13:20:05] SCORE Agent1 (yellow): Final=190.0, Time=75.0, Moves(97)=0.0, Pins(0)=0.0, Dist=115.0
+[2026-05-09 13:20:05] SCORE Agent2 (purple): Final=182.7, Time=65.7, Moves(97)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:20:05] MOVE 195: Agent1 (yellow) 90->91 [0.11ms]
+[2026-05-09 13:20:05] SCORE Agent1 (yellow): Final=190.7, Time=74.7, Moves(98)=0.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:20:05] SCORE Agent2 (purple): Final=182.7, Time=65.7, Moves(97)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:20:05] SCORE Agent1 (yellow): Final=190.7, Time=74.7, Moves(98)=0.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:20:05] SCORE Agent2 (purple): Final=182.7, Time=65.7, Moves(97)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:20:05] GAME TIME LIMIT REACHED.
+[2026-05-09 13:20:06] SCORE Agent1 (yellow): Final=190.7, Time=74.7, Moves(98)=0.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:20:06] SCORE Agent2 (purple): Final=182.7, Time=65.7, Moves(97)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-09 13:20:06] GAME TIME LIMIT REACHED.

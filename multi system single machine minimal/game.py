@@ -51,7 +51,7 @@ random.shuffle(PRIMARY_COLOURS)
 COMPLEMENT = {'red': 'blue', 'lawn green': 'gray0', 'yellow': 'purple'}
 MAX_PLAYERS = 6
 TURN_TIMEOUT_SEC = 10
-GAME_TIME_LIMIT_SEC = 60
+GAME_TIME_LIMIT_SEC = 300
 
 
 # ==========================================================

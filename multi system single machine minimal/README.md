@@ -30,8 +30,26 @@ GAME_TIME_LIMIT_SEC :: Total allowed game time. This is currently set arbitraril
 Run player.py in terminal 2/3/4...
 Once you create required number of players, press Enter in each terminal to start playing.
 
-Current game logic is player requests server for list of valid moves, and chooses one move at random from the list. 
-This is marked as 'PLAYING LOGIC' in the code.
+Current player logic requests legal moves from the server and selects from those moves only.
+By default `player.py` uses the masked PPO policy if a checkpoint exists, and otherwise falls back to random legal moves.
+Use `--agent random` for the old baseline, or `--agent human` for manual network play.
 
 [You'll need to replace the code inside 'PLAYING LOGIC' to your logic.]
+
+# PPO / RL commands
+
+Train or resume PPO locally in this folder:
+```
+python rl/train_ppo.py --total-timesteps 20000
+```
+
+Run a PPO-controlled network player:
+```
+python player.py --agent ppo --name Bot --auto-start
+```
+
+Run a human-controlled network player:
+```
+python player.py --agent human --name Human
+```
 

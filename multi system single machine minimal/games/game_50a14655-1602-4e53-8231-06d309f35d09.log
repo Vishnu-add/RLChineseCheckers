@@ -1,0 +1,750 @@
+[2026-05-09 13:31:46] GAME CREATED
+[2026-05-09 13:32:09] PLAYER JOINED: Agent1 as red
+[2026-05-09 13:32:16] PLAYER JOINED: Random_Agent as blue
+[2026-05-09 13:32:18] PLAYER START: Random_Agent (blue)
+[2026-05-09 13:32:20] PLAYER START: Agent1 (red)
+[2026-05-09 13:32:20] GAME START — turn order ['red', 'blue']
+[2026-05-09 13:32:24] MOVE 1: Agent1 (red) 115->104 [0.18ms]
+[2026-05-09 13:32:24] SCORE Agent1 (red): Final=188.3, Time=96.3, Moves(1)=0.0, Pins(0)=0.0, Dist=92.0
+[2026-05-09 13:32:24] SCORE Random_Agent (blue): Final=0.0, Time=0.0, Moves(0)=0.0, Pins(0)=0.0, Dist=0.0
+[2026-05-09 13:32:24] MOVE 2: Random_Agent (blue) 5->16 [0.10ms]
+[2026-05-09 13:32:24] SCORE Agent1 (red): Final=188.3, Time=96.3, Moves(1)=0.0, Pins(0)=0.0, Dist=92.0
+[2026-05-09 13:32:24] SCORE Random_Agent (blue): Final=191.6, Time=99.6, Moves(1)=0.0, Pins(0)=0.0, Dist=92.0
+[2026-05-09 13:32:24] MOVE 3: Agent1 (red) 113->105 [0.14ms]
+[2026-05-09 13:32:24] SCORE Agent1 (red): Final=189.2, Time=96.2, Moves(2)=0.0, Pins(0)=0.0, Dist=93.0
+[2026-05-09 13:32:24] SCORE Random_Agent (blue): Final=191.6, Time=99.6, Moves(1)=0.0, Pins(0)=0.0, Dist=92.0
+[2026-05-09 13:32:25] MOVE 4: Random_Agent (blue) 7->15 [0.11ms]
+[2026-05-09 13:32:25] SCORE Agent1 (red): Final=189.2, Time=96.2, Moves(2)=0.0, Pins(0)=0.0, Dist=93.0
+[2026-05-09 13:32:25] SCORE Random_Agent (blue): Final=192.2, Time=99.2, Moves(2)=0.0, Pins(0)=0.0, Dist=93.0
+[2026-05-09 13:32:25] MOVE 5: Agent1 (red) 116->103 [0.17ms]
+[2026-05-09 13:32:25] SCORE Agent1 (red): Final=191.1, Time=96.1, Moves(3)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:32:25] SCORE Random_Agent (blue): Final=192.2, Time=99.2, Moves(2)=0.0, Pins(0)=0.0, Dist=93.0
+[2026-05-09 13:32:25] MOVE 6: Random_Agent (blue) 2->5 [0.12ms]
+[2026-05-09 13:32:25] SCORE Agent1 (red): Final=191.1, Time=96.1, Moves(3)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:32:25] SCORE Random_Agent (blue): Final=192.7, Time=98.7, Moves(3)=0.0, Pins(0)=0.0, Dist=94.0
+[2026-05-09 13:32:25] MOVE 7: Agent1 (red) 112->90 [0.11ms]
+[2026-05-09 13:32:25] SCORE Agent1 (red): Final=193.1, Time=96.1, Moves(4)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:32:25] SCORE Random_Agent (blue): Final=192.7, Time=98.7, Moves(3)=0.0, Pins(0)=0.0, Dist=94.0
+[2026-05-09 13:32:26] MOVE 8: Random_Agent (blue) 16->29 [0.12ms]
+[2026-05-09 13:32:26] SCORE Agent1 (red): Final=193.1, Time=96.1, Moves(4)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:32:26] SCORE Random_Agent (blue): Final=193.3, Time=98.3, Moves(4)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:32:26] MOVE 9: Agent1 (red) 117->113 [0.10ms]
+[2026-05-09 13:32:26] SCORE Agent1 (red): Final=193.9, Time=95.9, Moves(5)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:32:26] SCORE Random_Agent (blue): Final=193.3, Time=98.3, Moves(4)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:32:26] MOVE 10: Random_Agent (blue) 0->2 [0.16ms]
+[2026-05-09 13:32:26] SCORE Agent1 (red): Final=193.9, Time=95.9, Moves(5)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:32:26] SCORE Random_Agent (blue): Final=193.9, Time=97.9, Moves(5)=0.0, Pins(0)=0.0, Dist=96.0
+[2026-05-09 13:32:27] MOVE 11: Agent1 (red) 120->79 [0.15ms]
+[2026-05-09 13:32:27] SCORE Agent1 (red): Final=199.8, Time=95.8, Moves(6)=0.0, Pins(0)=0.0, Dist=104.0
+[2026-05-09 13:32:27] SCORE Random_Agent (blue): Final=193.9, Time=97.9, Moves(5)=0.0, Pins(0)=0.0, Dist=96.0
+[2026-05-09 13:32:27] MOVE 12: Random_Agent (blue) 2->0 [0.16ms]
+[2026-05-09 13:32:27] SCORE Agent1 (red): Final=199.8, Time=95.8, Moves(6)=0.0, Pins(0)=0.0, Dist=104.0
+[2026-05-09 13:32:27] SCORE Random_Agent (blue): Final=192.5, Time=97.5, Moves(6)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:32:27] MOVE 13: Agent1 (red) 79->80 [5.90ms]
+[2026-05-09 13:32:27] SCORE Agent1 (red): Final=199.6, Time=95.6, Moves(7)=0.0, Pins(0)=0.0, Dist=104.0
+[2026-05-09 13:32:27] SCORE Random_Agent (blue): Final=192.5, Time=97.5, Moves(6)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:32:27] MOVE 14: Random_Agent (blue) 6->30 [0.38ms]
+[2026-05-09 13:32:27] SCORE Agent1 (red): Final=199.6, Time=95.6, Moves(7)=0.0, Pins(0)=0.0, Dist=104.0
+[2026-05-09 13:32:27] SCORE Random_Agent (blue): Final=194.2, Time=97.2, Moves(7)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:32:28] MOVE 15: Agent1 (red) 111->70 [0.12ms]
+[2026-05-09 13:32:28] SCORE Agent1 (red): Final=203.4, Time=95.4, Moves(8)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:28] SCORE Random_Agent (blue): Final=194.2, Time=97.2, Moves(7)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:32:28] MOVE 16: Random_Agent (blue) 1->2 [0.11ms]
+[2026-05-09 13:32:28] SCORE Agent1 (red): Final=203.4, Time=95.4, Moves(8)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:28] SCORE Random_Agent (blue): Final=193.9, Time=96.9, Moves(8)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:32:28] MOVE 17: Agent1 (red) 70->60 [0.16ms]
+[2026-05-09 13:32:28] SCORE Agent1 (red): Final=204.2, Time=95.2, Moves(9)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:28] SCORE Random_Agent (blue): Final=193.9, Time=96.9, Moves(8)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:32:28] MOVE 18: Random_Agent (blue) 2->27 [0.12ms]
+[2026-05-09 13:32:28] SCORE Agent1 (red): Final=204.2, Time=95.2, Moves(9)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:28] SCORE Random_Agent (blue): Final=197.6, Time=96.6, Moves(9)=0.0, Pins(0)=0.0, Dist=101.0
+[2026-05-09 13:32:29] MOVE 19: Agent1 (red) 60->70 [0.11ms]
+[2026-05-09 13:32:29] SCORE Agent1 (red): Final=202.9, Time=94.9, Moves(10)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:29] SCORE Random_Agent (blue): Final=197.6, Time=96.6, Moves(9)=0.0, Pins(0)=0.0, Dist=101.0
+[2026-05-09 13:32:29] MOVE 20: Random_Agent (blue) 30->1 [0.12ms]
+[2026-05-09 13:32:29] SCORE Agent1 (red): Final=202.9, Time=94.9, Moves(10)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:29] SCORE Random_Agent (blue): Final=193.3, Time=96.3, Moves(10)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:32:29] MOVE 21: Agent1 (red) 70->60 [0.11ms]
+[2026-05-09 13:32:29] SCORE Agent1 (red): Final=203.7, Time=94.7, Moves(11)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:29] SCORE Random_Agent (blue): Final=193.3, Time=96.3, Moves(10)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:32:30] MOVE 22: Random_Agent (blue) 9->2 [0.21ms]
+[2026-05-09 13:32:30] SCORE Agent1 (red): Final=203.7, Time=94.7, Moves(11)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:30] SCORE Random_Agent (blue): Final=191.1, Time=96.1, Moves(11)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:32:30] MOVE 23: Agent1 (red) 60->70 [0.11ms]
+[2026-05-09 13:32:30] SCORE Agent1 (red): Final=202.4, Time=94.4, Moves(12)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:30] SCORE Random_Agent (blue): Final=191.1, Time=96.1, Moves(11)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:32:30] MOVE 24: Random_Agent (blue) 4->40 [0.12ms]
+[2026-05-09 13:32:30] SCORE Agent1 (red): Final=202.4, Time=94.4, Moves(12)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:30] SCORE Random_Agent (blue): Final=194.8, Time=95.8, Moves(12)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:32:30] MOVE 25: Agent1 (red) 70->60 [0.12ms]
+[2026-05-09 13:32:30] SCORE Agent1 (red): Final=203.1, Time=94.1, Moves(13)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:30] SCORE Random_Agent (blue): Final=194.8, Time=95.8, Moves(12)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:32:31] MOVE 26: Random_Agent (blue) 27->28 [0.13ms]
+[2026-05-09 13:32:31] SCORE Agent1 (red): Final=203.1, Time=94.1, Moves(13)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:31] SCORE Random_Agent (blue): Final=194.6, Time=95.6, Moves(13)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:32:31] MOVE 27: Agent1 (red) 60->70 [0.11ms]
+[2026-05-09 13:32:31] SCORE Agent1 (red): Final=201.8, Time=93.8, Moves(14)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:31] SCORE Random_Agent (blue): Final=194.6, Time=95.6, Moves(13)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-09 13:32:31] MOVE 28: Random_Agent (blue) 15->6 [0.12ms]
+[2026-05-09 13:32:31] SCORE Agent1 (red): Final=201.8, Time=93.8, Moves(14)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:31] SCORE Random_Agent (blue): Final=193.4, Time=95.4, Moves(14)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:32:31] MOVE 29: Agent1 (red) 70->60 [0.11ms]
+[2026-05-09 13:32:31] SCORE Agent1 (red): Final=202.5, Time=93.5, Moves(15)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:31] SCORE Random_Agent (blue): Final=193.4, Time=95.4, Moves(14)=0.0, Pins(0)=0.0, Dist=98.0
+[2026-05-09 13:32:32] MOVE 30: Random_Agent (blue) 40->4 [0.31ms]
+[2026-05-09 13:32:32] SCORE Agent1 (red): Final=202.5, Time=93.5, Moves(15)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:32] SCORE Random_Agent (blue): Final=189.2, Time=95.2, Moves(15)=0.0, Pins(0)=0.0, Dist=94.0
+[2026-05-09 13:32:32] MOVE 31: Agent1 (red) 60->70 [0.12ms]
+[2026-05-09 13:32:32] SCORE Agent1 (red): Final=201.2, Time=93.2, Moves(16)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:32] SCORE Random_Agent (blue): Final=189.2, Time=95.2, Moves(15)=0.0, Pins(0)=0.0, Dist=94.0
+[2026-05-09 13:32:32] MOVE 32: Random_Agent (blue) 3->14 [0.12ms]
+[2026-05-09 13:32:32] SCORE Agent1 (red): Final=201.2, Time=93.2, Moves(16)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:32] SCORE Random_Agent (blue): Final=191.0, Time=95.0, Moves(16)=0.0, Pins(0)=0.0, Dist=96.0
+[2026-05-09 13:32:32] MOVE 33: Agent1 (red) 70->60 [0.12ms]
+[2026-05-09 13:32:32] SCORE Agent1 (red): Final=201.8, Time=92.8, Moves(17)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:32] SCORE Random_Agent (blue): Final=191.0, Time=95.0, Moves(16)=0.0, Pins(0)=0.0, Dist=96.0
+[2026-05-09 13:32:33] MOVE 34: Random_Agent (blue) 1->3 [0.12ms]
+[2026-05-09 13:32:33] SCORE Agent1 (red): Final=201.8, Time=92.8, Moves(17)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:33] SCORE Random_Agent (blue): Final=191.8, Time=94.8, Moves(17)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:32:33] MOVE 35: Agent1 (red) 60->70 [0.28ms]
+[2026-05-09 13:32:33] SCORE Agent1 (red): Final=200.4, Time=92.4, Moves(18)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:33] SCORE Random_Agent (blue): Final=191.8, Time=94.8, Moves(17)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:32:33] MOVE 36: Random_Agent (blue) 8->1 [0.21ms]
+[2026-05-09 13:32:33] SCORE Agent1 (red): Final=200.4, Time=92.4, Moves(18)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:33] SCORE Random_Agent (blue): Final=189.7, Time=94.7, Moves(18)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:32:34] MOVE 37: Agent1 (red) 70->60 [0.11ms]
+[2026-05-09 13:32:34] SCORE Agent1 (red): Final=201.1, Time=92.1, Moves(19)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:34] SCORE Random_Agent (blue): Final=189.7, Time=94.7, Moves(18)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-09 13:32:34] MOVE 38: Random_Agent (blue) 29->40 [16.40ms]
+[2026-05-09 13:32:34] SCORE Agent1 (red): Final=201.1, Time=92.1, Moves(19)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:34] SCORE Random_Agent (blue): Final=190.5, Time=94.5, Moves(19)=0.0, Pins(0)=0.0, Dist=96.0
+[2026-05-09 13:32:34] MOVE 39: Agent1 (red) 60->70 [0.13ms]
+[2026-05-09 13:32:34] SCORE Agent1 (red): Final=199.7, Time=91.7, Moves(20)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:34] SCORE Random_Agent (blue): Final=190.5, Time=94.5, Moves(19)=0.0, Pins(0)=0.0, Dist=96.0
+[2026-05-09 13:32:34] MOVE 40: Random_Agent (blue) 14->13 [0.28ms]
+[2026-05-09 13:32:34] SCORE Agent1 (red): Final=199.7, Time=91.7, Moves(20)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:34] SCORE Random_Agent (blue): Final=190.3, Time=94.3, Moves(20)=0.0, Pins(0)=0.0, Dist=96.0
+[2026-05-09 13:32:35] MOVE 41: Agent1 (red) 70->60 [0.27ms]
+[2026-05-09 13:32:35] SCORE Agent1 (red): Final=200.4, Time=91.4, Moves(21)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:35] SCORE Random_Agent (blue): Final=190.3, Time=94.3, Moves(20)=0.0, Pins(0)=0.0, Dist=96.0
+[2026-05-09 13:32:35] MOVE 42: Random_Agent (blue) 4->8 [0.51ms]
+[2026-05-09 13:32:35] SCORE Agent1 (red): Final=200.4, Time=91.4, Moves(21)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:35] SCORE Random_Agent (blue): Final=191.1, Time=94.1, Moves(21)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:32:35] MOVE 43: Agent1 (red) 60->70 [0.30ms]
+[2026-05-09 13:32:35] SCORE Agent1 (red): Final=199.1, Time=91.1, Moves(22)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:35] SCORE Random_Agent (blue): Final=191.1, Time=94.1, Moves(21)=0.0, Pins(0)=0.0, Dist=97.0
+[2026-05-09 13:32:35] MOVE 44: Random_Agent (blue) 5->41 [0.11ms]
+[2026-05-09 13:32:35] SCORE Agent1 (red): Final=199.1, Time=91.1, Moves(22)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:35] SCORE Random_Agent (blue): Final=194.9, Time=93.9, Moves(22)=0.0, Pins(0)=0.0, Dist=101.0
+[2026-05-09 13:32:36] MOVE 45: Agent1 (red) 70->60 [0.11ms]
+[2026-05-09 13:32:36] SCORE Agent1 (red): Final=199.8, Time=90.8, Moves(23)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:36] SCORE Random_Agent (blue): Final=194.9, Time=93.9, Moves(22)=0.0, Pins(0)=0.0, Dist=101.0
+[2026-05-09 13:32:36] MOVE 46: Random_Agent (blue) 28->112 [0.12ms]
+[2026-05-09 13:32:36] SCORE Agent1 (red): Final=199.8, Time=90.8, Moves(23)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:36] SCORE Random_Agent (blue): Final=302.7, Time=93.7, Moves(23)=0.0, Pins(1)=100.0, Dist=109.0
+[2026-05-09 13:32:36] MOVE 47: Agent1 (red) 60->70 [0.14ms]
+[2026-05-09 13:32:36] SCORE Agent1 (red): Final=198.5, Time=90.5, Moves(24)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:36] SCORE Random_Agent (blue): Final=302.7, Time=93.7, Moves(23)=0.0, Pins(1)=100.0, Dist=109.0
+[2026-05-09 13:32:36] MOVE 48: Random_Agent (blue) 0->5 [0.12ms]
+[2026-05-09 13:32:36] SCORE Agent1 (red): Final=198.5, Time=90.5, Moves(24)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:36] SCORE Random_Agent (blue): Final=304.5, Time=93.5, Moves(24)=0.0, Pins(1)=100.0, Dist=111.0
+[2026-05-09 13:32:37] MOVE 49: Agent1 (red) 70->60 [0.12ms]
+[2026-05-09 13:32:37] SCORE Agent1 (red): Final=199.2, Time=90.2, Moves(25)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:37] SCORE Random_Agent (blue): Final=304.5, Time=93.5, Moves(24)=0.0, Pins(1)=100.0, Dist=111.0
+[2026-05-09 13:32:37] MOVE 50: Random_Agent (blue) 6->15 [0.12ms]
+[2026-05-09 13:32:37] SCORE Agent1 (red): Final=199.2, Time=90.2, Moves(25)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:37] SCORE Random_Agent (blue): Final=305.3, Time=93.3, Moves(25)=0.0, Pins(1)=100.0, Dist=112.0
+[2026-05-09 13:32:37] MOVE 51: Agent1 (red) 103->91 [0.14ms]
+[2026-05-09 13:32:37] SCORE Agent1 (red): Final=199.9, Time=89.9, Moves(26)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:37] SCORE Random_Agent (blue): Final=305.3, Time=93.3, Moves(25)=0.0, Pins(1)=100.0, Dist=112.0
+[2026-05-09 13:32:37] MOVE 52: Random_Agent (blue) 1->69 [0.11ms]
+[2026-05-09 13:32:37] SCORE Agent1 (red): Final=199.9, Time=89.9, Moves(26)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:37] SCORE Random_Agent (blue): Final=313.1, Time=93.1, Moves(26)=0.0, Pins(1)=100.0, Dist=120.0
+[2026-05-09 13:32:38] MOVE 53: Agent1 (red) 60->70 [0.11ms]
+[2026-05-09 13:32:38] SCORE Agent1 (red): Final=198.6, Time=89.6, Moves(27)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:38] SCORE Random_Agent (blue): Final=313.1, Time=93.1, Moves(26)=0.0, Pins(1)=100.0, Dist=120.0
+[2026-05-09 13:32:38] MOVE 54: Random_Agent (blue) 40->42 [0.12ms]
+[2026-05-09 13:32:38] SCORE Agent1 (red): Final=198.6, Time=89.6, Moves(27)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:38] SCORE Random_Agent (blue): Final=312.9, Time=92.9, Moves(27)=0.0, Pins(1)=100.0, Dist=120.0
+[2026-05-09 13:32:38] MOVE 55: Agent1 (red) 70->60 [0.12ms]
+[2026-05-09 13:32:38] SCORE Agent1 (red): Final=199.2, Time=89.2, Moves(28)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:38] SCORE Random_Agent (blue): Final=312.9, Time=92.9, Moves(27)=0.0, Pins(1)=100.0, Dist=120.0
+[2026-05-09 13:32:38] MOVE 56: Random_Agent (blue) 2->7 [0.14ms]
+[2026-05-09 13:32:38] SCORE Agent1 (red): Final=199.2, Time=89.2, Moves(28)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:38] SCORE Random_Agent (blue): Final=314.7, Time=92.7, Moves(28)=0.0, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:39] MOVE 57: Agent1 (red) 91->103 [0.12ms]
+[2026-05-09 13:32:39] SCORE Agent1 (red): Final=197.9, Time=88.9, Moves(29)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:39] SCORE Random_Agent (blue): Final=314.7, Time=92.7, Moves(28)=0.0, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:39] MOVE 58: Random_Agent (blue) 42->40 [0.12ms]
+[2026-05-09 13:32:39] SCORE Agent1 (red): Final=197.9, Time=88.9, Moves(29)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:39] SCORE Random_Agent (blue): Final=314.4, Time=92.4, Moves(29)=0.0, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:39] MOVE 59: Agent1 (red) 118->116 [0.13ms]
+[2026-05-09 13:32:39] SCORE Agent1 (red): Final=198.6, Time=88.6, Moves(30)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:39] SCORE Random_Agent (blue): Final=314.4, Time=92.4, Moves(29)=0.0, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:39] MOVE 60: Random_Agent (blue) 13->14 [0.14ms]
+[2026-05-09 13:32:39] SCORE Agent1 (red): Final=198.6, Time=88.6, Moves(30)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:39] SCORE Random_Agent (blue): Final=314.2, Time=92.2, Moves(30)=0.0, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:40] MOVE 61: Agent1 (red) 60->81 [0.15ms]
+[2026-05-09 13:32:40] SCORE Agent1 (red): Final=196.3, Time=88.3, Moves(31)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:40] SCORE Random_Agent (blue): Final=314.2, Time=92.2, Moves(30)=0.0, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:40] MOVE 62: Random_Agent (blue) 14->6 [0.10ms]
+[2026-05-09 13:32:40] SCORE Agent1 (red): Final=196.3, Time=88.3, Moves(31)=0.0, Pins(0)=0.0, Dist=108.0
+[2026-05-09 13:32:40] SCORE Random_Agent (blue): Final=313.0, Time=92.0, Moves(31)=0.0, Pins(1)=100.0, Dist=121.0
+[2026-05-09 13:32:40] MOVE 63: Agent1 (red) 81->60 [0.15ms]
+[2026-05-09 13:32:40] SCORE Agent1 (red): Final=198.0, Time=88.0, Moves(32)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:40] SCORE Random_Agent (blue): Final=313.0, Time=92.0, Moves(31)=0.0, Pins(1)=100.0, Dist=121.0
+[2026-05-09 13:32:41] MOVE 64: Random_Agent (blue) 7->9 [0.10ms]
+[2026-05-09 13:32:41] SCORE Agent1 (red): Final=198.0, Time=88.0, Moves(32)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:41] SCORE Random_Agent (blue): Final=312.8, Time=91.8, Moves(32)=0.0, Pins(1)=100.0, Dist=121.0
+[2026-05-09 13:32:41] MOVE 65: Agent1 (red) 60->70 [0.27ms]
+[2026-05-09 13:32:41] SCORE Agent1 (red): Final=196.7, Time=87.7, Moves(33)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:41] SCORE Random_Agent (blue): Final=312.8, Time=91.8, Moves(32)=0.0, Pins(1)=100.0, Dist=121.0
+[2026-05-09 13:32:41] MOVE 66: Random_Agent (blue) 69->71 [1.59ms]
+[2026-05-09 13:32:41] SCORE Agent1 (red): Final=196.7, Time=87.7, Moves(33)=0.0, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:41] SCORE Random_Agent (blue): Final=312.6, Time=91.6, Moves(33)=0.0, Pins(1)=100.0, Dist=121.0
+[2026-05-09 13:32:41] MOVE 67: Agent1 (red) 70->60 [0.16ms]
+[2026-05-09 13:32:41] SCORE Agent1 (red): Final=197.5, Time=87.4, Moves(34)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:41] SCORE Random_Agent (blue): Final=312.6, Time=91.6, Moves(33)=0.0, Pins(1)=100.0, Dist=121.0
+[2026-05-09 13:32:42] MOVE 68: Random_Agent (blue) 40->51 [0.15ms]
+[2026-05-09 13:32:42] SCORE Agent1 (red): Final=197.5, Time=87.4, Moves(34)=0.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:42] SCORE Random_Agent (blue): Final=313.4, Time=91.3, Moves(34)=0.0, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:42] MOVE 69: Agent1 (red) 103->91 [0.22ms]
+[2026-05-09 13:32:42] SCORE Agent1 (red): Final=198.2, Time=87.2, Moves(35)=0.0, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:32:42] SCORE Random_Agent (blue): Final=313.4, Time=91.3, Moves(34)=0.0, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:42] MOVE 70: Random_Agent (blue) 15->16 [0.17ms]
+[2026-05-09 13:32:42] SCORE Agent1 (red): Final=198.2, Time=87.2, Moves(35)=0.0, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:32:42] SCORE Random_Agent (blue): Final=313.2, Time=91.1, Moves(35)=0.0, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:42] MOVE 71: Agent1 (red) 91->7 [0.16ms]
+[2026-05-09 13:32:42] SCORE Agent1 (red): Final=305.9, Time=86.8, Moves(36)=0.1, Pins(1)=100.0, Dist=119.0
+[2026-05-09 13:32:42] SCORE Random_Agent (blue): Final=313.2, Time=91.1, Moves(35)=0.0, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:43] MOVE 72: Random_Agent (blue) 9->2 [0.10ms]
+[2026-05-09 13:32:43] SCORE Agent1 (red): Final=305.9, Time=86.8, Moves(36)=0.1, Pins(1)=100.0, Dist=119.0
+[2026-05-09 13:32:43] SCORE Random_Agent (blue): Final=311.0, Time=90.9, Moves(36)=0.1, Pins(1)=100.0, Dist=120.0
+[2026-05-09 13:32:43] MOVE 73: Agent1 (red) 7->91 [0.11ms]
+[2026-05-09 13:32:43] SCORE Agent1 (red): Final=197.7, Time=86.5, Moves(37)=0.1, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:32:43] SCORE Random_Agent (blue): Final=311.0, Time=90.9, Moves(36)=0.1, Pins(1)=100.0, Dist=120.0
+[2026-05-09 13:32:43] MOVE 74: Random_Agent (blue) 112->115 [0.19ms]
+[2026-05-09 13:32:43] SCORE Agent1 (red): Final=197.7, Time=86.5, Moves(37)=0.1, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:32:43] SCORE Random_Agent (blue): Final=310.8, Time=90.7, Moves(37)=0.1, Pins(1)=100.0, Dist=120.0
+[2026-05-09 13:32:43] MOVE 75: Agent1 (red) 91->7 [0.11ms]
+[2026-05-09 13:32:43] SCORE Agent1 (red): Final=305.4, Time=86.2, Moves(38)=0.2, Pins(1)=100.0, Dist=119.0
+[2026-05-09 13:32:43] SCORE Random_Agent (blue): Final=310.8, Time=90.7, Moves(37)=0.1, Pins(1)=100.0, Dist=120.0
+[2026-05-09 13:32:44] MOVE 76: Random_Agent (blue) 3->1 [0.11ms]
+[2026-05-09 13:32:44] SCORE Agent1 (red): Final=305.4, Time=86.2, Moves(38)=0.2, Pins(1)=100.0, Dist=119.0
+[2026-05-09 13:32:44] SCORE Random_Agent (blue): Final=309.7, Time=90.4, Moves(38)=0.2, Pins(1)=100.0, Dist=119.0
+[2026-05-09 13:32:44] MOVE 77: Agent1 (red) 7->91 [0.14ms]
+[2026-05-09 13:32:44] SCORE Agent1 (red): Final=197.3, Time=85.9, Moves(39)=0.3, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:32:44] SCORE Random_Agent (blue): Final=309.7, Time=90.4, Moves(38)=0.2, Pins(1)=100.0, Dist=119.0
+[2026-05-09 13:32:44] MOVE 78: Random_Agent (blue) 51->50 [0.11ms]
+[2026-05-09 13:32:44] SCORE Agent1 (red): Final=197.3, Time=85.9, Moves(39)=0.3, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:32:44] SCORE Random_Agent (blue): Final=309.6, Time=90.2, Moves(39)=0.3, Pins(1)=100.0, Dist=119.0
+[2026-05-09 13:32:45] MOVE 79: Agent1 (red) 60->70 [0.17ms]
+[2026-05-09 13:32:45] SCORE Agent1 (red): Final=196.0, Time=85.6, Moves(40)=0.5, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:45] SCORE Random_Agent (blue): Final=309.6, Time=90.2, Moves(39)=0.3, Pins(1)=100.0, Dist=119.0
+[2026-05-09 13:32:45] MOVE 80: Random_Agent (blue) 16->28 [0.18ms]
+[2026-05-09 13:32:45] SCORE Agent1 (red): Final=196.0, Time=85.6, Moves(40)=0.5, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:45] SCORE Random_Agent (blue): Final=310.5, Time=90.1, Moves(40)=0.5, Pins(1)=100.0, Dist=120.0
+[2026-05-09 13:32:45] MOVE 81: Agent1 (red) 70->60 [0.11ms]
+[2026-05-09 13:32:45] SCORE Agent1 (red): Final=196.9, Time=85.3, Moves(41)=0.6, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:32:45] SCORE Random_Agent (blue): Final=310.5, Time=90.1, Moves(40)=0.5, Pins(1)=100.0, Dist=120.0
+[2026-05-09 13:32:45] MOVE 82: Random_Agent (blue) 5->16 [0.11ms]
+[2026-05-09 13:32:45] SCORE Agent1 (red): Final=196.9, Time=85.3, Moves(41)=0.6, Pins(0)=0.0, Dist=111.0
+[2026-05-09 13:32:45] SCORE Random_Agent (blue): Final=312.5, Time=89.9, Moves(41)=0.6, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:46] MOVE 83: Agent1 (red) 91->103 [0.11ms]
+[2026-05-09 13:32:46] SCORE Agent1 (red): Final=195.7, Time=84.9, Moves(42)=0.8, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:46] SCORE Random_Agent (blue): Final=312.5, Time=89.9, Moves(41)=0.6, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:46] MOVE 84: Random_Agent (blue) 115->118 [0.12ms]
+[2026-05-09 13:32:46] SCORE Agent1 (red): Final=195.7, Time=84.9, Moves(42)=0.8, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:46] SCORE Random_Agent (blue): Final=312.4, Time=89.7, Moves(42)=0.8, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:46] MOVE 85: Agent1 (red) 60->70 [0.12ms]
+[2026-05-09 13:32:46] SCORE Agent1 (red): Final=194.5, Time=84.6, Moves(43)=0.9, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:46] SCORE Random_Agent (blue): Final=312.4, Time=89.7, Moves(42)=0.8, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:46] MOVE 86: Random_Agent (blue) 2->4 [0.22ms]
+[2026-05-09 13:32:46] SCORE Agent1 (red): Final=194.5, Time=84.6, Moves(43)=0.9, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:46] SCORE Random_Agent (blue): Final=313.3, Time=89.5, Moves(43)=0.9, Pins(1)=100.0, Dist=123.0
+[2026-05-09 13:32:47] MOVE 87: Agent1 (red) 70->60 [0.17ms]
+[2026-05-09 13:32:47] SCORE Agent1 (red): Final=195.3, Time=84.3, Moves(44)=1.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:47] SCORE Random_Agent (blue): Final=313.3, Time=89.5, Moves(43)=0.9, Pins(1)=100.0, Dist=123.0
+[2026-05-09 13:32:47] MOVE 88: Random_Agent (blue) 50->70 [0.15ms]
+[2026-05-09 13:32:47] SCORE Agent1 (red): Final=195.3, Time=84.3, Moves(44)=1.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:47] SCORE Random_Agent (blue): Final=315.3, Time=89.3, Moves(44)=1.0, Pins(1)=100.0, Dist=125.0
+[2026-05-09 13:32:47] MOVE 89: Agent1 (red) 90->30 [0.25ms]
+[2026-05-09 13:32:47] SCORE Agent1 (red): Final=201.0, Time=84.0, Moves(45)=1.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:32:47] SCORE Random_Agent (blue): Final=315.3, Time=89.3, Moves(44)=1.0, Pins(1)=100.0, Dist=125.0
+[2026-05-09 13:32:47] MOVE 90: Random_Agent (blue) 4->42 [0.35ms]
+[2026-05-09 13:32:47] SCORE Agent1 (red): Final=201.0, Time=84.0, Moves(45)=1.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:32:47] SCORE Random_Agent (blue): Final=319.1, Time=89.1, Moves(45)=1.0, Pins(1)=100.0, Dist=129.0
+[2026-05-09 13:32:48] MOVE 91: Agent1 (red) 30->90 [0.24ms]
+[2026-05-09 13:32:48] SCORE Agent1 (red): Final=194.6, Time=83.6, Moves(46)=1.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:48] SCORE Random_Agent (blue): Final=319.1, Time=89.1, Moves(45)=1.0, Pins(1)=100.0, Dist=129.0
+[2026-05-09 13:32:48] MOVE 92: Random_Agent (blue) 42->52 [0.52ms]
+[2026-05-09 13:32:48] SCORE Agent1 (red): Final=194.6, Time=83.6, Moves(46)=1.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:48] SCORE Random_Agent (blue): Final=320.0, Time=89.0, Moves(46)=1.0, Pins(1)=100.0, Dist=130.0
+[2026-05-09 13:32:48] MOVE 93: Agent1 (red) 80->15 [0.11ms]
+[2026-05-09 13:32:48] SCORE Agent1 (red): Final=200.2, Time=83.2, Moves(47)=1.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:32:48] SCORE Random_Agent (blue): Final=320.0, Time=89.0, Moves(46)=1.0, Pins(1)=100.0, Dist=130.0
+[2026-05-09 13:32:48] MOVE 94: Random_Agent (blue) 118->115 [0.16ms]
+[2026-05-09 13:32:48] SCORE Agent1 (red): Final=200.2, Time=83.2, Moves(47)=1.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:32:48] SCORE Random_Agent (blue): Final=319.8, Time=88.8, Moves(47)=1.0, Pins(1)=100.0, Dist=130.0
+[2026-05-09 13:32:49] MOVE 95: Agent1 (red) 15->80 [0.19ms]
+[2026-05-09 13:32:49] SCORE Agent1 (red): Final=193.8, Time=82.8, Moves(48)=1.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:49] SCORE Random_Agent (blue): Final=319.8, Time=88.8, Moves(47)=1.0, Pins(1)=100.0, Dist=130.0
+[2026-05-09 13:32:49] MOVE 96: Random_Agent (blue) 8->9 [0.10ms]
+[2026-05-09 13:32:49] SCORE Agent1 (red): Final=193.8, Time=82.8, Moves(48)=1.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:49] SCORE Random_Agent (blue): Final=319.7, Time=88.7, Moves(48)=1.0, Pins(1)=100.0, Dist=130.0
+[2026-05-09 13:32:49] MOVE 97: Agent1 (red) 80->15 [0.11ms]
+[2026-05-09 13:32:49] SCORE Agent1 (red): Final=199.3, Time=82.4, Moves(49)=1.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:32:49] SCORE Random_Agent (blue): Final=319.7, Time=88.7, Moves(48)=1.0, Pins(1)=100.0, Dist=130.0
+[2026-05-09 13:32:49] MOVE 98: Random_Agent (blue) 115->106 [0.13ms]
+[2026-05-09 13:32:49] SCORE Agent1 (red): Final=199.3, Time=82.4, Moves(49)=1.0, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:32:49] SCORE Random_Agent (blue): Final=218.6, Time=88.6, Moves(49)=1.0, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:32:50] MOVE 99: Agent1 (red) 15->80 [0.42ms]
+[2026-05-09 13:32:50] SCORE Agent1 (red): Final=192.9, Time=81.9, Moves(50)=1.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:50] SCORE Random_Agent (blue): Final=218.6, Time=88.6, Moves(49)=1.0, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:32:50] MOVE 100: Random_Agent (blue) 9->18 [16.08ms]
+[2026-05-09 13:32:50] SCORE Agent1 (red): Final=192.9, Time=81.9, Moves(50)=1.0, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:50] SCORE Random_Agent (blue): Final=219.5, Time=88.5, Moves(50)=1.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:32:50] MOVE 101: Agent1 (red) 80->15 [0.11ms]
+[2026-05-09 13:32:50] SCORE Agent1 (red): Final=198.5, Time=81.5, Moves(51)=0.9, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:32:50] SCORE Random_Agent (blue): Final=219.5, Time=88.5, Moves(50)=1.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:32:50] MOVE 102: Random_Agent (blue) 18->30 [0.15ms]
+[2026-05-09 13:32:50] SCORE Agent1 (red): Final=198.5, Time=81.5, Moves(51)=0.9, Pins(0)=0.0, Dist=116.0
+[2026-05-09 13:32:50] SCORE Random_Agent (blue): Final=220.3, Time=88.4, Moves(51)=0.9, Pins(0)=0.0, Dist=131.0
+[2026-05-09 13:32:51] MOVE 103: Agent1 (red) 15->80 [0.11ms]
+[2026-05-09 13:32:51] SCORE Agent1 (red): Final=192.1, Time=81.2, Moves(52)=0.9, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:51] SCORE Random_Agent (blue): Final=220.3, Time=88.4, Moves(51)=0.9, Pins(0)=0.0, Dist=131.0
+[2026-05-09 13:32:51] MOVE 104: Random_Agent (blue) 70->50 [0.11ms]
+[2026-05-09 13:32:51] SCORE Agent1 (red): Final=192.1, Time=81.2, Moves(52)=0.9, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:51] SCORE Random_Agent (blue): Final=218.2, Time=88.2, Moves(52)=0.9, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:32:51] MOVE 105: Agent1 (red) 60->70 [0.11ms]
+[2026-05-09 13:32:51] SCORE Agent1 (red): Final=190.7, Time=80.8, Moves(53)=0.9, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:51] SCORE Random_Agent (blue): Final=218.2, Time=88.2, Moves(52)=0.9, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:32:51] MOVE 106: Random_Agent (blue) 28->27 [0.20ms]
+[2026-05-09 13:32:51] SCORE Agent1 (red): Final=190.7, Time=80.8, Moves(53)=0.9, Pins(0)=0.0, Dist=109.0
+[2026-05-09 13:32:51] SCORE Random_Agent (blue): Final=218.0, Time=88.1, Moves(53)=0.9, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:32:52] MOVE 107: Agent1 (red) 70->60 [0.16ms]
+[2026-05-09 13:32:52] SCORE Agent1 (red): Final=191.4, Time=80.5, Moves(54)=0.9, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:52] SCORE Random_Agent (blue): Final=218.0, Time=88.1, Moves(53)=0.9, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:32:52] MOVE 108: Random_Agent (blue) 41->29 [0.30ms]
+[2026-05-09 13:32:52] SCORE Agent1 (red): Final=191.4, Time=80.5, Moves(54)=0.9, Pins(0)=0.0, Dist=110.0
+[2026-05-09 13:32:52] SCORE Random_Agent (blue): Final=216.8, Time=87.9, Moves(54)=0.9, Pins(0)=0.0, Dist=128.0
+[2026-05-09 13:32:52] MOVE 109: Agent1 (red) 60->3 [0.15ms]
+[2026-05-09 13:32:52] SCORE Agent1 (red): Final=296.0, Time=80.1, Moves(55)=0.9, Pins(1)=100.0, Dist=115.0
+[2026-05-09 13:32:52] SCORE Random_Agent (blue): Final=216.8, Time=87.9, Moves(54)=0.9, Pins(0)=0.0, Dist=128.0
+[2026-05-09 13:32:53] MOVE 110: Random_Agent (blue) 27->14 [0.23ms]
+[2026-05-09 13:32:53] SCORE Agent1 (red): Final=296.0, Time=80.1, Moves(55)=0.9, Pins(1)=100.0, Dist=115.0
+[2026-05-09 13:32:53] SCORE Random_Agent (blue): Final=215.6, Time=87.8, Moves(55)=0.9, Pins(0)=0.0, Dist=127.0
+[2026-05-09 13:32:53] MOVE 111: Agent1 (red) 113->93 [0.13ms]
+[2026-05-09 13:32:53] SCORE Agent1 (red): Final=297.6, Time=79.7, Moves(56)=0.8, Pins(1)=100.0, Dist=117.0
+[2026-05-09 13:32:53] SCORE Random_Agent (blue): Final=215.6, Time=87.8, Moves(55)=0.9, Pins(0)=0.0, Dist=127.0
+[2026-05-09 13:32:53] MOVE 112: Random_Agent (blue) 6->15 [0.13ms]
+[2026-05-09 13:32:53] SCORE Agent1 (red): Final=297.6, Time=79.7, Moves(56)=0.8, Pins(1)=100.0, Dist=117.0
+[2026-05-09 13:32:53] SCORE Random_Agent (blue): Final=216.4, Time=87.6, Moves(56)=0.8, Pins(0)=0.0, Dist=128.0
+[2026-05-09 13:32:53] MOVE 113: Agent1 (red) 105->61 [0.13ms]
+[2026-05-09 13:32:53] SCORE Agent1 (red): Final=301.2, Time=79.4, Moves(57)=0.8, Pins(1)=100.0, Dist=121.0
+[2026-05-09 13:32:53] SCORE Random_Agent (blue): Final=216.4, Time=87.6, Moves(56)=0.8, Pins(0)=0.0, Dist=128.0
+[2026-05-09 13:32:54] MOVE 114: Random_Agent (blue) 29->40 [0.21ms]
+[2026-05-09 13:32:54] SCORE Agent1 (red): Final=301.2, Time=79.4, Moves(57)=0.8, Pins(1)=100.0, Dist=121.0
+[2026-05-09 13:32:54] SCORE Random_Agent (blue): Final=217.2, Time=87.4, Moves(57)=0.8, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:32:54] MOVE 115: Agent1 (red) 104->60 [0.13ms]
+[2026-05-09 13:32:54] SCORE Agent1 (red): Final=304.8, Time=79.0, Moves(58)=0.8, Pins(1)=100.0, Dist=125.0
+[2026-05-09 13:32:54] SCORE Random_Agent (blue): Final=217.2, Time=87.4, Moves(57)=0.8, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:32:54] MOVE 116: Random_Agent (blue) 15->17 [0.14ms]
+[2026-05-09 13:32:54] SCORE Agent1 (red): Final=304.8, Time=79.0, Moves(58)=0.8, Pins(1)=100.0, Dist=125.0
+[2026-05-09 13:32:54] SCORE Random_Agent (blue): Final=217.1, Time=87.3, Moves(58)=0.8, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:32:54] MOVE 117: Agent1 (red) 60->41 [0.12ms]
+[2026-05-09 13:32:54] SCORE Agent1 (red): Final=306.4, Time=78.7, Moves(59)=0.7, Pins(1)=100.0, Dist=127.0
+[2026-05-09 13:32:54] SCORE Random_Agent (blue): Final=217.1, Time=87.3, Moves(58)=0.8, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:32:55] MOVE 118: Random_Agent (blue) 1->6 [0.11ms]
+[2026-05-09 13:32:55] SCORE Agent1 (red): Final=306.4, Time=78.7, Moves(59)=0.7, Pins(1)=100.0, Dist=127.0
+[2026-05-09 13:32:55] SCORE Random_Agent (blue): Final=218.9, Time=87.1, Moves(59)=0.7, Pins(0)=0.0, Dist=131.0
+[2026-05-09 13:32:55] MOVE 119: Agent1 (red) 61->105 [0.14ms]
+[2026-05-09 13:32:55] SCORE Agent1 (red): Final=302.0, Time=78.3, Moves(60)=0.7, Pins(1)=100.0, Dist=123.0
+[2026-05-09 13:32:55] SCORE Random_Agent (blue): Final=218.9, Time=87.1, Moves(59)=0.7, Pins(0)=0.0, Dist=131.0
+[2026-05-09 13:32:55] MOVE 120: Random_Agent (blue) 106->81 [0.20ms]
+[2026-05-09 13:32:55] SCORE Agent1 (red): Final=302.0, Time=78.3, Moves(60)=0.7, Pins(1)=100.0, Dist=123.0
+[2026-05-09 13:32:55] SCORE Random_Agent (blue): Final=216.6, Time=86.9, Moves(60)=0.7, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:32:56] MOVE 121: Agent1 (red) 105->61 [0.16ms]
+[2026-05-09 13:32:56] SCORE Agent1 (red): Final=305.7, Time=78.0, Moves(61)=0.7, Pins(1)=100.0, Dist=127.0
+[2026-05-09 13:32:56] SCORE Random_Agent (blue): Final=216.6, Time=86.9, Moves(60)=0.7, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:32:56] MOVE 122: Random_Agent (blue) 14->27 [0.11ms]
+[2026-05-09 13:32:56] SCORE Agent1 (red): Final=305.7, Time=78.0, Moves(61)=0.7, Pins(1)=100.0, Dist=127.0
+[2026-05-09 13:32:56] SCORE Random_Agent (blue): Final=217.4, Time=86.7, Moves(61)=0.7, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:32:56] MOVE 123: Agent1 (red) 61->105 [0.12ms]
+[2026-05-09 13:32:56] SCORE Agent1 (red): Final=301.3, Time=77.7, Moves(62)=0.6, Pins(1)=100.0, Dist=123.0
+[2026-05-09 13:32:56] SCORE Random_Agent (blue): Final=217.4, Time=86.7, Moves(61)=0.7, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:32:56] MOVE 124: Random_Agent (blue) 71->72 [0.15ms]
+[2026-05-09 13:32:56] SCORE Agent1 (red): Final=301.3, Time=77.7, Moves(62)=0.6, Pins(1)=100.0, Dist=123.0
+[2026-05-09 13:32:56] SCORE Random_Agent (blue): Final=217.2, Time=86.5, Moves(62)=0.6, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:32:57] MOVE 125: Agent1 (red) 3->60 [0.12ms]
+[2026-05-09 13:32:57] SCORE Agent1 (red): Final=196.0, Time=77.4, Moves(63)=0.6, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:32:57] SCORE Random_Agent (blue): Final=217.2, Time=86.5, Moves(62)=0.6, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:32:57] MOVE 126: Random_Agent (blue) 40->61 [0.21ms]
+[2026-05-09 13:32:57] SCORE Agent1 (red): Final=196.0, Time=77.4, Moves(63)=0.6, Pins(0)=0.0, Dist=118.0
+[2026-05-09 13:32:57] SCORE Random_Agent (blue): Final=218.9, Time=86.3, Moves(63)=0.6, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:32:57] MOVE 127: Agent1 (red) 60->3 [0.14ms]
+[2026-05-09 13:32:57] SCORE Agent1 (red): Final=300.6, Time=77.1, Moves(64)=0.6, Pins(1)=100.0, Dist=123.0
+[2026-05-09 13:32:57] SCORE Random_Agent (blue): Final=218.9, Time=86.3, Moves(63)=0.6, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:32:57] MOVE 128: Random_Agent (blue) 6->14 [0.11ms]
+[2026-05-09 13:32:57] SCORE Agent1 (red): Final=300.6, Time=77.1, Moves(64)=0.6, Pins(1)=100.0, Dist=123.0
+[2026-05-09 13:32:57] SCORE Random_Agent (blue): Final=219.7, Time=86.1, Moves(64)=0.6, Pins(0)=0.0, Dist=133.0
+[2026-05-09 13:32:58] MOVE 129: Agent1 (red) 93->113 [0.25ms]
+[2026-05-09 13:32:58] SCORE Agent1 (red): Final=298.3, Time=76.7, Moves(65)=0.5, Pins(1)=100.0, Dist=121.0
+[2026-05-09 13:32:58] SCORE Random_Agent (blue): Final=219.7, Time=86.1, Moves(64)=0.6, Pins(0)=0.0, Dist=133.0
+[2026-05-09 13:32:58] MOVE 130: Random_Agent (blue) 14->60 [0.09ms]
+[2026-05-09 13:32:58] SCORE Agent1 (red): Final=298.3, Time=76.7, Moves(65)=0.5, Pins(1)=100.0, Dist=121.0
+[2026-05-09 13:32:58] SCORE Random_Agent (blue): Final=223.4, Time=85.9, Moves(65)=0.5, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:32:58] MOVE 131: Agent1 (red) 41->29 [0.11ms]
+[2026-05-09 13:32:58] SCORE Agent1 (red): Final=298.9, Time=76.4, Moves(66)=0.5, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:58] SCORE Random_Agent (blue): Final=223.4, Time=85.9, Moves(65)=0.5, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:32:58] MOVE 132: Random_Agent (blue) 60->41 [0.14ms]
+[2026-05-09 13:32:58] SCORE Agent1 (red): Final=298.9, Time=76.4, Moves(66)=0.5, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:58] SCORE Random_Agent (blue): Final=221.2, Time=85.7, Moves(66)=0.5, Pins(0)=0.0, Dist=135.0
+[2026-05-09 13:32:59] MOVE 133: Agent1 (red) 29->31 [0.15ms]
+[2026-05-09 13:32:59] SCORE Agent1 (red): Final=298.6, Time=76.1, Moves(67)=0.5, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:59] SCORE Random_Agent (blue): Final=221.2, Time=85.7, Moves(66)=0.5, Pins(0)=0.0, Dist=135.0
+[2026-05-09 13:32:59] MOVE 134: Random_Agent (blue) 61->40 [0.19ms]
+[2026-05-09 13:32:59] SCORE Agent1 (red): Final=298.6, Time=76.1, Moves(67)=0.5, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:59] SCORE Random_Agent (blue): Final=218.9, Time=85.5, Moves(67)=0.5, Pins(0)=0.0, Dist=133.0
+[2026-05-09 13:32:59] MOVE 135: Agent1 (red) 3->6 [0.20ms]
+[2026-05-09 13:32:59] SCORE Agent1 (red): Final=298.3, Time=75.8, Moves(68)=0.4, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:59] SCORE Random_Agent (blue): Final=218.9, Time=85.5, Moves(67)=0.5, Pins(0)=0.0, Dist=133.0
+[2026-05-09 13:32:59] MOVE 136: Random_Agent (blue) 40->29 [0.12ms]
+[2026-05-09 13:32:59] SCORE Agent1 (red): Final=298.3, Time=75.8, Moves(68)=0.4, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:32:59] SCORE Random_Agent (blue): Final=217.7, Time=85.2, Moves(68)=0.4, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:00] MOVE 137: Agent1 (red) 6->3 [0.25ms]
+[2026-05-09 13:33:00] SCORE Agent1 (red): Final=298.0, Time=75.6, Moves(69)=0.4, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:33:00] SCORE Random_Agent (blue): Final=217.7, Time=85.2, Moves(68)=0.4, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:00] MOVE 138: Random_Agent (blue) 17->18 [18.80ms]
+[2026-05-09 13:33:00] SCORE Agent1 (red): Final=298.0, Time=75.6, Moves(69)=0.4, Pins(1)=100.0, Dist=122.0
+[2026-05-09 13:33:00] SCORE Random_Agent (blue): Final=217.2, Time=84.8, Moves(69)=0.4, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:00] MOVE 139: Agent1 (red) 114->71 [27.01ms]
+[2026-05-09 13:33:00] SCORE Agent1 (red): Final=301.8, Time=75.4, Moves(70)=0.4, Pins(1)=100.0, Dist=126.0
+[2026-05-09 13:33:00] SCORE Random_Agent (blue): Final=217.2, Time=84.8, Moves(69)=0.4, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:01] MOVE 140: Random_Agent (blue) 16->17 [16.77ms]
+[2026-05-09 13:33:01] SCORE Agent1 (red): Final=301.8, Time=75.4, Moves(70)=0.4, Pins(1)=100.0, Dist=126.0
+[2026-05-09 13:33:01] SCORE Random_Agent (blue): Final=216.8, Time=84.4, Moves(70)=0.4, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:01] MOVE 141: Agent1 (red) 80->63 [11.88ms]
+[2026-05-09 13:33:01] SCORE Agent1 (red): Final=303.7, Time=75.3, Moves(71)=0.4, Pins(1)=100.0, Dist=128.0
+[2026-05-09 13:33:01] SCORE Random_Agent (blue): Final=216.8, Time=84.4, Moves(70)=0.4, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:01] MOVE 142: Random_Agent (blue) 52->51 [2.17ms]
+[2026-05-09 13:33:01] SCORE Agent1 (red): Final=303.7, Time=75.3, Moves(71)=0.4, Pins(1)=100.0, Dist=128.0
+[2026-05-09 13:33:01] SCORE Random_Agent (blue): Final=216.3, Time=84.0, Moves(71)=0.4, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:01] MOVE 143: Agent1 (red) 63->80 [3.70ms]
+[2026-05-09 13:33:01] SCORE Agent1 (red): Final=301.5, Time=75.2, Moves(72)=0.3, Pins(1)=100.0, Dist=126.0
+[2026-05-09 13:33:01] SCORE Random_Agent (blue): Final=216.3, Time=84.0, Moves(71)=0.4, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:02] MOVE 144: Random_Agent (blue) 30->28 [0.22ms]
+[2026-05-09 13:33:02] SCORE Agent1 (red): Final=301.5, Time=75.2, Moves(72)=0.3, Pins(1)=100.0, Dist=126.0
+[2026-05-09 13:33:02] SCORE Random_Agent (blue): Final=215.9, Time=83.6, Moves(72)=0.3, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:02] MOVE 145: Agent1 (red) 80->15 [0.13ms]
+[2026-05-09 13:33:02] SCORE Agent1 (red): Final=307.3, Time=75.0, Moves(73)=0.3, Pins(1)=100.0, Dist=132.0
+[2026-05-09 13:33:02] SCORE Random_Agent (blue): Final=215.9, Time=83.6, Moves(72)=0.3, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:02] MOVE 146: Random_Agent (blue) 17->16 [0.14ms]
+[2026-05-09 13:33:02] SCORE Agent1 (red): Final=307.3, Time=75.0, Moves(73)=0.3, Pins(1)=100.0, Dist=132.0
+[2026-05-09 13:33:02] SCORE Random_Agent (blue): Final=215.5, Time=83.2, Moves(73)=0.3, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:02] MOVE 147: Agent1 (red) 15->6 [0.11ms]
+[2026-05-09 13:33:02] SCORE Agent1 (red): Final=408.2, Time=74.9, Moves(74)=0.3, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:02] SCORE Random_Agent (blue): Final=215.5, Time=83.2, Moves(73)=0.3, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:03] MOVE 148: Random_Agent (blue) 41->42 [0.19ms]
+[2026-05-09 13:33:03] SCORE Agent1 (red): Final=408.2, Time=74.9, Moves(74)=0.3, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:03] SCORE Random_Agent (blue): Final=215.1, Time=82.9, Moves(74)=0.3, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:03] MOVE 149: Agent1 (red) 3->60 [0.14ms]
+[2026-05-09 13:33:03] SCORE Agent1 (red): Final=303.0, Time=74.7, Moves(75)=0.2, Pins(1)=100.0, Dist=128.0
+[2026-05-09 13:33:03] SCORE Random_Agent (blue): Final=215.1, Time=82.9, Moves(74)=0.3, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:03] MOVE 150: Random_Agent (blue) 50->59 [0.23ms]
+[2026-05-09 13:33:03] SCORE Agent1 (red): Final=303.0, Time=74.7, Moves(75)=0.2, Pins(1)=100.0, Dist=128.0
+[2026-05-09 13:33:03] SCORE Random_Agent (blue): Final=215.7, Time=82.5, Moves(75)=0.2, Pins(0)=0.0, Dist=133.0
+[2026-05-09 13:33:03] MOVE 151: Agent1 (red) 6->15 [0.18ms]
+[2026-05-09 13:33:04] SCORE Agent1 (red): Final=201.8, Time=74.6, Moves(76)=0.2, Pins(0)=0.0, Dist=127.0
+[2026-05-09 13:33:04] SCORE Random_Agent (blue): Final=215.7, Time=82.5, Moves(75)=0.2, Pins(0)=0.0, Dist=133.0
+[2026-05-09 13:33:04] MOVE 152: Random_Agent (blue) 51->49 [0.11ms]
+[2026-05-09 13:33:04] SCORE Agent1 (red): Final=201.8, Time=74.6, Moves(76)=0.2, Pins(0)=0.0, Dist=127.0
+[2026-05-09 13:33:04] SCORE Random_Agent (blue): Final=215.4, Time=82.2, Moves(76)=0.2, Pins(0)=0.0, Dist=133.0
+[2026-05-09 13:33:04] MOVE 153: Agent1 (red) 15->6 [0.97ms]
+[2026-05-09 13:33:04] SCORE Agent1 (red): Final=302.6, Time=74.4, Moves(77)=0.2, Pins(1)=100.0, Dist=128.0
+[2026-05-09 13:33:04] SCORE Random_Agent (blue): Final=215.4, Time=82.2, Moves(76)=0.2, Pins(0)=0.0, Dist=133.0
+[2026-05-09 13:33:04] MOVE 154: Random_Agent (blue) 29->41 [1.35ms]
+[2026-05-09 13:33:04] SCORE Agent1 (red): Final=302.6, Time=74.4, Moves(77)=0.2, Pins(1)=100.0, Dist=128.0
+[2026-05-09 13:33:04] SCORE Random_Agent (blue): Final=216.0, Time=81.8, Moves(77)=0.2, Pins(0)=0.0, Dist=134.0
+[2026-05-09 13:33:05] MOVE 155: Agent1 (red) 60->3 [0.12ms]
+[2026-05-09 13:33:05] SCORE Agent1 (red): Final=407.4, Time=74.2, Moves(78)=0.2, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:05] SCORE Random_Agent (blue): Final=216.0, Time=81.8, Moves(77)=0.2, Pins(0)=0.0, Dist=134.0
+[2026-05-09 13:33:05] MOVE 156: Random_Agent (blue) 49->69 [0.13ms]
+[2026-05-09 13:33:05] SCORE Agent1 (red): Final=407.4, Time=74.2, Moves(78)=0.2, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:05] SCORE Random_Agent (blue): Final=217.6, Time=81.4, Moves(78)=0.2, Pins(0)=0.0, Dist=136.0
+[2026-05-09 13:33:05] MOVE 157: Agent1 (red) 6->1 [0.15ms]
+[2026-05-09 13:33:05] SCORE Agent1 (red): Final=407.2, Time=74.1, Moves(79)=0.2, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:05] SCORE Random_Agent (blue): Final=217.6, Time=81.4, Moves(78)=0.2, Pins(0)=0.0, Dist=136.0
+[2026-05-09 13:33:05] MOVE 158: Random_Agent (blue) 16->15 [1.79ms]
+[2026-05-09 13:33:05] SCORE Agent1 (red): Final=407.2, Time=74.1, Moves(79)=0.2, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:05] SCORE Random_Agent (blue): Final=217.3, Time=81.1, Moves(79)=0.2, Pins(0)=0.0, Dist=136.0
+[2026-05-09 13:33:06] MOVE 159: Agent1 (red) 1->6 [0.17ms]
+[2026-05-09 13:33:06] SCORE Agent1 (red): Final=407.0, Time=73.9, Moves(80)=0.2, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:06] SCORE Random_Agent (blue): Final=217.3, Time=81.1, Moves(79)=0.2, Pins(0)=0.0, Dist=136.0
+[2026-05-09 13:33:06] MOVE 160: Random_Agent (blue) 72->82 [0.12ms]
+[2026-05-09 13:33:06] SCORE Agent1 (red): Final=407.0, Time=73.9, Moves(80)=0.2, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:06] SCORE Random_Agent (blue): Final=217.9, Time=80.7, Moves(80)=0.2, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:33:06] MOVE 161: Agent1 (red) 6->1 [0.11ms]
+[2026-05-09 13:33:06] SCORE Agent1 (red): Final=406.8, Time=73.7, Moves(81)=0.1, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:06] SCORE Random_Agent (blue): Final=217.9, Time=80.7, Moves(80)=0.2, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:33:06] MOVE 162: Random_Agent (blue) 42->40 [1.00ms]
+[2026-05-09 13:33:06] SCORE Agent1 (red): Final=406.8, Time=73.7, Moves(81)=0.1, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:06] SCORE Random_Agent (blue): Final=217.5, Time=80.4, Moves(81)=0.1, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:33:07] MOVE 163: Agent1 (red) 1->6 [0.13ms]
+[2026-05-09 13:33:07] SCORE Agent1 (red): Final=406.6, Time=73.5, Moves(82)=0.1, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:07] SCORE Random_Agent (blue): Final=217.5, Time=80.4, Moves(81)=0.1, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:33:07] MOVE 164: Random_Agent (blue) 40->17 [0.11ms]
+[2026-05-09 13:33:07] SCORE Agent1 (red): Final=406.6, Time=73.5, Moves(82)=0.1, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:07] SCORE Random_Agent (blue): Final=215.2, Time=80.1, Moves(82)=0.1, Pins(0)=0.0, Dist=135.0
+[2026-05-09 13:33:07] MOVE 165: Agent1 (red) 6->1 [0.25ms]
+[2026-05-09 13:33:07] SCORE Agent1 (red): Final=406.4, Time=73.3, Moves(83)=0.1, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:07] SCORE Random_Agent (blue): Final=215.2, Time=80.1, Moves(82)=0.1, Pins(0)=0.0, Dist=135.0
+[2026-05-09 13:33:08] MOVE 166: Random_Agent (blue) 27->39 [0.16ms]
+[2026-05-09 13:33:08] SCORE Agent1 (red): Final=406.4, Time=73.3, Moves(83)=0.1, Pins(2)=200.0, Dist=133.0
+[2026-05-09 13:33:08] SCORE Random_Agent (blue): Final=215.9, Time=79.7, Moves(83)=0.1, Pins(0)=0.0, Dist=136.0
+[2026-05-09 13:33:08] MOVE 167: Agent1 (red) 113->9 [0.16ms]
+[2026-05-09 13:33:08] SCORE Agent1 (red): Final=516.2, Time=73.1, Moves(84)=0.1, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:08] SCORE Random_Agent (blue): Final=215.9, Time=79.7, Moves(83)=0.1, Pins(0)=0.0, Dist=136.0
+[2026-05-09 13:33:08] MOVE 168: Random_Agent (blue) 15->16 [0.11ms]
+[2026-05-09 13:33:08] SCORE Agent1 (red): Final=516.2, Time=73.1, Moves(84)=0.1, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:08] SCORE Random_Agent (blue): Final=215.5, Time=79.4, Moves(84)=0.1, Pins(0)=0.0, Dist=136.0
+[2026-05-09 13:33:08] MOVE 169: Agent1 (red) 9->29 [0.18ms]
+[2026-05-09 13:33:08] SCORE Agent1 (red): Final=414.0, Time=72.9, Moves(85)=0.1, Pins(2)=200.0, Dist=141.0
+[2026-05-09 13:33:08] SCORE Random_Agent (blue): Final=215.5, Time=79.4, Moves(84)=0.1, Pins(0)=0.0, Dist=136.0
+[2026-05-09 13:33:09] MOVE 170: Random_Agent (blue) 81->70 [0.14ms]
+[2026-05-09 13:33:09] SCORE Agent1 (red): Final=414.0, Time=72.9, Moves(85)=0.1, Pins(2)=200.0, Dist=141.0
+[2026-05-09 13:33:09] SCORE Random_Agent (blue): Final=214.2, Time=79.1, Moves(85)=0.1, Pins(0)=0.0, Dist=135.0
+[2026-05-09 13:33:09] MOVE 171: Agent1 (red) 29->9 [0.21ms]
+[2026-05-09 13:33:09] SCORE Agent1 (red): Final=515.8, Time=72.7, Moves(86)=0.1, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:09] SCORE Random_Agent (blue): Final=214.2, Time=79.1, Moves(85)=0.1, Pins(0)=0.0, Dist=135.0
+[2026-05-09 13:33:09] MOVE 172: Random_Agent (blue) 39->38 [1.47ms]
+[2026-05-09 13:33:09] SCORE Agent1 (red): Final=515.8, Time=72.7, Moves(86)=0.1, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:09] SCORE Random_Agent (blue): Final=213.9, Time=78.8, Moves(86)=0.1, Pins(0)=0.0, Dist=135.0
+[2026-05-09 13:33:09] MOVE 173: Agent1 (red) 9->7 [0.16ms]
+[2026-05-09 13:33:09] SCORE Agent1 (red): Final=515.5, Time=72.4, Moves(87)=0.1, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:09] SCORE Random_Agent (blue): Final=213.9, Time=78.8, Moves(86)=0.1, Pins(0)=0.0, Dist=135.0
+[2026-05-09 13:33:10] MOVE 174: Random_Agent (blue) 70->80 [0.15ms]
+[2026-05-09 13:33:10] SCORE Agent1 (red): Final=515.5, Time=72.4, Moves(87)=0.1, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:10] SCORE Random_Agent (blue): Final=214.6, Time=78.6, Moves(87)=0.1, Pins(0)=0.0, Dist=136.0
+[2026-05-09 13:33:10] MOVE 175: Agent1 (red) 7->9 [0.12ms]
+[2026-05-09 13:33:10] SCORE Agent1 (red): Final=515.3, Time=72.2, Moves(88)=0.1, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:10] SCORE Random_Agent (blue): Final=214.6, Time=78.6, Moves(87)=0.1, Pins(0)=0.0, Dist=136.0
+[2026-05-09 13:33:10] MOVE 176: Random_Agent (blue) 69->26 [0.12ms]
+[2026-05-09 13:33:10] SCORE Agent1 (red): Final=515.3, Time=72.2, Moves(88)=0.1, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:10] SCORE Random_Agent (blue): Final=210.3, Time=78.3, Moves(88)=0.1, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:10] MOVE 177: Agent1 (red) 9->7 [0.11ms]
+[2026-05-09 13:33:10] SCORE Agent1 (red): Final=515.0, Time=72.0, Moves(89)=0.1, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:10] SCORE Random_Agent (blue): Final=210.3, Time=78.3, Moves(88)=0.1, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:11] MOVE 178: Random_Agent (blue) 80->69 [0.13ms]
+[2026-05-09 13:33:11] SCORE Agent1 (red): Final=515.0, Time=72.0, Moves(89)=0.1, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:11] SCORE Random_Agent (blue): Final=209.0, Time=78.0, Moves(89)=0.1, Pins(0)=0.0, Dist=131.0
+[2026-05-09 13:33:11] MOVE 179: Agent1 (red) 7->9 [0.12ms]
+[2026-05-09 13:33:11] SCORE Agent1 (red): Final=514.8, Time=71.7, Moves(90)=0.0, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:11] SCORE Random_Agent (blue): Final=209.0, Time=78.0, Moves(89)=0.1, Pins(0)=0.0, Dist=131.0
+[2026-05-09 13:33:11] MOVE 180: Random_Agent (blue) 26->14 [0.18ms]
+[2026-05-09 13:33:11] SCORE Agent1 (red): Final=514.8, Time=71.7, Moves(90)=0.0, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:11] SCORE Random_Agent (blue): Final=207.7, Time=77.7, Moves(90)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:11] MOVE 181: Agent1 (red) 1->6 [0.17ms]
+[2026-05-09 13:33:11] SCORE Agent1 (red): Final=514.6, Time=71.5, Moves(91)=0.0, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:11] SCORE Random_Agent (blue): Final=207.7, Time=77.7, Moves(90)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:12] MOVE 182: Random_Agent (blue) 82->61 [0.10ms]
+[2026-05-09 13:33:12] SCORE Agent1 (red): Final=514.6, Time=71.5, Moves(91)=0.0, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:12] SCORE Random_Agent (blue): Final=205.4, Time=77.4, Moves(91)=0.0, Pins(0)=0.0, Dist=128.0
+[2026-05-09 13:33:12] MOVE 183: Agent1 (red) 6->15 [0.21ms]
+[2026-05-09 13:33:12] SCORE Agent1 (red): Final=413.3, Time=71.3, Moves(92)=0.0, Pins(2)=200.0, Dist=142.0
+[2026-05-09 13:33:12] SCORE Random_Agent (blue): Final=205.4, Time=77.4, Moves(91)=0.0, Pins(0)=0.0, Dist=128.0
+[2026-05-09 13:33:12] MOVE 184: Random_Agent (blue) 59->68 [0.11ms]
+[2026-05-09 13:33:12] SCORE Agent1 (red): Final=413.3, Time=71.3, Moves(92)=0.0, Pins(2)=200.0, Dist=142.0
+[2026-05-09 13:33:12] SCORE Random_Agent (blue): Final=206.1, Time=77.1, Moves(92)=0.0, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:33:12] MOVE 185: Agent1 (red) 15->6 [0.11ms]
+[2026-05-09 13:33:12] SCORE Agent1 (red): Final=514.1, Time=71.0, Moves(93)=0.0, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:12] SCORE Random_Agent (blue): Final=206.1, Time=77.1, Moves(92)=0.0, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:33:13] MOVE 186: Random_Agent (blue) 16->7 [0.12ms]
+[2026-05-09 13:33:13] SCORE Agent1 (red): Final=514.1, Time=71.0, Moves(93)=0.0, Pins(3)=300.0, Dist=143.0
+[2026-05-09 13:33:13] SCORE Random_Agent (blue): Final=204.8, Time=76.8, Moves(93)=0.0, Pins(0)=0.0, Dist=128.0
+[2026-05-09 13:33:13] MOVE 187: Agent1 (red) 6->15 [0.10ms]
+[2026-05-09 13:33:13] SCORE Agent1 (red): Final=412.8, Time=70.8, Moves(94)=0.0, Pins(2)=200.0, Dist=142.0
+[2026-05-09 13:33:13] SCORE Random_Agent (blue): Final=204.8, Time=76.8, Moves(93)=0.0, Pins(0)=0.0, Dist=128.0
+[2026-05-09 13:33:13] MOVE 188: Random_Agent (blue) 18->37 [0.10ms]
+[2026-05-09 13:33:13] SCORE Agent1 (red): Final=412.8, Time=70.8, Moves(94)=0.0, Pins(2)=200.0, Dist=142.0
+[2026-05-09 13:33:13] SCORE Random_Agent (blue): Final=206.6, Time=76.6, Moves(94)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:14] MOVE 189: Agent1 (red) 71->1 [0.13ms]
+[2026-05-09 13:33:14] SCORE Agent1 (red): Final=518.5, Time=70.5, Moves(95)=0.0, Pins(3)=300.0, Dist=148.0
+[2026-05-09 13:33:14] SCORE Random_Agent (blue): Final=206.6, Time=76.6, Moves(94)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:14] MOVE 190: Random_Agent (blue) 17->16 [0.16ms]
+[2026-05-09 13:33:14] SCORE Agent1 (red): Final=518.5, Time=70.5, Moves(95)=0.0, Pins(3)=300.0, Dist=148.0
+[2026-05-09 13:33:14] SCORE Random_Agent (blue): Final=206.3, Time=76.3, Moves(95)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:14] MOVE 191: Agent1 (red) 15->6 [0.17ms]
+[2026-05-09 13:33:14] SCORE Agent1 (red): Final=619.2, Time=70.2, Moves(96)=0.0, Pins(4)=400.0, Dist=149.0
+[2026-05-09 13:33:14] SCORE Random_Agent (blue): Final=206.3, Time=76.3, Moves(95)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:14] MOVE 192: Random_Agent (blue) 28->27 [0.24ms]
+[2026-05-09 13:33:14] SCORE Agent1 (red): Final=619.2, Time=70.2, Moves(96)=0.0, Pins(4)=400.0, Dist=149.0
+[2026-05-09 13:33:14] SCORE Random_Agent (blue): Final=206.1, Time=76.1, Moves(96)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:15] MOVE 193: Agent1 (red) 6->47 [0.13ms]
+[2026-05-09 13:33:15] SCORE Agent1 (red): Final=514.9, Time=69.9, Moves(97)=0.0, Pins(3)=300.0, Dist=145.0
+[2026-05-09 13:33:15] SCORE Random_Agent (blue): Final=206.1, Time=76.1, Moves(96)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:15] MOVE 194: Random_Agent (blue) 14->15 [0.12ms]
+[2026-05-09 13:33:15] SCORE Agent1 (red): Final=514.9, Time=69.9, Moves(97)=0.0, Pins(3)=300.0, Dist=145.0
+[2026-05-09 13:33:15] SCORE Random_Agent (blue): Final=205.9, Time=75.9, Moves(97)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:15] MOVE 195: Agent1 (red) 3->6 [0.38ms]
+[2026-05-09 13:33:15] SCORE Agent1 (red): Final=514.6, Time=69.6, Moves(98)=0.0, Pins(3)=300.0, Dist=145.0
+[2026-05-09 13:33:15] SCORE Random_Agent (blue): Final=205.9, Time=75.9, Moves(97)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:15] MOVE 196: Random_Agent (blue) 38->26 [0.11ms]
+[2026-05-09 13:33:15] SCORE Agent1 (red): Final=514.6, Time=69.6, Moves(98)=0.0, Pins(3)=300.0, Dist=145.0
+[2026-05-09 13:33:15] SCORE Random_Agent (blue): Final=204.6, Time=75.6, Moves(98)=0.0, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:33:16] MOVE 197: Agent1 (red) 6->3 [0.57ms]
+[2026-05-09 13:33:16] SCORE Agent1 (red): Final=514.4, Time=69.4, Moves(99)=0.0, Pins(3)=300.0, Dist=145.0
+[2026-05-09 13:33:16] SCORE Random_Agent (blue): Final=204.6, Time=75.6, Moves(98)=0.0, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:33:16] MOVE 198: Random_Agent (blue) 69->70 [0.36ms]
+[2026-05-09 13:33:16] SCORE Agent1 (red): Final=514.4, Time=69.4, Moves(99)=0.0, Pins(3)=300.0, Dist=145.0
+[2026-05-09 13:33:16] SCORE Random_Agent (blue): Final=204.4, Time=75.4, Moves(99)=0.0, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:33:16] MOVE 199: Agent1 (red) 105->92 [0.18ms]
+[2026-05-09 13:33:16] SCORE Agent1 (red): Final=515.1, Time=69.1, Moves(100)=0.0, Pins(3)=300.0, Dist=146.0
+[2026-05-09 13:33:16] SCORE Random_Agent (blue): Final=204.4, Time=75.4, Moves(99)=0.0, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:33:16] MOVE 200: Random_Agent (blue) 26->14 [0.18ms]
+[2026-05-09 13:33:16] SCORE Agent1 (red): Final=515.1, Time=69.1, Moves(100)=0.0, Pins(3)=300.0, Dist=146.0
+[2026-05-09 13:33:16] SCORE Random_Agent (blue): Final=203.1, Time=75.1, Moves(100)=0.0, Pins(0)=0.0, Dist=128.0
+[2026-05-09 13:33:17] MOVE 201: Agent1 (red) 92->80 [0.12ms]
+[2026-05-09 13:33:17] SCORE Agent1 (red): Final=515.8, Time=68.8, Moves(101)=0.0, Pins(3)=300.0, Dist=147.0
+[2026-05-09 13:33:17] SCORE Random_Agent (blue): Final=203.1, Time=75.1, Moves(100)=0.0, Pins(0)=0.0, Dist=128.0
+[2026-05-09 13:33:17] MOVE 202: Random_Agent (blue) 14->26 [0.12ms]
+[2026-05-09 13:33:17] SCORE Agent1 (red): Final=515.8, Time=68.8, Moves(101)=0.0, Pins(3)=300.0, Dist=147.0
+[2026-05-09 13:33:17] SCORE Random_Agent (blue): Final=203.9, Time=74.9, Moves(101)=0.0, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:33:17] MOVE 203: Agent1 (red) 103->59 [0.20ms]
+[2026-05-09 13:33:17] SCORE Agent1 (red): Final=519.5, Time=68.5, Moves(102)=0.0, Pins(3)=300.0, Dist=151.0
+[2026-05-09 13:33:17] SCORE Random_Agent (blue): Final=203.9, Time=74.9, Moves(101)=0.0, Pins(0)=0.0, Dist=129.0
+[2026-05-09 13:33:17] MOVE 204: Random_Agent (blue) 70->60 [0.17ms]
+[2026-05-09 13:33:17] SCORE Agent1 (red): Final=519.5, Time=68.5, Moves(102)=0.0, Pins(3)=300.0, Dist=151.0
+[2026-05-09 13:33:17] SCORE Random_Agent (blue): Final=202.7, Time=74.7, Moves(102)=0.0, Pins(0)=0.0, Dist=128.0
+[2026-05-09 13:33:18] MOVE 205: Agent1 (red) 80->69 [0.12ms]
+[2026-05-09 13:33:18] SCORE Agent1 (red): Final=520.2, Time=68.2, Moves(103)=0.0, Pins(3)=300.0, Dist=152.0
+[2026-05-09 13:33:18] SCORE Random_Agent (blue): Final=202.7, Time=74.7, Moves(102)=0.0, Pins(0)=0.0, Dist=128.0
+[2026-05-09 13:33:18] MOVE 206: Random_Agent (blue) 60->79 [2.68ms]
+[2026-05-09 13:33:18] SCORE Agent1 (red): Final=520.2, Time=68.2, Moves(103)=0.0, Pins(3)=300.0, Dist=152.0
+[2026-05-09 13:33:18] SCORE Random_Agent (blue): Final=204.5, Time=74.4, Moves(103)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:18] MOVE 207: Agent1 (red) 116->112 [0.26ms]
+[2026-05-09 13:33:18] SCORE Agent1 (red): Final=520.9, Time=67.9, Moves(104)=0.0, Pins(3)=300.0, Dist=153.0
+[2026-05-09 13:33:18] SCORE Random_Agent (blue): Final=204.5, Time=74.4, Moves(103)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:19] MOVE 208: Random_Agent (blue) 68->67 [3.01ms]
+[2026-05-09 13:33:19] SCORE Agent1 (red): Final=520.9, Time=67.9, Moves(104)=0.0, Pins(3)=300.0, Dist=153.0
+[2026-05-09 13:33:19] SCORE Random_Agent (blue): Final=204.2, Time=74.2, Moves(104)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:19] MOVE 209: Agent1 (red) 69->80 [0.44ms]
+[2026-05-09 13:33:19] SCORE Agent1 (red): Final=519.6, Time=67.6, Moves(105)=0.0, Pins(3)=300.0, Dist=152.0
+[2026-05-09 13:33:19] SCORE Random_Agent (blue): Final=204.2, Time=74.2, Moves(104)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-09 13:33:19] MOVE 210: Random_Agent (blue) 26->38 [8.22ms]
+[2026-05-09 13:33:19] SCORE Agent1 (red): Final=519.6, Time=67.6, Moves(105)=0.0, Pins(3)=300.0, Dist=152.0
+[2026-05-09 13:33:19] SCORE Random_Agent (blue): Final=205.0, Time=74.0, Moves(105)=0.0, Pins(0)=0.0, Dist=131.0
+[2026-05-09 13:33:19] MOVE 211: Agent1 (red) 90->6 [0.16ms]
+[2026-05-09 13:33:19] SCORE Agent1 (red): Final=627.3, Time=67.3, Moves(106)=0.0, Pins(4)=400.0, Dist=160.0
+[2026-05-09 13:33:19] SCORE Random_Agent (blue): Final=205.0, Time=74.0, Moves(105)=0.0, Pins(0)=0.0, Dist=131.0
+[2026-05-09 13:33:20] MOVE 212: Random_Agent (blue) 41->51 [0.19ms]
+[2026-05-09 13:33:20] SCORE Agent1 (red): Final=627.3, Time=67.3, Moves(106)=0.0, Pins(4)=400.0, Dist=160.0
+[2026-05-09 13:33:20] SCORE Random_Agent (blue): Final=205.8, Time=73.8, Moves(106)=0.0, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:20] MOVE 213: Agent1 (red) 112->104 [2.64ms]
+[2026-05-09 13:33:20] SCORE Agent1 (red): Final=628.0, Time=67.0, Moves(107)=0.0, Pins(4)=400.0, Dist=161.0
+[2026-05-09 13:33:20] SCORE Random_Agent (blue): Final=205.8, Time=73.8, Moves(106)=0.0, Pins(0)=0.0, Dist=132.0
+[2026-05-09 13:33:20] MOVE 214: Random_Agent (blue) 7->4 [0.18ms]
+[2026-05-09 13:33:20] SCORE Agent1 (red): Final=628.0, Time=67.0, Moves(107)=0.0, Pins(4)=400.0, Dist=161.0
+[2026-05-09 13:33:20] SCORE Random_Agent (blue): Final=204.5, Time=73.5, Moves(107)=0.0, Pins(0)=0.0, Dist=131.0
+[2026-05-09 13:33:20] MOVE 215: Agent1 (red) 6->7 [0.21ms]
+[2026-05-09 13:33:20] SCORE Agent1 (red): Final=627.7, Time=66.7, Moves(108)=0.0, Pins(4)=400.0, Dist=161.0
+[2026-05-09 13:33:20] SCORE Random_Agent (blue): Final=204.5, Time=73.5, Moves(107)=0.0, Pins(0)=0.0, Dist=131.0
+[2026-05-09 13:33:21] MOVE 216: Random_Agent (blue) 61->60 [2.30ms]
+[2026-05-09 13:33:21] SCORE Agent1 (red): Final=627.7, Time=66.7, Moves(108)=0.0, Pins(4)=400.0, Dist=161.0
+[2026-05-09 13:33:21] SCORE Random_Agent (blue): Final=204.3, Time=73.3, Moves(108)=0.0, Pins(0)=0.0, Dist=131.0
+[2026-05-09 13:33:21] MOVE 217: Agent1 (red) 7->6 [0.41ms]
+[2026-05-09 13:33:21] SCORE Agent1 (red): Final=627.5, Time=66.5, Moves(109)=0.0, Pins(4)=400.0, Dist=161.0
+[2026-05-09 13:33:21] SCORE Random_Agent (blue): Final=204.3, Time=73.3, Moves(108)=0.0, Pins(0)=0.0, Dist=131.0
+[2026-05-09 13:33:21] MOVE 218: Random_Agent (blue) 51->92 [6.23ms]
+[2026-05-09 13:33:21] SCORE Agent1 (red): Final=627.5, Time=66.5, Moves(109)=0.0, Pins(4)=400.0, Dist=161.0
+[2026-05-09 13:33:21] SCORE Random_Agent (blue): Final=208.1, Time=73.1, Moves(109)=0.0, Pins(0)=0.0, Dist=135.0
+[2026-05-09 13:33:21] MOVE 219: Agent1 (red) 104->105 [5.70ms]
+[2026-05-09 13:33:21] SCORE Agent1 (red): Final=627.2, Time=66.2, Moves(110)=0.0, Pins(4)=400.0, Dist=161.0
+[2026-05-09 13:33:21] SCORE Random_Agent (blue): Final=208.1, Time=73.1, Moves(109)=0.0, Pins(0)=0.0, Dist=135.0
+[2026-05-09 13:33:22] MOVE 220: Random_Agent (blue) 60->50 [4.96ms]
+[2026-05-09 13:33:22] SCORE Agent1 (red): Final=627.2, Time=66.2, Moves(110)=0.0, Pins(4)=400.0, Dist=161.0
+[2026-05-09 13:33:22] SCORE Random_Agent (blue): Final=206.8, Time=72.8, Moves(110)=0.0, Pins(0)=0.0, Dist=134.0
+[2026-05-09 13:33:22] MOVE 221: Agent1 (red) 3->60 [21.71ms]
+[2026-05-09 13:33:22] SCORE Agent1 (red): Final=521.9, Time=65.9, Moves(111)=0.0, Pins(3)=300.0, Dist=156.0
+[2026-05-09 13:33:22] SCORE Random_Agent (blue): Final=206.8, Time=72.8, Moves(110)=0.0, Pins(0)=0.0, Dist=134.0
+[2026-05-09 13:33:22] MOVE 222: Random_Agent (blue) 50->66 [0.20ms]
+[2026-05-09 13:33:22] SCORE Agent1 (red): Final=521.9, Time=65.9, Moves(111)=0.0, Pins(3)=300.0, Dist=156.0
+[2026-05-09 13:33:22] SCORE Random_Agent (blue): Final=208.6, Time=72.6, Moves(111)=0.0, Pins(0)=0.0, Dist=136.0
+[2026-05-09 13:33:23] MOVE 223: Agent1 (red) 47->56 [2.98ms]
+[2026-05-09 13:33:23] SCORE Agent1 (red): Final=520.6, Time=65.6, Moves(112)=0.0, Pins(3)=300.0, Dist=155.0
+[2026-05-09 13:33:23] SCORE Random_Agent (blue): Final=208.6, Time=72.6, Moves(111)=0.0, Pins(0)=0.0, Dist=136.0
+[2026-05-09 13:33:23] MOVE 224: Random_Agent (blue) 79->90 [0.15ms]
+[2026-05-09 13:33:23] SCORE Agent1 (red): Final=520.6, Time=65.6, Moves(112)=0.0, Pins(3)=300.0, Dist=155.0
+[2026-05-09 13:33:23] SCORE Random_Agent (blue): Final=209.5, Time=72.4, Moves(112)=0.0, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:33:23] MOVE 225: Agent1 (red) 56->47 [0.16ms]
+[2026-05-09 13:33:23] SCORE Agent1 (red): Final=521.3, Time=65.3, Moves(113)=0.0, Pins(3)=300.0, Dist=156.0
+[2026-05-09 13:33:23] SCORE Random_Agent (blue): Final=209.5, Time=72.4, Moves(112)=0.0, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:33:23] MOVE 226: Random_Agent (blue) 66->70 [0.14ms]
+[2026-05-09 13:33:23] SCORE Agent1 (red): Final=521.3, Time=65.3, Moves(113)=0.0, Pins(3)=300.0, Dist=156.0
+[2026-05-09 13:33:23] SCORE Random_Agent (blue): Final=209.3, Time=72.3, Moves(113)=0.0, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:33:24] MOVE 227: Agent1 (red) 80->61 [1.46ms]
+[2026-05-09 13:33:24] SCORE Agent1 (red): Final=522.9, Time=64.9, Moves(114)=0.0, Pins(3)=300.0, Dist=158.0
+[2026-05-09 13:33:24] SCORE Random_Agent (blue): Final=209.3, Time=72.3, Moves(113)=0.0, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:33:24] MOVE 228: Random_Agent (blue) 92->91 [0.14ms]
+[2026-05-09 13:33:24] SCORE Agent1 (red): Final=522.9, Time=64.9, Moves(114)=0.0, Pins(3)=300.0, Dist=158.0
+[2026-05-09 13:33:24] SCORE Random_Agent (blue): Final=209.1, Time=72.1, Moves(114)=0.0, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:33:24] MOVE 229: Agent1 (red) 47->56 [0.17ms]
+[2026-05-09 13:33:24] SCORE Agent1 (red): Final=521.6, Time=64.6, Moves(115)=0.0, Pins(3)=300.0, Dist=157.0
+[2026-05-09 13:33:24] SCORE Random_Agent (blue): Final=209.1, Time=72.1, Moves(114)=0.0, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:33:24] MOVE 230: Random_Agent (blue) 37->39 [15.21ms]
+[2026-05-09 13:33:24] SCORE Agent1 (red): Final=521.6, Time=64.6, Moves(115)=0.0, Pins(3)=300.0, Dist=157.0
+[2026-05-09 13:33:24] SCORE Random_Agent (blue): Final=208.9, Time=71.9, Moves(115)=0.0, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:33:25] MOVE 231: Agent1 (red) 6->7 [0.14ms]
+[2026-05-09 13:33:25] SCORE Agent1 (red): Final=521.3, Time=64.3, Moves(116)=0.0, Pins(3)=300.0, Dist=157.0
+[2026-05-09 13:33:25] SCORE Random_Agent (blue): Final=208.9, Time=71.9, Moves(115)=0.0, Pins(0)=0.0, Dist=137.0
+[2026-05-09 13:33:25] MOVE 232: Random_Agent (blue) 70->81 [0.18ms]
+[2026-05-09 13:33:25] SCORE Agent1 (red): Final=521.3, Time=64.3, Moves(116)=0.0, Pins(3)=300.0, Dist=157.0
+[2026-05-09 13:33:25] SCORE Random_Agent (blue): Final=209.6, Time=71.6, Moves(116)=0.0, Pins(0)=0.0, Dist=138.0
+[2026-05-09 13:33:25] MOVE 233: Agent1 (red) 7->6 [0.11ms]
+[2026-05-09 13:33:25] SCORE Agent1 (red): Final=521.0, Time=64.0, Moves(117)=0.0, Pins(3)=300.0, Dist=157.0
+[2026-05-09 13:33:25] SCORE Random_Agent (blue): Final=209.6, Time=71.6, Moves(116)=0.0, Pins(0)=0.0, Dist=138.0
+[2026-05-09 13:33:25] MOVE 234: Random_Agent (blue) 67->78 [0.27ms]
+[2026-05-09 13:33:25] SCORE Agent1 (red): Final=521.0, Time=64.0, Moves(117)=0.0, Pins(3)=300.0, Dist=157.0
+[2026-05-09 13:33:25] SCORE Random_Agent (blue): Final=210.4, Time=71.4, Moves(117)=0.0, Pins(0)=0.0, Dist=139.0
+[2026-05-09 13:33:26] MOVE 235: Agent1 (red) 61->51 [0.14ms]
+[2026-05-09 13:33:26] SCORE Agent1 (red): Final=521.7, Time=63.7, Moves(118)=0.0, Pins(3)=300.0, Dist=158.0
+[2026-05-09 13:33:26] SCORE Random_Agent (blue): Final=210.4, Time=71.4, Moves(117)=0.0, Pins(0)=0.0, Dist=139.0
+[2026-05-09 13:33:26] MOVE 236: Random_Agent (blue) 39->49 [0.45ms]
+[2026-05-09 13:33:26] SCORE Agent1 (red): Final=521.7, Time=63.7, Moves(118)=0.0, Pins(3)=300.0, Dist=158.0
+[2026-05-09 13:33:26] SCORE Random_Agent (blue): Final=211.2, Time=71.2, Moves(118)=0.0, Pins(0)=0.0, Dist=140.0
+[2026-05-09 13:33:26] MOVE 237: Agent1 (red) 60->3 [0.13ms]
+[2026-05-09 13:33:26] SCORE Agent1 (red): Final=626.4, Time=63.4, Moves(119)=0.0, Pins(4)=400.0, Dist=163.0
+[2026-05-09 13:33:26] SCORE Random_Agent (blue): Final=211.2, Time=71.2, Moves(118)=0.0, Pins(0)=0.0, Dist=140.0
+[2026-05-09 13:33:26] MOVE 238: Random_Agent (blue) 49->39 [1.15ms]
+[2026-05-09 13:33:26] SCORE Agent1 (red): Final=626.4, Time=63.4, Moves(119)=0.0, Pins(4)=400.0, Dist=163.0
+[2026-05-09 13:33:26] SCORE Random_Agent (blue): Final=210.0, Time=71.0, Moves(119)=0.0, Pins(0)=0.0, Dist=139.0
+[2026-05-09 13:33:27] MOVE 239: Agent1 (red) 51->61 [0.16ms]
+[2026-05-09 13:33:27] SCORE Agent1 (red): Final=625.1, Time=63.1, Moves(120)=0.0, Pins(4)=400.0, Dist=162.0
+[2026-05-09 13:33:27] SCORE Random_Agent (blue): Final=210.0, Time=71.0, Moves(119)=0.0, Pins(0)=0.0, Dist=139.0
+[2026-05-09 13:33:27] MOVE 240: Random_Agent (blue) 16->29 [0.67ms]
+[2026-05-09 13:33:27] SCORE Agent1 (red): Final=625.1, Time=63.1, Moves(120)=0.0, Pins(4)=400.0, Dist=162.0
+[2026-05-09 13:33:27] SCORE Random_Agent (blue): Final=210.7, Time=70.7, Moves(120)=0.0, Pins(0)=0.0, Dist=140.0
+[2026-05-09 13:33:27] MOVE 241: Agent1 (red) 6->7 [0.29ms]
+[2026-05-09 13:33:27] SCORE Agent1 (red): Final=624.9, Time=62.9, Moves(121)=0.0, Pins(4)=400.0, Dist=162.0
+[2026-05-09 13:33:27] SCORE Random_Agent (blue): Final=210.7, Time=70.7, Moves(120)=0.0, Pins(0)=0.0, Dist=140.0
+[2026-05-09 13:33:27] MOVE 242: Random_Agent (blue) 39->37 [0.18ms]
+[2026-05-09 13:33:27] SCORE Agent1 (red): Final=624.9, Time=62.9, Moves(121)=0.0, Pins(4)=400.0, Dist=162.0
+[2026-05-09 13:33:27] SCORE Random_Agent (blue): Final=210.5, Time=70.5, Moves(121)=0.0, Pins(0)=0.0, Dist=140.0
+[2026-05-09 13:33:28] MOVE 243: Agent1 (red) 105->104 [1.59ms]
+[2026-05-09 13:33:28] SCORE Agent1 (red): Final=624.6, Time=62.6, Moves(122)=0.0, Pins(4)=400.0, Dist=162.0
+[2026-05-09 13:33:28] SCORE Random_Agent (blue): Final=210.5, Time=70.5, Moves(121)=0.0, Pins(0)=0.0, Dist=140.0
+[2026-05-09 13:33:28] MOVE 244: Random_Agent (blue) 81->82 [46.31ms]
+[2026-05-09 13:33:28] SCORE Agent1 (red): Final=624.6, Time=62.6, Moves(122)=0.0, Pins(4)=400.0, Dist=162.0
+[2026-05-09 13:33:28] SCORE Random_Agent (blue): Final=209.9, Time=69.9, Moves(122)=0.0, Pins(0)=0.0, Dist=140.0
+[2026-05-09 13:33:29] MOVE 245: Agent1 (red) 3->5 [0.42ms]
+[2026-05-09 13:33:29] SCORE Agent1 (red): Final=624.1, Time=62.1, Moves(123)=0.0, Pins(4)=400.0, Dist=162.0
+[2026-05-09 13:33:29] SCORE Random_Agent (blue): Final=209.9, Time=69.9, Moves(122)=0.0, Pins(0)=0.0, Dist=140.0
+[2026-05-09 13:33:29] MOVE 246: Random_Agent (blue) 78->67 [0.17ms]
+[2026-05-09 13:33:29] SCORE Agent1 (red): Final=624.1, Time=62.1, Moves(123)=0.0, Pins(4)=400.0, Dist=162.0
+[2026-05-09 13:33:29] SCORE Random_Agent (blue): Final=208.8, Time=69.8, Moves(123)=0.0, Pins(0)=0.0, Dist=139.0
+[2026-05-09 13:33:29] MOVE 247: Agent1 (red) 5->3 [0.12ms]
+[2026-05-09 13:33:29] SCORE Agent1 (red): Final=623.7, Time=61.7, Moves(124)=0.0, Pins(4)=400.0, Dist=162.0
+[2026-05-09 13:33:29] SCORE Random_Agent (blue): Final=208.8, Time=69.8, Moves(123)=0.0, Pins(0)=0.0, Dist=139.0
+[2026-05-09 13:33:29] MOVE 248: Random_Agent (blue) 4->5 [0.17ms]
+[2026-05-09 13:33:29] SCORE Agent1 (red): Final=623.7, Time=61.7, Moves(124)=0.0, Pins(4)=400.0, Dist=162.0
+[2026-05-09 13:33:29] SCORE Random_Agent (blue): Final=208.8, Time=69.8, Moves(124)=0.0, Pins(0)=0.0, Dist=139.0
