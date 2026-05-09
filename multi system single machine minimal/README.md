@@ -53,3 +53,16 @@ Run a human-controlled network player:
 python player.py --agent human --name Human
 ```
 
+# Live GUI visualization
+
+Start the server and create a game, then run the visualizer in another terminal:
+```
+python visualizer.py
+```
+
+The visualizer polls the server and follows the first active game automatically.
+To watch a specific game:
+```
+python visualizer.py --game-id YOUR_GAME_ID
+```
+
