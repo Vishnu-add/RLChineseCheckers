@@ -83,7 +83,8 @@ class HexBoard:
             x = t.x
             y = t.y
             cart.append((x, y))
-            print (f"Cell (q={t.q}, r={t.r}) -> (x={x}, y={y}), {self.spacing}* {t.q} + {t.r}, {t.postype}")
+            # Keep board construction quiet so RL self-play can create many boards.
+            # print (f"Cell (q={t.q}, r={t.r}) -> (x={x}, y={y}), {self.spacing}* {t.q} + {t.r}, {t.postype}")
         self.cartesian = cart
 
     def _build_rows_for_ascii(self):

@@ -85,11 +85,13 @@ class Pin:
     def placePin(self, new_axialindex:int):
         """Move pin to a new index on the board."""
         if int(new_axialindex) < 0 or int(new_axialindex) >= len(self.board.cells):
-            print("Pin index out of bounds for this board.")
+            if getattr(self.board, "verbose_moves", False):
+                print("Pin index out of bounds for this board.")
             return False
         #check if new_index is occupied?
         if self.board.cells[new_axialindex].occupied == True:
-            print("Cannot place pin here; position occupied.")
+            if getattr(self.board, "verbose_moves", False):
+                print("Cannot place pin here; position occupied.")
             return False
         '''if self.board.cells[new_axialindex].postype!='board':
             if self.board.cells[new_axialindex].postype != self.board.colour_opposites[self.color] and self.board.cells[new_axialindex].postype != self.color:
@@ -100,6 +102,7 @@ class Pin:
         self.board.cells[self.axialindex].occupied = False
         self.axialindex = int(new_axialindex)
         self.board.cells[int(new_axialindex)].occupied = True
-        print('Pin placed successfully.')
+        if getattr(self.board, "verbose_moves", False):
+            print('Pin placed successfully.')
         return True
 

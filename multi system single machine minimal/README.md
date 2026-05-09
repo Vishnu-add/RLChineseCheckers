@@ -30,8 +30,17 @@ GAME_TIME_LIMIT_SEC :: Total allowed game time. This is currently set arbitraril
 Run player.py in terminal 2/3/4...
 Once you create required number of players, press Enter in each terminal to start playing.
 
-Current game logic is player requests server for list of valid moves, and chooses one move at random from the list. 
-This is marked as 'PLAYING LOGIC' in the code.
+Current game logic requests valid moves from the server and chooses one with the
+PPO policy in `ppo_agent.py`. If a trained checkpoint exists, the client uses it;
+otherwise it uses the same policy with fresh random weights.
 
-[You'll need to replace the code inside 'PLAYING LOGIC' to your logic.]
+Train a checkpoint from either folder:
+
+```
+python -B ppo_agent.py --episodes 200 --checkpoint ppo_chinese_checkers.npz
+```
+
+`player.py` looks for `ppo_chinese_checkers.npz` in this folder first, then in
+the sibling `single system` folder. You can also set `PPO_MODEL` to a specific
+checkpoint path.
 

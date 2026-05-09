@@ -9,9 +9,18 @@ import socket
 import time
 from typing import Dict, Any
 
+from checkers_board import HexBoard
+from ppo_agent import ChineseCheckersPPOAgent
+
 HOST = "127.0.0.1"
 PORT = 50555
 DEBUG_NET = os.getenv("DEBUG_NET", "0") not in ("0", "", "false", "False")
+THIS_DIR = os.path.dirname(__file__)
+PPO_MODEL_CANDIDATES = [
+    os.getenv("PPO_MODEL", ""),
+    os.path.join(THIS_DIR, "ppo_chinese_checkers.npz"),
+    os.path.abspath(os.path.join(THIS_DIR, "..", "single system", "ppo_chinese_checkers.npz")),
+]
 
 
 def debug(*args):
@@ -75,8 +84,13 @@ def main():
     game_id = r["game_id"]
     player_id = r["player_id"]
     colour = r["colour"]
+    ppo_board = HexBoard(R=4, hole_radius=16, spacing=34)
+    ppo_agent = ChineseCheckersPPOAgent()
+    ppo_model_path = next((path for path in PPO_MODEL_CANDIDATES if path and os.path.exists(path)), PPO_MODEL_CANDIDATES[1])
+    ppo_model_loaded = ppo_agent.load(ppo_model_path)
 
     print(f"Joined game {game_id} as {colour}")
+    print("PPO model:", ppo_model_path if ppo_model_loaded else "not found, using untrained PPO policy")
 
     # Wait until game ready
     while True:
@@ -174,11 +188,21 @@ def main():
                 time.sleep(0.5)
                 continue
 
-            pid, moves = random.choice(movable)
-            to_index = random.choice(moves)
+            ppo_action = ppo_agent.choose_action_from_json(
+                state,
+                legal_moves,
+                colour,
+                board=ppo_board,
+                deterministic=ppo_model_loaded,
+            )
+            if ppo_action is None:
+                pid, moves = random.choice(movable)
+                to_index = random.choice(moves)
+            else:
+                pid, to_index = ppo_action
 
-            delay = random.randint(1, 12)
-            print("Randomized delay:", delay)
+            delay = 0.05 if ppo_model_loaded else random.uniform(0.05, 0.25)
+            print("PPO move:", pid, "->", to_index, "delay:", round(delay, 2))
             time.sleep(delay)
             '''-----------------PLAYING LOGIC----------------'''
 

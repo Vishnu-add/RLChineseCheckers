@@ -26,7 +26,9 @@ In player.py ::
   Enter player name
   Press Enter when you get message 'Press enter to send Start'
 
-  **You'll need to replace the code inside 'PLAYING LOGIC' to your own logic.**
+  The default client now uses the PPO agent from `ppo_agent.py`. If a trained
+  checkpoint is present, it plays greedily from that policy; otherwise it falls
+  back to an untrained PPO policy.
 
 
 - You can see the scoring inside game.py
@@ -39,6 +41,19 @@ In player.py ::
 Designed to be played on a single system (no separate teams joining from separate systems)
 
 Run : python checkers_main.py
+
+### PPO agent
+
+The single-system folder also contains a dependency-light NumPy PPO agent:
+
+```
+cd "single system"
+python -B ppo_agent.py --episodes 200 --checkpoint ppo_chinese_checkers.npz
+```
+
+The checkpoint can be used by the multi-system client automatically if it is
+saved as `single system/ppo_chinese_checkers.npz`, or by setting `PPO_MODEL` to
+the checkpoint path before running `player.py`.
 
 You'll be prompted to type 'assign' to assign a random colour (without the quotes)
 ```

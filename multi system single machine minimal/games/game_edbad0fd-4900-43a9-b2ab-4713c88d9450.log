@@ -1,0 +1,636 @@
+[2026-05-08 14:15:31] GAME CREATED
+[2026-05-08 14:16:20] PLAYER JOINED: Player1 as lawn green
+[2026-05-08 14:16:54] PLAYER JOINED: Player2 as gray0
+[2026-05-08 14:17:29] PLAYER START: Player1 (lawn green)
+[2026-05-08 14:17:39] PLAYER START: Player2 (gray0)
+[2026-05-08 14:17:39] GAME START — turn order ['lawn green', 'gray0']
+[2026-05-08 14:17:40] MOVE 1: Player1 (lawn green) 19->31 [0.02ms]
+[2026-05-08 14:17:40] SCORE Player1 (lawn green): Final=190.6, Time=99.6, Moves(1)=0.0, Pins(0)=0.0, Dist=91.0
+[2026-05-08 14:17:40] SCORE Player2 (gray0): Final=0.0, Time=0.0, Moves(0)=0.0, Pins(0)=0.0, Dist=0.0
+[2026-05-08 14:17:40] MOVE 2: Player2 (gray0) 65->66 [0.01ms]
+[2026-05-08 14:17:40] SCORE Player1 (lawn green): Final=190.6, Time=99.6, Moves(1)=0.0, Pins(0)=0.0, Dist=91.0
+[2026-05-08 14:17:40] SCORE Player2 (gray0): Final=190.8, Time=99.8, Moves(1)=0.0, Pins(0)=0.0, Dist=91.0
+[2026-05-08 14:17:40] MOVE 3: Player1 (lawn green) 21->42 [0.01ms]
+[2026-05-08 14:17:40] SCORE Player1 (lawn green): Final=194.2, Time=99.2, Moves(2)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-08 14:17:40] SCORE Player2 (gray0): Final=190.8, Time=99.8, Moves(1)=0.0, Pins(0)=0.0, Dist=91.0
+[2026-05-08 14:17:40] MOVE 4: Player2 (gray0) 86->67 [0.01ms]
+[2026-05-08 14:17:40] SCORE Player1 (lawn green): Final=194.2, Time=99.2, Moves(2)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-08 14:17:40] SCORE Player2 (gray0): Final=194.7, Time=99.7, Moves(2)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-08 14:17:41] MOVE 5: Player1 (lawn green) 20->41 [0.01ms]
+[2026-05-08 14:17:41] SCORE Player1 (lawn green): Final=197.8, Time=98.8, Moves(3)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-08 14:17:41] SCORE Player2 (gray0): Final=194.7, Time=99.7, Moves(2)=0.0, Pins(0)=0.0, Dist=95.0
+[2026-05-08 14:17:41] MOVE 6: Player2 (gray0) 75->58 [0.01ms]
+[2026-05-08 14:17:41] SCORE Player1 (lawn green): Final=197.8, Time=98.8, Moves(3)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-08 14:17:41] SCORE Player2 (gray0): Final=198.5, Time=99.5, Moves(3)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-08 14:17:41] MOVE 7: Player1 (lawn green) 32->51 [0.02ms]
+[2026-05-08 14:17:41] SCORE Player1 (lawn green): Final=201.4, Time=98.4, Moves(4)=0.0, Pins(0)=0.0, Dist=103.0
+[2026-05-08 14:17:41] SCORE Player2 (gray0): Final=198.5, Time=99.5, Moves(3)=0.0, Pins(0)=0.0, Dist=99.0
+[2026-05-08 14:17:41] MOVE 8: Player2 (gray0) 76->59 [0.08ms]
+[2026-05-08 14:17:41] SCORE Player1 (lawn green): Final=201.4, Time=98.4, Moves(4)=0.0, Pins(0)=0.0, Dist=103.0
+[2026-05-08 14:17:41] SCORE Player2 (gray0): Final=202.3, Time=99.3, Moves(4)=0.0, Pins(0)=0.0, Dist=103.0
+[2026-05-08 14:17:42] MOVE 9: Player1 (lawn green) 34->53 [0.00ms]
+[2026-05-08 14:17:42] SCORE Player1 (lawn green): Final=205.0, Time=98.0, Moves(5)=0.0, Pins(0)=0.0, Dist=107.0
+[2026-05-08 14:17:42] SCORE Player2 (gray0): Final=202.3, Time=99.3, Moves(4)=0.0, Pins(0)=0.0, Dist=103.0
+[2026-05-08 14:17:42] MOVE 10: Player2 (gray0) 99->78 [0.00ms]
+[2026-05-08 14:17:42] SCORE Player1 (lawn green): Final=205.0, Time=98.0, Moves(5)=0.0, Pins(0)=0.0, Dist=107.0
+[2026-05-08 14:17:42] SCORE Player2 (gray0): Final=206.2, Time=99.2, Moves(5)=0.0, Pins(0)=0.0, Dist=107.0
+[2026-05-08 14:17:42] MOVE 11: Player1 (lawn green) 33->89 [0.01ms]
+[2026-05-08 14:17:42] SCORE Player1 (lawn green): Final=214.6, Time=97.6, Moves(6)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-08 14:17:42] SCORE Player2 (gray0): Final=206.2, Time=99.2, Moves(5)=0.0, Pins(0)=0.0, Dist=107.0
+[2026-05-08 14:17:43] MOVE 12: Player2 (gray0) 66->33 [0.01ms]
+[2026-05-08 14:17:43] SCORE Player1 (lawn green): Final=214.6, Time=97.6, Moves(6)=0.0, Pins(0)=0.0, Dist=117.0
+[2026-05-08 14:17:43] SCORE Player2 (gray0): Final=315.0, Time=99.0, Moves(6)=0.0, Pins(1)=100.0, Dist=116.0
+[2026-05-08 14:17:43] MOVE 13: Player1 (lawn green) 31->66 [0.01ms]
+[2026-05-08 14:17:43] SCORE Player1 (lawn green): Final=222.2, Time=97.2, Moves(7)=0.0, Pins(0)=0.0, Dist=125.0
+[2026-05-08 14:17:43] SCORE Player2 (gray0): Final=315.0, Time=99.0, Moves(6)=0.0, Pins(1)=100.0, Dist=116.0
+[2026-05-08 14:17:43] MOVE 14: Player2 (gray0) 100->79 [0.00ms]
+[2026-05-08 14:17:43] SCORE Player1 (lawn green): Final=222.2, Time=97.2, Moves(7)=0.0, Pins(0)=0.0, Dist=125.0
+[2026-05-08 14:17:43] SCORE Player2 (gray0): Final=318.8, Time=98.8, Moves(7)=0.0, Pins(1)=100.0, Dist=120.0
+[2026-05-08 14:17:44] MOVE 15: Player1 (lawn green) 45->62 [0.00ms]
+[2026-05-08 14:17:44] SCORE Player1 (lawn green): Final=225.7, Time=96.7, Moves(8)=0.0, Pins(0)=0.0, Dist=129.0
+[2026-05-08 14:17:44] SCORE Player2 (gray0): Final=318.8, Time=98.8, Moves(7)=0.0, Pins(1)=100.0, Dist=120.0
+[2026-05-08 14:17:44] MOVE 16: Player2 (gray0) 88->69 [0.00ms]
+[2026-05-08 14:17:44] SCORE Player1 (lawn green): Final=225.7, Time=96.7, Moves(8)=0.0, Pins(0)=0.0, Dist=129.0
+[2026-05-08 14:17:44] SCORE Player2 (gray0): Final=322.7, Time=98.7, Moves(8)=0.0, Pins(1)=100.0, Dist=124.0
+[2026-05-08 14:17:44] MOVE 17: Player1 (lawn green) 44->54 [0.00ms]
+[2026-05-08 14:17:44] SCORE Player1 (lawn green): Final=226.3, Time=96.3, Moves(9)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-08 14:17:44] SCORE Player2 (gray0): Final=322.7, Time=98.7, Moves(8)=0.0, Pins(1)=100.0, Dist=124.0
+[2026-05-08 14:17:44] MOVE 18: Player2 (gray0) 101->102 [0.00ms]
+[2026-05-08 14:17:44] SCORE Player1 (lawn green): Final=226.3, Time=96.3, Moves(9)=0.0, Pins(0)=0.0, Dist=130.0
+[2026-05-08 14:17:44] SCORE Player2 (gray0): Final=323.5, Time=98.5, Moves(9)=0.0, Pins(1)=100.0, Dist=125.0
+[2026-05-08 14:17:45] MOVE 19: Player1 (lawn green) 54->91 [0.01ms]
+[2026-05-08 14:17:45] SCORE Player1 (lawn green): Final=231.9, Time=95.9, Moves(10)=0.0, Pins(0)=0.0, Dist=136.0
+[2026-05-08 14:17:45] SCORE Player2 (gray0): Final=323.5, Time=98.5, Moves(9)=0.0, Pins(1)=100.0, Dist=125.0
+[2026-05-08 14:17:45] MOVE 20: Player2 (gray0) 33->44 [0.01ms]
+[2026-05-08 14:17:45] SCORE Player1 (lawn green): Final=231.9, Time=95.9, Moves(10)=0.0, Pins(0)=0.0, Dist=136.0
+[2026-05-08 14:17:45] SCORE Player2 (gray0): Final=323.4, Time=98.4, Moves(10)=0.0, Pins(1)=100.0, Dist=125.0
+[2026-05-08 14:17:45] MOVE 21: Player1 (lawn green) 55->64 [0.01ms]
+[2026-05-08 14:17:45] SCORE Player1 (lawn green): Final=232.5, Time=95.5, Moves(11)=0.0, Pins(0)=0.0, Dist=137.0
+[2026-05-08 14:17:45] SCORE Player2 (gray0): Final=323.4, Time=98.4, Moves(10)=0.0, Pins(1)=100.0, Dist=125.0
+[2026-05-08 14:17:45] MOVE 22: Player2 (gray0) 44->55 [0.00ms]
+[2026-05-08 14:17:45] SCORE Player1 (lawn green): Final=232.5, Time=95.5, Moves(11)=0.0, Pins(0)=0.0, Dist=137.0
+[2026-05-08 14:17:45] SCORE Player2 (gray0): Final=323.2, Time=98.2, Moves(11)=0.0, Pins(1)=100.0, Dist=125.0
+[2026-05-08 14:17:46] MOVE 23: Player1 (lawn green) 66->76 [0.01ms]
+[2026-05-08 14:17:46] SCORE Player1 (lawn green): Final=333.1, Time=95.1, Moves(12)=0.0, Pins(1)=100.0, Dist=138.0
+[2026-05-08 14:17:46] SCORE Player2 (gray0): Final=323.2, Time=98.2, Moves(11)=0.0, Pins(1)=100.0, Dist=125.0
+[2026-05-08 14:17:46] MOVE 24: Player2 (gray0) 87->54 [0.01ms]
+[2026-05-08 14:17:46] SCORE Player1 (lawn green): Final=333.1, Time=95.1, Moves(12)=0.0, Pins(1)=100.0, Dist=138.0
+[2026-05-08 14:17:46] SCORE Player2 (gray0): Final=333.0, Time=98.0, Moves(12)=0.0, Pins(1)=100.0, Dist=135.0
+[2026-05-08 14:17:47] MOVE 25: Player1 (lawn green) 91->87 [0.00ms]
+[2026-05-08 14:17:47] SCORE Player1 (lawn green): Final=435.6, Time=94.6, Moves(13)=0.0, Pins(2)=200.0, Dist=141.0
+[2026-05-08 14:17:47] SCORE Player2 (gray0): Final=333.0, Time=98.0, Moves(12)=0.0, Pins(1)=100.0, Dist=135.0
+[2026-05-08 14:17:47] MOVE 26: Player2 (gray0) 54->44 [0.01ms]
+[2026-05-08 14:17:47] SCORE Player1 (lawn green): Final=435.6, Time=94.6, Moves(13)=0.0, Pins(2)=200.0, Dist=141.0
+[2026-05-08 14:17:47] SCORE Player2 (gray0): Final=433.9, Time=97.9, Moves(13)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:47] MOVE 27: Player1 (lawn green) 89->101 [0.00ms]
+[2026-05-08 14:17:47] SCORE Player1 (lawn green): Final=536.2, Time=94.2, Moves(14)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:47] SCORE Player2 (gray0): Final=433.9, Time=97.9, Moves(13)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:47] MOVE 28: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:17:47] SCORE Player1 (lawn green): Final=536.2, Time=94.2, Moves(14)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:47] SCORE Player2 (gray0): Final=433.7, Time=97.7, Moves(14)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:48] MOVE 29: Player1 (lawn green) 87->99 [0.01ms]
+[2026-05-08 14:17:48] SCORE Player1 (lawn green): Final=535.9, Time=93.9, Moves(15)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:48] SCORE Player2 (gray0): Final=433.7, Time=97.7, Moves(14)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:48] MOVE 30: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:17:48] SCORE Player1 (lawn green): Final=535.9, Time=93.9, Moves(15)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:48] SCORE Player2 (gray0): Final=433.5, Time=97.5, Moves(15)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:48] MOVE 31: Player1 (lawn green) 76->87 [0.00ms]
+[2026-05-08 14:17:48] SCORE Player1 (lawn green): Final=535.5, Time=93.5, Moves(16)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:48] SCORE Player2 (gray0): Final=433.5, Time=97.5, Moves(15)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:48] MOVE 32: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:17:48] SCORE Player1 (lawn green): Final=535.5, Time=93.5, Moves(16)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:48] SCORE Player2 (gray0): Final=433.4, Time=97.4, Moves(16)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:49] MOVE 33: Player1 (lawn green) 87->100 [0.00ms]
+[2026-05-08 14:17:49] SCORE Player1 (lawn green): Final=535.0, Time=93.0, Moves(17)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:49] SCORE Player2 (gray0): Final=433.4, Time=97.4, Moves(16)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:49] MOVE 34: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:17:49] SCORE Player1 (lawn green): Final=535.0, Time=93.0, Moves(17)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:49] SCORE Player2 (gray0): Final=433.2, Time=97.2, Moves(17)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:49] MOVE 35: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:17:49] SCORE Player1 (lawn green): Final=534.6, Time=92.6, Moves(18)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:49] SCORE Player2 (gray0): Final=433.2, Time=97.2, Moves(17)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:50] MOVE 36: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:17:50] SCORE Player1 (lawn green): Final=534.6, Time=92.6, Moves(18)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:50] SCORE Player2 (gray0): Final=433.1, Time=97.1, Moves(18)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:50] MOVE 37: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:17:50] SCORE Player1 (lawn green): Final=534.2, Time=92.2, Moves(19)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:50] SCORE Player2 (gray0): Final=433.1, Time=97.1, Moves(18)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:50] MOVE 38: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:17:50] SCORE Player1 (lawn green): Final=534.2, Time=92.2, Moves(19)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:50] SCORE Player2 (gray0): Final=433.0, Time=97.0, Moves(19)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:51] MOVE 39: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:17:51] SCORE Player1 (lawn green): Final=533.7, Time=91.7, Moves(20)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:51] SCORE Player2 (gray0): Final=433.0, Time=97.0, Moves(19)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:51] MOVE 40: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:17:51] SCORE Player1 (lawn green): Final=533.7, Time=91.7, Moves(20)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:51] SCORE Player2 (gray0): Final=432.9, Time=96.9, Moves(20)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:51] MOVE 41: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:17:51] SCORE Player1 (lawn green): Final=533.2, Time=91.2, Moves(21)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:51] SCORE Player2 (gray0): Final=432.9, Time=96.9, Moves(20)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:51] MOVE 42: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:17:51] SCORE Player1 (lawn green): Final=533.2, Time=91.2, Moves(21)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:51] SCORE Player2 (gray0): Final=432.8, Time=96.8, Moves(21)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:52] MOVE 43: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:17:52] SCORE Player1 (lawn green): Final=532.7, Time=90.7, Moves(22)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:52] SCORE Player2 (gray0): Final=432.8, Time=96.8, Moves(21)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:52] MOVE 44: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:17:52] SCORE Player1 (lawn green): Final=532.7, Time=90.7, Moves(22)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:52] SCORE Player2 (gray0): Final=432.7, Time=96.7, Moves(22)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:52] MOVE 45: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:17:52] SCORE Player1 (lawn green): Final=532.2, Time=90.2, Moves(23)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:52] SCORE Player2 (gray0): Final=432.7, Time=96.7, Moves(22)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:52] MOVE 46: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:17:52] SCORE Player1 (lawn green): Final=532.2, Time=90.2, Moves(23)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:52] SCORE Player2 (gray0): Final=432.6, Time=96.6, Moves(23)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:53] MOVE 47: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:17:53] SCORE Player1 (lawn green): Final=531.7, Time=89.7, Moves(24)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:53] SCORE Player2 (gray0): Final=432.6, Time=96.6, Moves(23)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:53] MOVE 48: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:17:53] SCORE Player1 (lawn green): Final=531.7, Time=89.7, Moves(24)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:53] SCORE Player2 (gray0): Final=432.6, Time=96.6, Moves(24)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:53] MOVE 49: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:17:53] SCORE Player1 (lawn green): Final=531.2, Time=89.2, Moves(25)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:53] SCORE Player2 (gray0): Final=432.6, Time=96.6, Moves(24)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:54] MOVE 50: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:17:54] SCORE Player1 (lawn green): Final=531.2, Time=89.2, Moves(25)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:54] SCORE Player2 (gray0): Final=432.5, Time=96.5, Moves(25)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:54] MOVE 51: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:17:54] SCORE Player1 (lawn green): Final=530.7, Time=88.7, Moves(26)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:54] SCORE Player2 (gray0): Final=432.5, Time=96.5, Moves(25)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:54] MOVE 52: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:17:54] SCORE Player1 (lawn green): Final=530.7, Time=88.7, Moves(26)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:54] SCORE Player2 (gray0): Final=432.3, Time=96.3, Moves(26)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:55] MOVE 53: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:17:55] SCORE Player1 (lawn green): Final=530.4, Time=88.4, Moves(27)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:55] SCORE Player2 (gray0): Final=432.3, Time=96.3, Moves(26)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:55] MOVE 54: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:17:55] SCORE Player1 (lawn green): Final=530.4, Time=88.4, Moves(27)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:55] SCORE Player2 (gray0): Final=432.1, Time=96.1, Moves(27)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:55] MOVE 55: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:17:55] SCORE Player1 (lawn green): Final=530.0, Time=88.0, Moves(28)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:55] SCORE Player2 (gray0): Final=432.1, Time=96.1, Moves(27)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:55] MOVE 56: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:17:55] SCORE Player1 (lawn green): Final=530.0, Time=88.0, Moves(28)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:55] SCORE Player2 (gray0): Final=431.9, Time=95.9, Moves(28)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:56] MOVE 57: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:17:56] SCORE Player1 (lawn green): Final=529.6, Time=87.6, Moves(29)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:56] SCORE Player2 (gray0): Final=431.9, Time=95.9, Moves(28)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:56] MOVE 58: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:17:56] SCORE Player1 (lawn green): Final=529.6, Time=87.6, Moves(29)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:56] SCORE Player2 (gray0): Final=431.7, Time=95.7, Moves(29)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:56] MOVE 59: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:17:56] SCORE Player1 (lawn green): Final=529.3, Time=87.3, Moves(30)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:56] SCORE Player2 (gray0): Final=431.7, Time=95.7, Moves(29)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:57] MOVE 60: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:17:57] SCORE Player1 (lawn green): Final=529.3, Time=87.3, Moves(30)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:57] SCORE Player2 (gray0): Final=431.5, Time=95.5, Moves(30)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:57] MOVE 61: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:17:57] SCORE Player1 (lawn green): Final=528.9, Time=86.9, Moves(31)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:57] SCORE Player2 (gray0): Final=431.5, Time=95.5, Moves(30)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:57] MOVE 62: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:17:57] SCORE Player1 (lawn green): Final=528.9, Time=86.9, Moves(31)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:57] SCORE Player2 (gray0): Final=431.3, Time=95.3, Moves(31)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:57] MOVE 63: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:17:57] SCORE Player1 (lawn green): Final=528.6, Time=86.6, Moves(32)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:57] SCORE Player2 (gray0): Final=431.3, Time=95.3, Moves(31)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:58] MOVE 64: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:17:58] SCORE Player1 (lawn green): Final=528.6, Time=86.6, Moves(32)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:58] SCORE Player2 (gray0): Final=431.0, Time=95.0, Moves(32)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:58] MOVE 65: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:17:58] SCORE Player1 (lawn green): Final=528.2, Time=86.2, Moves(33)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:58] SCORE Player2 (gray0): Final=431.0, Time=95.0, Moves(32)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:58] MOVE 66: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:17:58] SCORE Player1 (lawn green): Final=528.2, Time=86.2, Moves(33)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:58] SCORE Player2 (gray0): Final=430.8, Time=94.8, Moves(33)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:59] MOVE 67: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:17:59] SCORE Player1 (lawn green): Final=527.9, Time=85.9, Moves(34)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:59] SCORE Player2 (gray0): Final=430.8, Time=94.8, Moves(33)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:59] MOVE 68: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:17:59] SCORE Player1 (lawn green): Final=527.9, Time=85.9, Moves(34)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:59] SCORE Player2 (gray0): Final=430.6, Time=94.6, Moves(34)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:59] MOVE 69: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:17:59] SCORE Player1 (lawn green): Final=527.6, Time=85.5, Moves(35)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:59] SCORE Player2 (gray0): Final=430.6, Time=94.6, Moves(34)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:17:59] MOVE 70: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:17:59] SCORE Player1 (lawn green): Final=527.6, Time=85.5, Moves(35)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:17:59] SCORE Player2 (gray0): Final=430.4, Time=94.3, Moves(35)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:00] MOVE 71: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:00] SCORE Player1 (lawn green): Final=527.3, Time=85.2, Moves(36)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:00] SCORE Player2 (gray0): Final=430.4, Time=94.3, Moves(35)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:00] MOVE 72: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:00] SCORE Player1 (lawn green): Final=527.3, Time=85.2, Moves(36)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:00] SCORE Player2 (gray0): Final=430.2, Time=94.1, Moves(36)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:00] MOVE 73: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:00] SCORE Player1 (lawn green): Final=527.0, Time=84.9, Moves(37)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:00] SCORE Player2 (gray0): Final=430.2, Time=94.1, Moves(36)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:01] MOVE 74: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:01] SCORE Player1 (lawn green): Final=527.0, Time=84.9, Moves(37)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:01] SCORE Player2 (gray0): Final=429.9, Time=93.8, Moves(37)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:01] MOVE 75: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:01] SCORE Player1 (lawn green): Final=526.8, Time=84.6, Moves(38)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:01] SCORE Player2 (gray0): Final=429.9, Time=93.8, Moves(37)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:01] MOVE 76: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:01] SCORE Player1 (lawn green): Final=526.8, Time=84.6, Moves(38)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:01] SCORE Player2 (gray0): Final=429.8, Time=93.6, Moves(38)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:01] MOVE 77: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:01] SCORE Player1 (lawn green): Final=526.6, Time=84.3, Moves(39)=0.3, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:01] SCORE Player2 (gray0): Final=429.8, Time=93.6, Moves(38)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:02] MOVE 78: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:02] SCORE Player1 (lawn green): Final=526.6, Time=84.3, Moves(39)=0.3, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:02] SCORE Player2 (gray0): Final=429.6, Time=93.3, Moves(39)=0.3, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:02] MOVE 79: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:02] SCORE Player1 (lawn green): Final=526.4, Time=83.9, Moves(40)=0.5, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:02] SCORE Player2 (gray0): Final=429.6, Time=93.3, Moves(39)=0.3, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:02] MOVE 80: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:02] SCORE Player1 (lawn green): Final=526.4, Time=83.9, Moves(40)=0.5, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:02] SCORE Player2 (gray0): Final=429.5, Time=93.1, Moves(40)=0.5, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:03] MOVE 81: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:03] SCORE Player1 (lawn green): Final=526.2, Time=83.6, Moves(41)=0.6, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:03] SCORE Player2 (gray0): Final=429.5, Time=93.1, Moves(40)=0.5, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:03] MOVE 82: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:03] SCORE Player1 (lawn green): Final=526.2, Time=83.6, Moves(41)=0.6, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:03] SCORE Player2 (gray0): Final=429.4, Time=92.8, Moves(41)=0.6, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:03] MOVE 83: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:03] SCORE Player1 (lawn green): Final=526.1, Time=83.3, Moves(42)=0.8, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:03] SCORE Player2 (gray0): Final=429.4, Time=92.8, Moves(41)=0.6, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:03] MOVE 84: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:18:03] SCORE Player1 (lawn green): Final=526.1, Time=83.3, Moves(42)=0.8, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:03] SCORE Player2 (gray0): Final=429.3, Time=92.5, Moves(42)=0.8, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:04] MOVE 85: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:04] SCORE Player1 (lawn green): Final=525.9, Time=83.0, Moves(43)=0.9, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:04] SCORE Player2 (gray0): Final=429.3, Time=92.5, Moves(42)=0.8, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:04] MOVE 86: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:04] SCORE Player1 (lawn green): Final=525.9, Time=83.0, Moves(43)=0.9, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:04] SCORE Player2 (gray0): Final=429.2, Time=92.3, Moves(43)=0.9, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:04] MOVE 87: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:04] SCORE Player1 (lawn green): Final=525.7, Time=82.7, Moves(44)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:04] SCORE Player2 (gray0): Final=429.2, Time=92.3, Moves(43)=0.9, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:05] MOVE 88: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:05] SCORE Player1 (lawn green): Final=525.7, Time=82.7, Moves(44)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:05] SCORE Player2 (gray0): Final=429.0, Time=92.0, Moves(44)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:05] MOVE 89: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:05] SCORE Player1 (lawn green): Final=525.4, Time=82.4, Moves(45)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:05] SCORE Player2 (gray0): Final=429.0, Time=92.0, Moves(44)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:05] MOVE 90: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:05] SCORE Player1 (lawn green): Final=525.4, Time=82.4, Moves(45)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:05] SCORE Player2 (gray0): Final=428.7, Time=91.7, Moves(45)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:05] MOVE 91: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:05] SCORE Player1 (lawn green): Final=525.1, Time=82.1, Moves(46)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:05] SCORE Player2 (gray0): Final=428.7, Time=91.7, Moves(45)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:06] MOVE 92: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:06] SCORE Player1 (lawn green): Final=525.1, Time=82.1, Moves(46)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:06] SCORE Player2 (gray0): Final=428.5, Time=91.5, Moves(46)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:06] MOVE 93: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:06] SCORE Player1 (lawn green): Final=524.8, Time=81.8, Moves(47)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:06] SCORE Player2 (gray0): Final=428.5, Time=91.5, Moves(46)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:06] MOVE 94: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:06] SCORE Player1 (lawn green): Final=524.8, Time=81.8, Moves(47)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:06] SCORE Player2 (gray0): Final=428.2, Time=91.2, Moves(47)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:07] MOVE 95: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:07] SCORE Player1 (lawn green): Final=524.5, Time=81.5, Moves(48)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:07] SCORE Player2 (gray0): Final=428.2, Time=91.2, Moves(47)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:07] MOVE 96: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:07] SCORE Player1 (lawn green): Final=524.5, Time=81.5, Moves(48)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:07] SCORE Player2 (gray0): Final=427.9, Time=90.9, Moves(48)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:07] MOVE 97: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:07] SCORE Player1 (lawn green): Final=524.2, Time=81.2, Moves(49)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:07] SCORE Player2 (gray0): Final=427.9, Time=90.9, Moves(48)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:07] MOVE 98: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:07] SCORE Player1 (lawn green): Final=524.2, Time=81.2, Moves(49)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:07] SCORE Player2 (gray0): Final=427.6, Time=90.7, Moves(49)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:08] MOVE 99: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:08] SCORE Player1 (lawn green): Final=523.8, Time=80.9, Moves(50)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:08] SCORE Player2 (gray0): Final=427.6, Time=90.7, Moves(49)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:08] MOVE 100: Player2 (gray0) 44->45 [0.03ms]
+[2026-05-08 14:18:08] SCORE Player1 (lawn green): Final=523.8, Time=80.9, Moves(50)=1.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:08] SCORE Player2 (gray0): Final=427.4, Time=90.4, Moves(50)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:08] MOVE 101: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:08] SCORE Player1 (lawn green): Final=523.5, Time=80.6, Moves(51)=0.9, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:08] SCORE Player2 (gray0): Final=427.4, Time=90.4, Moves(50)=1.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:09] MOVE 102: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:09] SCORE Player1 (lawn green): Final=523.5, Time=80.6, Moves(51)=0.9, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:09] SCORE Player2 (gray0): Final=427.1, Time=90.1, Moves(51)=0.9, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:09] MOVE 103: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:09] SCORE Player1 (lawn green): Final=523.2, Time=80.3, Moves(52)=0.9, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:09] SCORE Player2 (gray0): Final=427.1, Time=90.1, Moves(51)=0.9, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:09] MOVE 104: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:09] SCORE Player1 (lawn green): Final=523.2, Time=80.3, Moves(52)=0.9, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:09] SCORE Player2 (gray0): Final=426.7, Time=89.8, Moves(52)=0.9, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:10] MOVE 105: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:10] SCORE Player1 (lawn green): Final=522.8, Time=79.9, Moves(53)=0.9, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:10] SCORE Player2 (gray0): Final=426.7, Time=89.8, Moves(52)=0.9, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:10] MOVE 106: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:10] SCORE Player1 (lawn green): Final=522.8, Time=79.9, Moves(53)=0.9, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:10] SCORE Player2 (gray0): Final=426.5, Time=89.6, Moves(53)=0.9, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:10] MOVE 107: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:10] SCORE Player1 (lawn green): Final=522.4, Time=79.6, Moves(54)=0.9, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:10] SCORE Player2 (gray0): Final=426.5, Time=89.6, Moves(53)=0.9, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:10] MOVE 108: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:18:10] SCORE Player1 (lawn green): Final=522.4, Time=79.6, Moves(54)=0.9, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:10] SCORE Player2 (gray0): Final=426.3, Time=89.4, Moves(54)=0.9, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:11] MOVE 109: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:11] SCORE Player1 (lawn green): Final=522.0, Time=79.2, Moves(55)=0.9, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:11] SCORE Player2 (gray0): Final=426.3, Time=89.4, Moves(54)=0.9, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:11] MOVE 110: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:11] SCORE Player1 (lawn green): Final=522.0, Time=79.2, Moves(55)=0.9, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:11] SCORE Player2 (gray0): Final=426.1, Time=89.2, Moves(55)=0.9, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:11] MOVE 111: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:11] SCORE Player1 (lawn green): Final=521.6, Time=78.8, Moves(56)=0.8, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:11] SCORE Player2 (gray0): Final=426.1, Time=89.2, Moves(55)=0.9, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:12] MOVE 112: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:18:12] SCORE Player1 (lawn green): Final=521.6, Time=78.8, Moves(56)=0.8, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:12] SCORE Player2 (gray0): Final=425.9, Time=89.0, Moves(56)=0.8, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:12] MOVE 113: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:12] SCORE Player1 (lawn green): Final=521.2, Time=78.4, Moves(57)=0.8, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:12] SCORE Player2 (gray0): Final=425.9, Time=89.0, Moves(56)=0.8, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:12] MOVE 114: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:12] SCORE Player1 (lawn green): Final=521.2, Time=78.4, Moves(57)=0.8, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:12] SCORE Player2 (gray0): Final=425.6, Time=88.8, Moves(57)=0.8, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:12] MOVE 115: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:12] SCORE Player1 (lawn green): Final=520.8, Time=78.0, Moves(58)=0.8, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:12] SCORE Player2 (gray0): Final=425.6, Time=88.8, Moves(57)=0.8, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:13] MOVE 116: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:13] SCORE Player1 (lawn green): Final=520.8, Time=78.0, Moves(58)=0.8, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:13] SCORE Player2 (gray0): Final=425.4, Time=88.6, Moves(58)=0.8, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:13] MOVE 117: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:13] SCORE Player1 (lawn green): Final=520.4, Time=77.7, Moves(59)=0.7, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:13] SCORE Player2 (gray0): Final=425.4, Time=88.6, Moves(58)=0.8, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:13] MOVE 118: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:13] SCORE Player1 (lawn green): Final=520.4, Time=77.7, Moves(59)=0.7, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:13] SCORE Player2 (gray0): Final=425.2, Time=88.4, Moves(59)=0.7, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:14] MOVE 119: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:14] SCORE Player1 (lawn green): Final=520.0, Time=77.3, Moves(60)=0.7, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:14] SCORE Player2 (gray0): Final=425.2, Time=88.4, Moves(59)=0.7, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:14] MOVE 120: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:14] SCORE Player1 (lawn green): Final=520.0, Time=77.3, Moves(60)=0.7, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:14] SCORE Player2 (gray0): Final=424.9, Time=88.2, Moves(60)=0.7, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:14] MOVE 121: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:14] SCORE Player1 (lawn green): Final=519.6, Time=77.0, Moves(61)=0.7, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:14] SCORE Player2 (gray0): Final=424.9, Time=88.2, Moves(60)=0.7, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:14] MOVE 122: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:14] SCORE Player1 (lawn green): Final=519.6, Time=77.0, Moves(61)=0.7, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:14] SCORE Player2 (gray0): Final=424.7, Time=88.0, Moves(61)=0.7, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:15] MOVE 123: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:15] SCORE Player1 (lawn green): Final=519.3, Time=76.6, Moves(62)=0.6, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:15] SCORE Player2 (gray0): Final=424.7, Time=88.0, Moves(61)=0.7, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:15] MOVE 124: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:15] SCORE Player1 (lawn green): Final=519.3, Time=76.6, Moves(62)=0.6, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:15] SCORE Player2 (gray0): Final=424.4, Time=87.8, Moves(62)=0.6, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:15] MOVE 125: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:15] SCORE Player1 (lawn green): Final=518.9, Time=76.3, Moves(63)=0.6, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:15] SCORE Player2 (gray0): Final=424.4, Time=87.8, Moves(62)=0.6, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:16] MOVE 126: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:16] SCORE Player1 (lawn green): Final=518.9, Time=76.3, Moves(63)=0.6, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:16] SCORE Player2 (gray0): Final=424.1, Time=87.5, Moves(63)=0.6, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:16] MOVE 127: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:16] SCORE Player1 (lawn green): Final=518.5, Time=75.9, Moves(64)=0.6, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:16] SCORE Player2 (gray0): Final=424.1, Time=87.5, Moves(63)=0.6, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:16] MOVE 128: Player2 (gray0) 44->45 [0.02ms]
+[2026-05-08 14:18:16] SCORE Player1 (lawn green): Final=518.5, Time=75.9, Moves(64)=0.6, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:16] SCORE Player2 (gray0): Final=423.9, Time=87.3, Moves(64)=0.6, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:16] MOVE 129: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:16] SCORE Player1 (lawn green): Final=518.1, Time=75.6, Moves(65)=0.5, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:16] SCORE Player2 (gray0): Final=423.9, Time=87.3, Moves(64)=0.6, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:17] MOVE 130: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:17] SCORE Player1 (lawn green): Final=518.1, Time=75.6, Moves(65)=0.5, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:17] SCORE Player2 (gray0): Final=423.6, Time=87.1, Moves(65)=0.5, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:17] MOVE 131: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:17] SCORE Player1 (lawn green): Final=517.8, Time=75.2, Moves(66)=0.5, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:17] SCORE Player2 (gray0): Final=423.6, Time=87.1, Moves(65)=0.5, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:17] MOVE 132: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:17] SCORE Player1 (lawn green): Final=517.8, Time=75.2, Moves(66)=0.5, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:17] SCORE Player2 (gray0): Final=423.4, Time=86.9, Moves(66)=0.5, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:18] MOVE 133: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:18] SCORE Player1 (lawn green): Final=517.4, Time=74.9, Moves(67)=0.5, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:18] SCORE Player2 (gray0): Final=423.4, Time=86.9, Moves(66)=0.5, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:18] MOVE 134: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:18] SCORE Player1 (lawn green): Final=517.4, Time=74.9, Moves(67)=0.5, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:18] SCORE Player2 (gray0): Final=423.1, Time=86.6, Moves(67)=0.5, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:18] MOVE 135: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:18] SCORE Player1 (lawn green): Final=517.0, Time=74.5, Moves(68)=0.4, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:18] SCORE Player2 (gray0): Final=423.1, Time=86.6, Moves(67)=0.5, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:18] MOVE 136: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:18:18] SCORE Player1 (lawn green): Final=517.0, Time=74.5, Moves(68)=0.4, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:18] SCORE Player2 (gray0): Final=422.9, Time=86.4, Moves(68)=0.4, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:19] MOVE 137: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:19] SCORE Player1 (lawn green): Final=516.6, Time=74.2, Moves(69)=0.4, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:19] SCORE Player2 (gray0): Final=422.9, Time=86.4, Moves(68)=0.4, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:19] MOVE 138: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:19] SCORE Player1 (lawn green): Final=516.6, Time=74.2, Moves(69)=0.4, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:19] SCORE Player2 (gray0): Final=422.6, Time=86.2, Moves(69)=0.4, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:19] MOVE 139: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:19] SCORE Player1 (lawn green): Final=516.2, Time=73.9, Moves(70)=0.4, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:19] SCORE Player2 (gray0): Final=422.6, Time=86.2, Moves(69)=0.4, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:20] MOVE 140: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:20] SCORE Player1 (lawn green): Final=516.2, Time=73.9, Moves(70)=0.4, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:20] SCORE Player2 (gray0): Final=422.3, Time=86.0, Moves(70)=0.4, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:20] MOVE 141: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:20] SCORE Player1 (lawn green): Final=515.9, Time=73.5, Moves(71)=0.4, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:20] SCORE Player2 (gray0): Final=422.3, Time=86.0, Moves(70)=0.4, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:20] MOVE 142: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:20] SCORE Player1 (lawn green): Final=515.9, Time=73.5, Moves(71)=0.4, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:20] SCORE Player2 (gray0): Final=422.1, Time=85.7, Moves(71)=0.4, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:20] MOVE 143: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:20] SCORE Player1 (lawn green): Final=515.5, Time=73.2, Moves(72)=0.3, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:20] SCORE Player2 (gray0): Final=422.1, Time=85.7, Moves(71)=0.4, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:21] MOVE 144: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:21] SCORE Player1 (lawn green): Final=515.5, Time=73.2, Moves(72)=0.3, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:21] SCORE Player2 (gray0): Final=421.9, Time=85.5, Moves(72)=0.3, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:21] MOVE 145: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:21] SCORE Player1 (lawn green): Final=515.1, Time=72.8, Moves(73)=0.3, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:21] SCORE Player2 (gray0): Final=421.9, Time=85.5, Moves(72)=0.3, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:21] MOVE 146: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:21] SCORE Player1 (lawn green): Final=515.1, Time=72.8, Moves(73)=0.3, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:21] SCORE Player2 (gray0): Final=421.6, Time=85.3, Moves(73)=0.3, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:22] MOVE 147: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:22] SCORE Player1 (lawn green): Final=514.7, Time=72.4, Moves(74)=0.3, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:22] SCORE Player2 (gray0): Final=421.6, Time=85.3, Moves(73)=0.3, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:22] MOVE 148: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:22] SCORE Player1 (lawn green): Final=514.7, Time=72.4, Moves(74)=0.3, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:22] SCORE Player2 (gray0): Final=421.4, Time=85.2, Moves(74)=0.3, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:22] MOVE 149: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:22] SCORE Player1 (lawn green): Final=514.3, Time=72.0, Moves(75)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:22] SCORE Player2 (gray0): Final=421.4, Time=85.2, Moves(74)=0.3, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:22] MOVE 150: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:22] SCORE Player1 (lawn green): Final=514.3, Time=72.0, Moves(75)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:22] SCORE Player2 (gray0): Final=421.2, Time=85.0, Moves(75)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:23] MOVE 151: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:23] SCORE Player1 (lawn green): Final=513.9, Time=71.7, Moves(76)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:23] SCORE Player2 (gray0): Final=421.2, Time=85.0, Moves(75)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:23] MOVE 152: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:18:23] SCORE Player1 (lawn green): Final=513.9, Time=71.7, Moves(76)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:23] SCORE Player2 (gray0): Final=421.0, Time=84.8, Moves(76)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:23] MOVE 153: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:23] SCORE Player1 (lawn green): Final=513.5, Time=71.3, Moves(77)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:23] SCORE Player2 (gray0): Final=421.0, Time=84.8, Moves(76)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:24] MOVE 154: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:24] SCORE Player1 (lawn green): Final=513.5, Time=71.3, Moves(77)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:24] SCORE Player2 (gray0): Final=420.7, Time=84.5, Moves(77)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:24] MOVE 155: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:24] SCORE Player1 (lawn green): Final=513.2, Time=71.0, Moves(78)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:24] SCORE Player2 (gray0): Final=420.7, Time=84.5, Moves(77)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:24] MOVE 156: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:24] SCORE Player1 (lawn green): Final=513.2, Time=71.0, Moves(78)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:24] SCORE Player2 (gray0): Final=420.5, Time=84.3, Moves(78)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:24] MOVE 157: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:25] SCORE Player1 (lawn green): Final=512.8, Time=70.6, Moves(79)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:25] SCORE Player2 (gray0): Final=420.5, Time=84.3, Moves(78)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:25] MOVE 158: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:25] SCORE Player1 (lawn green): Final=512.8, Time=70.6, Moves(79)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:25] SCORE Player2 (gray0): Final=420.2, Time=84.1, Moves(79)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:25] MOVE 159: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:25] SCORE Player1 (lawn green): Final=512.4, Time=70.3, Moves(80)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:25] SCORE Player2 (gray0): Final=420.2, Time=84.1, Moves(79)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:25] MOVE 160: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:25] SCORE Player1 (lawn green): Final=512.4, Time=70.3, Moves(80)=0.2, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:25] SCORE Player2 (gray0): Final=420.0, Time=83.8, Moves(80)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:26] MOVE 161: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:26] SCORE Player1 (lawn green): Final=512.0, Time=69.9, Moves(81)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:26] SCORE Player2 (gray0): Final=420.0, Time=83.8, Moves(80)=0.2, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:26] MOVE 162: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:26] SCORE Player1 (lawn green): Final=512.0, Time=69.9, Moves(81)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:26] SCORE Player2 (gray0): Final=419.8, Time=83.6, Moves(81)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:26] MOVE 163: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:26] SCORE Player1 (lawn green): Final=511.7, Time=69.6, Moves(82)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:26] SCORE Player2 (gray0): Final=419.8, Time=83.6, Moves(81)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:26] MOVE 164: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:26] SCORE Player1 (lawn green): Final=511.7, Time=69.6, Moves(82)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:26] SCORE Player2 (gray0): Final=419.5, Time=83.4, Moves(82)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:27] MOVE 165: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:27] SCORE Player1 (lawn green): Final=511.3, Time=69.2, Moves(83)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:27] SCORE Player2 (gray0): Final=419.5, Time=83.4, Moves(82)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:27] MOVE 166: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:27] SCORE Player1 (lawn green): Final=511.3, Time=69.2, Moves(83)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:27] SCORE Player2 (gray0): Final=419.3, Time=83.2, Moves(83)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:27] MOVE 167: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:27] SCORE Player1 (lawn green): Final=510.9, Time=68.8, Moves(84)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:27] SCORE Player2 (gray0): Final=419.3, Time=83.2, Moves(83)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:28] MOVE 168: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:28] SCORE Player1 (lawn green): Final=510.9, Time=68.8, Moves(84)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:28] SCORE Player2 (gray0): Final=419.1, Time=83.0, Moves(84)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:28] MOVE 169: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:28] SCORE Player1 (lawn green): Final=510.5, Time=68.5, Moves(85)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:28] SCORE Player2 (gray0): Final=419.1, Time=83.0, Moves(84)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:28] MOVE 170: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:28] SCORE Player1 (lawn green): Final=510.5, Time=68.5, Moves(85)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:28] SCORE Player2 (gray0): Final=418.9, Time=82.8, Moves(85)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:29] MOVE 171: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:29] SCORE Player1 (lawn green): Final=510.2, Time=68.1, Moves(86)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:29] SCORE Player2 (gray0): Final=418.9, Time=82.8, Moves(85)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:29] MOVE 172: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:29] SCORE Player1 (lawn green): Final=510.2, Time=68.1, Moves(86)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:29] SCORE Player2 (gray0): Final=418.7, Time=82.6, Moves(86)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:29] MOVE 173: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:29] SCORE Player1 (lawn green): Final=509.8, Time=67.7, Moves(87)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:29] SCORE Player2 (gray0): Final=418.7, Time=82.6, Moves(86)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:29] MOVE 174: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:29] SCORE Player1 (lawn green): Final=509.8, Time=67.7, Moves(87)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:29] SCORE Player2 (gray0): Final=418.5, Time=82.4, Moves(87)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:30] MOVE 175: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:30] SCORE Player1 (lawn green): Final=509.4, Time=67.3, Moves(88)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:30] SCORE Player2 (gray0): Final=418.5, Time=82.4, Moves(87)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:30] MOVE 176: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:30] SCORE Player1 (lawn green): Final=509.4, Time=67.3, Moves(88)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:30] SCORE Player2 (gray0): Final=418.3, Time=82.2, Moves(88)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:30] MOVE 177: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:30] SCORE Player1 (lawn green): Final=509.0, Time=67.0, Moves(89)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:30] SCORE Player2 (gray0): Final=418.3, Time=82.2, Moves(88)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:30] MOVE 178: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:30] SCORE Player1 (lawn green): Final=509.0, Time=67.0, Moves(89)=0.1, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:30] SCORE Player2 (gray0): Final=418.1, Time=82.0, Moves(89)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:31] MOVE 179: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:31] SCORE Player1 (lawn green): Final=508.6, Time=66.6, Moves(90)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:31] SCORE Player2 (gray0): Final=418.1, Time=82.0, Moves(89)=0.1, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:31] MOVE 180: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:18:31] SCORE Player1 (lawn green): Final=508.6, Time=66.6, Moves(90)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:31] SCORE Player2 (gray0): Final=417.9, Time=81.8, Moves(90)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:31] MOVE 181: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:31] SCORE Player1 (lawn green): Final=508.3, Time=66.2, Moves(91)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:31] SCORE Player2 (gray0): Final=417.9, Time=81.8, Moves(90)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:32] MOVE 182: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:32] SCORE Player1 (lawn green): Final=508.3, Time=66.2, Moves(91)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:32] SCORE Player2 (gray0): Final=417.7, Time=81.6, Moves(91)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:32] MOVE 183: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:32] SCORE Player1 (lawn green): Final=507.9, Time=65.9, Moves(92)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:32] SCORE Player2 (gray0): Final=417.7, Time=81.6, Moves(91)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:32] MOVE 184: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:32] SCORE Player1 (lawn green): Final=507.9, Time=65.9, Moves(92)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:32] SCORE Player2 (gray0): Final=417.4, Time=81.4, Moves(92)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:33] MOVE 185: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:33] SCORE Player1 (lawn green): Final=507.5, Time=65.5, Moves(93)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:33] SCORE Player2 (gray0): Final=417.4, Time=81.4, Moves(92)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:33] MOVE 186: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:33] SCORE Player1 (lawn green): Final=507.5, Time=65.5, Moves(93)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:33] SCORE Player2 (gray0): Final=417.2, Time=81.2, Moves(93)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:33] MOVE 187: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:33] SCORE Player1 (lawn green): Final=507.2, Time=65.1, Moves(94)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:33] SCORE Player2 (gray0): Final=417.2, Time=81.2, Moves(93)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:33] MOVE 188: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:33] SCORE Player1 (lawn green): Final=507.2, Time=65.1, Moves(94)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:33] SCORE Player2 (gray0): Final=417.0, Time=81.0, Moves(94)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:34] MOVE 189: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:34] SCORE Player1 (lawn green): Final=506.8, Time=64.8, Moves(95)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:34] SCORE Player2 (gray0): Final=417.0, Time=81.0, Moves(94)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:34] MOVE 190: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:34] SCORE Player1 (lawn green): Final=506.8, Time=64.8, Moves(95)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:34] SCORE Player2 (gray0): Final=416.8, Time=80.8, Moves(95)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:34] MOVE 191: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:34] SCORE Player1 (lawn green): Final=506.4, Time=64.4, Moves(96)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:34] SCORE Player2 (gray0): Final=416.8, Time=80.8, Moves(95)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:34] MOVE 192: Player2 (gray0) 44->45 [0.01ms]
+[2026-05-08 14:18:34] SCORE Player1 (lawn green): Final=506.4, Time=64.4, Moves(96)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:34] SCORE Player2 (gray0): Final=416.6, Time=80.6, Moves(96)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:35] MOVE 193: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:35] SCORE Player1 (lawn green): Final=506.1, Time=64.1, Moves(97)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:35] SCORE Player2 (gray0): Final=416.6, Time=80.6, Moves(96)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:35] MOVE 194: Player2 (gray0) 45->44 [0.01ms]
+[2026-05-08 14:18:35] SCORE Player1 (lawn green): Final=506.1, Time=64.1, Moves(97)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:35] SCORE Player2 (gray0): Final=416.4, Time=80.3, Moves(97)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:35] MOVE 195: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:35] SCORE Player1 (lawn green): Final=505.7, Time=63.7, Moves(98)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:35] SCORE Player2 (gray0): Final=416.4, Time=80.3, Moves(97)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:36] MOVE 196: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:36] SCORE Player1 (lawn green): Final=505.7, Time=63.7, Moves(98)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:36] SCORE Player2 (gray0): Final=416.1, Time=80.1, Moves(98)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:36] MOVE 197: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:36] SCORE Player1 (lawn green): Final=505.4, Time=63.3, Moves(99)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:36] SCORE Player2 (gray0): Final=416.1, Time=80.1, Moves(98)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:36] MOVE 198: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:36] SCORE Player1 (lawn green): Final=505.4, Time=63.3, Moves(99)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:36] SCORE Player2 (gray0): Final=415.9, Time=79.9, Moves(99)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:37] MOVE 199: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:37] SCORE Player1 (lawn green): Final=505.0, Time=63.0, Moves(100)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:37] SCORE Player2 (gray0): Final=415.9, Time=79.9, Moves(99)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:37] MOVE 200: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:37] SCORE Player1 (lawn green): Final=505.0, Time=63.0, Moves(100)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:37] SCORE Player2 (gray0): Final=415.6, Time=79.6, Moves(100)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:37] MOVE 201: Player1 (lawn green) 86->99 [0.01ms]
+[2026-05-08 14:18:37] SCORE Player1 (lawn green): Final=504.7, Time=62.7, Moves(101)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:37] SCORE Player2 (gray0): Final=415.6, Time=79.6, Moves(100)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:37] MOVE 202: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:37] SCORE Player1 (lawn green): Final=504.7, Time=62.7, Moves(101)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:37] SCORE Player2 (gray0): Final=415.4, Time=79.4, Moves(101)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:38] MOVE 203: Player1 (lawn green) 99->86 [0.01ms]
+[2026-05-08 14:18:38] SCORE Player1 (lawn green): Final=504.3, Time=62.3, Moves(102)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:38] SCORE Player2 (gray0): Final=415.4, Time=79.4, Moves(101)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:38] MOVE 204: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:38] SCORE Player1 (lawn green): Final=504.3, Time=62.3, Moves(102)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:38] SCORE Player2 (gray0): Final=415.2, Time=79.2, Moves(102)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:38] MOVE 205: Player1 (lawn green) 86->99 [0.00ms]
+[2026-05-08 14:18:38] SCORE Player1 (lawn green): Final=504.0, Time=62.0, Moves(103)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:38] SCORE Player2 (gray0): Final=415.2, Time=79.2, Moves(102)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:39] MOVE 206: Player2 (gray0) 45->44 [0.00ms]
+[2026-05-08 14:18:39] SCORE Player1 (lawn green): Final=504.0, Time=62.0, Moves(103)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:39] SCORE Player2 (gray0): Final=414.9, Time=78.9, Moves(103)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:39] MOVE 207: Player1 (lawn green) 99->86 [0.00ms]
+[2026-05-08 14:18:39] SCORE Player1 (lawn green): Final=503.7, Time=61.7, Moves(104)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:39] SCORE Player2 (gray0): Final=414.9, Time=78.9, Moves(103)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:39] MOVE 208: Player2 (gray0) 44->45 [0.00ms]
+[2026-05-08 14:18:39] SCORE Player1 (lawn green): Final=503.7, Time=61.7, Moves(104)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:39] SCORE Player2 (gray0): Final=414.6, Time=78.6, Moves(104)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:39] SCORE Player1 (lawn green): Final=503.7, Time=61.7, Moves(104)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:39] SCORE Player2 (gray0): Final=414.6, Time=78.6, Moves(104)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:39] GAME TIME LIMIT REACHED.
+[2026-05-08 14:18:40] SCORE Player1 (lawn green): Final=503.7, Time=61.7, Moves(104)=0.0, Pins(3)=300.0, Dist=142.0
+[2026-05-08 14:18:40] SCORE Player2 (gray0): Final=414.6, Time=78.6, Moves(104)=0.0, Pins(2)=200.0, Dist=136.0
+[2026-05-08 14:18:40] GAME TIME LIMIT REACHED.
