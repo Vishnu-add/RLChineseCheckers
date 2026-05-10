@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import gc
 from dataclasses import asdict, dataclass
 from typing import Dict, Iterable, Optional, Sequence
 
@@ -182,7 +183,16 @@ class PPOAgent:
                 metrics["clip_fraction"] += float(clip_fraction.item())
                 updates += 1
 
-        return {key: value / max(updates, 1) for key, value in metrics.items()}
+        averaged = {key: value / max(updates, 1) for key, value in metrics.items()}
+        del obs, actions, old_log_probs, returns, advantages, masks
+        self.cleanup_memory()
+        return averaged
+
+    def cleanup_memory(self):
+        """Release cached accelerator memory after rollout/update cycles."""
+        gc.collect()
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
 
     def latest_path(self) -> str:
         if not self.checkpoint_dir:
@@ -247,4 +257,3 @@ class PPOAgent:
         if "optimizer_state" in checkpoint:
             self.optimizer.load_state_dict(checkpoint["optimizer_state"])
         return checkpoint
-

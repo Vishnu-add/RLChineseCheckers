@@ -43,6 +43,26 @@ Train or resume PPO locally in this folder:
 python rl/train_ppo.py --total-timesteps 20000
 ```
 
+By default the PPO trainer now samples all valid opposite-pair player combinations:
+- 2 players: each opposite pair
+- 4 players: every two-pair combination
+- 6 players: all three pairs
+
+To force one setup only:
+```
+python rl/train_ppo.py --single-colour-scenario --colours red,blue
+```
+
+To visualize self-play while training:
+```
+python rl/train_ppo.py --visualize --visualize-every 10
+```
+
+For lower memory use, reduce rollout/minibatch size:
+```
+python rl/train_ppo.py --rollout-steps 256 --minibatch-size 128
+```
+
 Run a PPO-controlled network player:
 ```
 python player.py --agent ppo --name Bot --auto-start

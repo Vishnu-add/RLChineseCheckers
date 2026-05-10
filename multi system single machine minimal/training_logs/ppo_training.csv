@@ -716,3 +716,2859 @@ total_steps,update,episode,episode_return,episode_length,winner
 358000,350,712,33.6,500,
 358500,351,713,36.5,500,
 359000,351,714,40.7,500,
+700,1,1,14.34,700,,2,"red,blue",2,60,True
+1400,2,2,36.19,700,,4,"lawn green,gray0,yellow,purple",0,72,True
+2700,6,1,-5.605,700,,2,"red,blue",0,78,True
+3400,9,2,46.42,700,,4,"lawn green,gray0,yellow,purple",3,44,True
+4100,12,3,45.14,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,60,True
+4800,14,4,-14.41,700,,2,"yellow,purple",0,56,True
+5500,17,5,28.8475,700,,4,"red,blue,yellow,purple",2,39,True
+6200,20,6,8.235,700,,2,"lawn green,gray0",0,66,True
+6900,23,7,22.805,700,,4,"red,blue,lawn green,gray0",0,70,True
+7600,25,8,56.645,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+8300,28,9,23.7575,700,,2,"yellow,purple",0,59,True
+9000,31,10,13.305,700,,2,"red,blue",0,66,True
+9700,34,11,5.945,700,,4,"red,blue,lawn green,gray0",1,50,True
+10400,36,12,44.2675,700,,4,"red,blue,yellow,purple",1,71,True
+11100,39,13,6.685,700,,2,"lawn green,gray0",2,46,True
+11800,42,14,43.66,700,,4,"lawn green,gray0,yellow,purple",1,64,True
+12500,45,15,3.475,700,,4,"red,blue,yellow,purple",1,58,True
+13200,47,16,-15.78,700,,2,"yellow,purple",0,56,True
+13900,50,17,3.655,700,,2,"red,blue",0,58,True
+14600,53,18,55.4175,700,,4,"red,blue,lawn green,gray0",1,55,True
+15300,55,19,35.8575,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,51,True
+16000,58,20,10.1375,700,,2,"lawn green,gray0",2,47,True
+16700,61,21,35.56,700,,4,"lawn green,gray0,yellow,purple",0,56,True
+17400,64,22,38.42,700,,4,"red,blue,yellow,purple",0,64,True
+18100,66,23,21.0225,700,,2,"lawn green,gray0",0,45,True
+18800,69,24,52.5825,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,49,True
+19500,72,25,7.0525,700,,4,"red,blue,lawn green,gray0",0,73,True
+20200,75,26,2.5175,700,,2,"red,blue",0,67,True
+20900,77,27,-3.64,700,,2,"yellow,purple",2,44,True
+21600,80,28,-8.345,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+22300,83,29,-15.02,700,,2,"yellow,purple",0,68,True
+23000,86,30,30.21,700,,4,"red,blue,yellow,purple",2,60,True
+23700,88,31,-0.1275,700,,2,"red,blue",0,61,True
+24400,91,32,26.045,700,,4,"red,blue,lawn green,gray0",1,58,True
+25100,94,33,-1.5825,700,,2,"lawn green,gray0",2,47,True
+25800,96,34,9.575,700,,4,"lawn green,gray0,yellow,purple",0,54,True
+26500,99,35,56.0175,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,59,True
+27200,102,36,-0.84,700,,2,"red,blue",1,60,True
+27900,105,37,18.4625,700,,4,"lawn green,gray0,yellow,purple",1,41,True
+28600,107,38,43.945,700,,4,"red,blue,yellow,purple",0,62,True
+29300,110,39,-24.98,700,,2,"lawn green,gray0",1,40,True
+30000,113,40,37.6575,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,63,True
+30700,116,41,-5.6825,700,,2,"yellow,purple",1,63,True
+31400,118,42,18.0175,700,,4,"red,blue,lawn green,gray0",0,63,True
+32100,121,43,-19.2275,700,,2,"red,blue",0,65,True
+32800,124,44,-9.5175,700,,2,"lawn green,gray0",1,53,True
+33500,127,45,-33.825,700,,2,"yellow,purple",0,94,True
+34200,129,46,32.18,700,,4,"red,blue,yellow,purple",0,60,True
+34900,132,47,31.0225,700,,4,"red,blue,lawn green,gray0",0,61,True
+35600,135,48,48.315,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+36300,137,49,29.1175,700,,4,"lawn green,gray0,yellow,purple",1,59,True
+37000,140,50,54.2025,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,65,True
+37700,143,51,-22.25,700,,2,"yellow,purple",0,68,True
+38400,146,52,33.69,700,,4,"red,blue,lawn green,gray0",0,56,True
+39100,148,53,-23.7075,700,,2,"red,blue",0,73,True
+39800,151,54,48.2175,700,,4,"lawn green,gray0,yellow,purple",1,55,True
+40500,154,55,-27.0525,700,,2,"lawn green,gray0",1,67,True
+41200,157,56,18.23,700,,4,"red,blue,yellow,purple",1,52,True
+41900,159,57,10.635,700,,4,"red,blue,yellow,purple",0,66,True
+42600,162,58,-37.79,700,,2,"yellow,purple",1,72,True
+43300,165,59,-0.6175,700,,2,"lawn green,gray0",2,45,True
+44000,168,60,61.475,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,42,True
+44700,170,61,-3.7325,700,,2,"red,blue",0,67,True
+45400,173,62,11.465,700,,4,"red,blue,lawn green,gray0",0,62,True
+46100,176,63,25.2575,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+46800,178,64,-7.3675,700,,4,"red,blue,lawn green,gray0",0,57,True
+47500,181,65,7.6275,700,,4,"lawn green,gray0,yellow,purple",1,63,True
+48200,184,66,-3.9575,700,,2,"lawn green,gray0",0,57,True
+48900,187,67,-8.185,700,,2,"red,blue",0,74,True
+49600,189,68,-26.2,700,,2,"yellow,purple",0,72,True
+50300,192,69,51.0125,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,65,True
+51000,195,70,22.245,700,,4,"red,blue,yellow,purple",0,62,True
+51700,198,71,-24.3075,700,,2,"lawn green,gray0",0,69,True
+52400,200,72,-0.42,700,,4,"red,blue,yellow,purple",0,68,True
+53100,203,73,-36.0375,700,,2,"red,blue",1,45,True
+53800,206,74,-10.475,700,,2,"yellow,purple",0,58,True
+54500,209,75,54.8675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,67,True
+55200,211,76,22.0925,700,,4,"red,blue,lawn green,gray0",0,65,True
+55900,214,77,4.405,700,,4,"lawn green,gray0,yellow,purple",0,58,True
+56600,217,78,26.53,700,,4,"red,blue,lawn green,gray0",1,60,True
+57300,220,79,49.0925,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,81,True
+58000,222,80,-0.9275,700,,4,"lawn green,gray0,yellow,purple",0,65,True
+58700,225,81,-62.4625,700,,2,"red,blue",0,79,True
+59400,228,82,25.675,700,,4,"red,blue,yellow,purple",1,58,True
+60100,230,83,-40.735,700,,2,"lawn green,gray0",0,66,True
+60800,233,84,-43.2725,700,,2,"yellow,purple",1,75,True
+61500,236,85,-29.5975,700,,2,"red,blue",0,69,True
+62200,239,86,-40.9325,700,,2,"lawn green,gray0",0,59,True
+62900,241,87,-3.1975,700,,4,"red,blue,lawn green,gray0",0,53,True
+63600,244,88,-41.255,700,,2,"yellow,purple",0,62,True
+64300,247,89,23.7025,700,,4,"lawn green,gray0,yellow,purple",1,45,True
+65000,250,90,24.225,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+65700,252,91,-4.2425,700,,4,"red,blue,yellow,purple",1,63,True
+66400,255,92,-35.095,700,,2,"lawn green,gray0",0,74,True
+67100,258,93,-9.515,700,,4,"red,blue,lawn green,gray0",0,70,True
+67800,261,94,2.8575,700,,4,"red,blue,yellow,purple",0,67,True
+68500,263,95,-68.9275,700,,2,"yellow,purple",0,77,True
+69200,266,96,11.38,700,,4,"lawn green,gray0,yellow,purple",0,56,True
+69900,269,97,-41.53,700,,2,"red,blue",0,72,True
+70600,271,98,45.51,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,68,True
+71300,274,99,-57.895,700,,2,"lawn green,gray0",0,78,True
+72000,277,100,-51.13,700,,2,"red,blue",0,72,True
+72700,280,101,51.595,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,54,True
+73400,282,102,14.6825,700,,4,"red,blue,lawn green,gray0",0,85,True
+74100,285,103,0.455,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+74800,288,104,-0.865,700,,4,"red,blue,yellow,purple",1,74,True
+75500,291,105,-45.0925,700,,2,"yellow,purple",0,83,True
+76200,293,106,34.915,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,70,True
+76900,296,107,-50.955,700,,2,"red,blue",0,74,True
+77600,299,108,-11.18,700,,4,"red,blue,lawn green,gray0",0,72,True
+78300,302,109,25.33,700,,4,"red,blue,yellow,purple",1,68,True
+79000,304,110,30.485,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+79700,307,111,-39.23,700,,2,"yellow,purple",0,68,True
+80400,310,112,-32.62,700,,2,"lawn green,gray0",1,60,True
+81100,312,113,-72.185,700,,2,"red,blue",0,66,True
+81800,315,114,51.04,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,64,True
+82500,318,115,-5.2025,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+83200,321,116,5.2075,700,,4,"red,blue,lawn green,gray0",0,71,True
+83900,323,117,-61.7,700,,2,"yellow,purple",0,76,True
+84600,326,118,2.835,700,,4,"red,blue,yellow,purple",1,66,True
+85300,329,119,-40.395,700,,2,"lawn green,gray0",0,58,True
+86000,332,120,-18.4125,700,,2,"yellow,purple",0,63,True
+86700,334,121,19.2275,700,,4,"red,blue,yellow,purple",0,75,True
+87400,337,122,47.655,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+88100,340,123,-17.765,700,,2,"lawn green,gray0",0,70,True
+88800,343,124,5.4575,700,,4,"red,blue,lawn green,gray0",0,75,True
+89500,345,125,-49.6875,700,,2,"red,blue",2,57,True
+90200,348,126,26.865,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+90900,351,127,-29.225,700,,2,"lawn green,gray0",0,62,True
+91600,353,128,31.42,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,76,True
+92300,356,129,-43.0175,700,,2,"red,blue",0,73,True
+93000,359,130,9.5525,700,,4,"lawn green,gray0,yellow,purple",2,53,True
+93700,362,131,-4.085,700,,4,"red,blue,yellow,purple",1,74,True
+94400,364,132,-12.245,700,,2,"yellow,purple",2,50,True
+95100,367,133,6.485,700,,4,"red,blue,lawn green,gray0",0,70,True
+95800,370,134,9.5775,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+96500,373,135,3.9975,700,,4,"red,blue,yellow,purple",1,67,True
+97200,375,136,-33.855,700,,2,"yellow,purple",2,70,True
+97900,378,137,-44.5075,700,,2,"red,blue",0,77,True
+98600,381,138,20.135,700,,4,"red,blue,lawn green,gray0",0,70,True
+99300,384,139,56.0225,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,45,True
+100000,386,140,-30.2025,700,,2,"lawn green,gray0",1,63,True
+100700,389,141,-38.9625,700,,2,"red,blue",2,59,True
+101400,392,142,69.395,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+102100,395,143,4.025,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+102800,397,144,25.0825,700,,4,"red,blue,yellow,purple",0,65,True
+103500,400,145,19.31,700,,4,"red,blue,lawn green,gray0",0,72,True
+104200,403,146,-56.1825,700,,2,"yellow,purple",0,75,True
+104900,405,147,-57.44,700,,2,"lawn green,gray0",0,80,True
+105600,408,148,48.285,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,54,True
+106300,411,149,-39.5675,700,,2,"lawn green,gray0",0,69,True
+107000,414,150,18.2975,700,,4,"lawn green,gray0,yellow,purple",1,63,True
+107700,416,151,29.9425,700,,4,"red,blue,yellow,purple",0,73,True
+108400,419,152,-47.5975,700,,2,"red,blue",0,69,True
+109100,422,153,6.4475,700,,4,"red,blue,lawn green,gray0",0,67,True
+109800,425,154,-33.4775,700,,2,"yellow,purple",0,73,True
+110500,427,155,-60.3625,700,,2,"yellow,purple",1,75,True
+111200,430,156,0.815,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+111900,433,157,-76.755,700,,2,"red,blue",0,58,True
+112600,436,158,-11.2,700,,4,"red,blue,lawn green,gray0",0,68,True
+113300,438,159,-19.81,700,,4,"red,blue,yellow,purple",0,76,True
+114000,441,160,65.35,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,56,True
+114700,444,161,-62.13,700,,2,"lawn green,gray0",0,60,True
+115400,446,162,13.99,700,,4,"red,blue,yellow,purple",0,64,True
+116100,449,163,-60.57,700,,2,"red,blue",0,76,True
+116800,452,164,-37.15,700,,2,"lawn green,gray0",0,56,True
+117500,455,165,-44.775,700,,2,"yellow,purple",1,54,True
+118200,457,166,39.0925,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,57,True
+118900,460,167,-29.2725,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+119600,463,168,-19.5125,700,,4,"red,blue,lawn green,gray0",1,71,True
+120300,466,169,-65.5875,700,,2,"yellow,purple",1,73,True
+121000,468,170,13.3075,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+121700,471,171,8.66,700,,4,"red,blue,lawn green,gray0",0,84,True
+122400,474,172,53.1475,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,51,True
+123100,477,173,19.305,700,,4,"red,blue,yellow,purple",1,50,True
+123800,479,174,-44.3225,700,,2,"red,blue",0,63,True
+124500,482,175,-39.49,700,,2,"lawn green,gray0",0,72,True
+125200,485,176,29.7825,700,,4,"red,blue,yellow,purple",1,73,True
+125900,487,177,-56.8725,700,,2,"yellow,purple",0,71,True
+126600,490,178,-27.8425,700,,2,"lawn green,gray0",0,71,True
+127300,493,179,8.5375,700,,4,"red,blue,lawn green,gray0",0,55,True
+128000,496,180,17.995,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+128700,498,181,29.945,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+129400,501,182,-50.805,700,,2,"red,blue",0,78,True
+130100,504,183,-88.5675,700,,2,"yellow,purple",1,53,True
+130800,507,184,-12.6925,700,,4,"red,blue,lawn green,gray0",0,59,True
+131500,509,185,22.17,700,,4,"red,blue,yellow,purple",0,68,True
+132200,512,186,-31.8025,700,,2,"lawn green,gray0",0,67,True
+132900,515,187,14.1275,700,,4,"lawn green,gray0,yellow,purple",0,63,True
+133600,518,188,-39.7875,700,,2,"red,blue",0,61,True
+134300,520,189,72.6925,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,57,True
+135000,523,190,19.635,700,,4,"lawn green,gray0,yellow,purple",0,54,True
+135700,526,191,-21.0575,700,,4,"red,blue,lawn green,gray0",0,53,True
+136400,528,192,-28.2625,700,,2,"red,blue",0,83,True
+137100,531,193,4.035,700,,4,"red,blue,yellow,purple",3,46,True
+137800,534,194,-39.4225,700,,2,"lawn green,gray0",0,71,True
+138500,537,195,20.6375,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,67,True
+139200,539,196,-23.9,700,,2,"yellow,purple",0,64,True
+139900,542,197,17.17,700,,4,"lawn green,gray0,yellow,purple",1,72,True
+140600,545,198,88.9925,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,41,True
+141300,548,199,-24.205,700,,2,"yellow,purple",0,66,True
+142000,550,200,-35.625,700,,2,"red,blue",0,78,True
+142700,553,201,-17.65,700,,4,"red,blue,lawn green,gray0",0,60,True
+143400,556,202,11.9525,700,,4,"red,blue,yellow,purple",0,81,True
+144100,559,203,-45.805,700,,2,"lawn green,gray0",0,70,True
+144800,561,204,11.4025,700,,4,"red,blue,lawn green,gray0",0,61,True
+145500,564,205,-57.0525,700,,2,"lawn green,gray0",0,67,True
+146200,567,206,40.0875,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,75,True
+146900,570,207,-40.2525,700,,2,"yellow,purple",0,67,True
+147600,572,208,-56.3625,700,,2,"red,blue",0,79,True
+148300,575,209,25.1125,700,,4,"red,blue,yellow,purple",0,57,True
+149000,578,210,-15.7,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+149700,580,211,4.645,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+150400,583,212,-53.7225,700,,2,"lawn green,gray0",0,63,True
+151100,586,213,14.735,700,,4,"red,blue,lawn green,gray0",0,74,True
+151800,589,214,-55.6775,700,,2,"yellow,purple",1,61,True
+152500,591,215,39.8925,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,57,True
+153200,594,216,-38.075,700,,2,"red,blue",0,62,True
+153900,597,217,-13.0025,700,,4,"red,blue,yellow,purple",1,67,True
+154600,600,218,-55.7225,700,,2,"lawn green,gray0",0,83,True
+155300,602,219,25.06,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,64,True
+156000,605,220,-52.285,700,,2,"red,blue",0,78,True
+156700,608,221,13.11,700,,4,"red,blue,yellow,purple",0,80,True
+157400,611,222,34.1975,700,,4,"lawn green,gray0,yellow,purple",1,55,True
+158100,613,223,39.855,700,,4,"red,blue,lawn green,gray0",1,58,True
+158800,616,224,-23.9725,700,,2,"yellow,purple",0,71,True
+159500,619,225,16.6225,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+160200,621,226,-93.5975,700,,2,"lawn green,gray0",0,85,True
+160900,624,227,81.8975,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,43,True
+161600,627,228,26.6,700,,4,"red,blue,lawn green,gray0",1,48,True
+162300,630,229,-47.12,700,,2,"red,blue",0,84,True
+163000,632,230,-95.06,700,,2,"yellow,purple",0,80,True
+163700,635,231,14.245,700,,4,"red,blue,yellow,purple",1,62,True
+164400,638,232,-66.975,700,,2,"lawn green,gray0",0,74,True
+165100,641,233,29.7825,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,65,True
+165800,643,234,-74.06,700,,2,"yellow,purple",0,84,True
+166500,646,235,-36.8575,700,,2,"red,blue",1,81,True
+167200,649,236,-8.83,700,,4,"lawn green,gray0,yellow,purple",1,64,True
+167900,652,237,24.2325,700,,4,"red,blue,yellow,purple",0,73,True
+168600,654,238,34.59,700,,4,"red,blue,lawn green,gray0",2,36,True
+169300,657,239,-27.5975,700,,2,"red,blue",0,73,True
+170000,660,240,-13.035,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+170700,662,241,-34.1275,700,,2,"lawn green,gray0",1,73,True
+171400,665,242,-3.165,700,,4,"red,blue,yellow,purple",0,62,True
+172100,668,243,27.81,700,,4,"red,blue,lawn green,gray0",1,60,True
+172800,671,244,-40.795,700,,2,"yellow,purple",0,66,True
+173500,673,245,46.5775,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,63,True
+174200,676,246,33.7075,700,,4,"red,blue,yellow,purple",0,67,True
+174900,679,247,-51.39,700,,2,"yellow,purple",0,88,True
+175600,682,248,-49.75,700,,2,"lawn green,gray0",0,88,True
+176300,684,249,-10.675,700,,4,"red,blue,lawn green,gray0",0,78,True
+177000,687,250,-47.5525,700,,2,"red,blue",0,79,True
+177700,690,251,7.3075,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+178400,693,252,3.67,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,72,True
+179100,695,253,-62.285,700,,2,"red,blue",1,62,True
+179800,698,254,-40.2575,700,,2,"lawn green,gray0",0,69,True
+180500,701,255,-4.9625,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,51,True
+181200,703,256,-43.5,700,,2,"yellow,purple",1,64,True
+181900,706,257,11.245,700,,4,"lawn green,gray0,yellow,purple",1,58,True
+182600,709,258,16.97,700,,4,"red,blue,yellow,purple",0,68,True
+183300,712,259,-41.5625,700,,4,"red,blue,lawn green,gray0",0,59,True
+184000,714,260,22.2925,700,,4,"red,blue,yellow,purple",0,41,True
+184700,717,261,18.9225,700,,4,"red,blue,lawn green,gray0",1,57,True
+185400,720,262,19.11,700,,4,"lawn green,gray0,yellow,purple",0,64,True
+186100,723,263,-29.5475,700,,2,"red,blue",0,61,True
+186800,725,264,-24.905,700,,2,"lawn green,gray0",0,82,True
+187500,728,265,48.2375,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,59,True
+188200,731,266,-30.61,700,,2,"yellow,purple",0,72,True
+188900,734,267,-37.7025,700,,2,"yellow,purple",0,83,True
+189600,736,268,24.94,700,,4,"lawn green,gray0,yellow,purple",1,52,True
+190300,739,269,-46.5875,700,,2,"lawn green,gray0",1,53,True
+191000,742,270,-32.5625,700,,2,"red,blue",0,63,True
+191700,745,271,17.845,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,54,True
+192400,747,272,11.7325,700,,4,"red,blue,lawn green,gray0",1,61,True
+193100,750,273,29.3375,700,,4,"red,blue,yellow,purple",2,55,True
+193800,753,274,17.655,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,86,True
+194500,755,275,-39.9625,700,,2,"yellow,purple",0,79,True
+195200,758,276,2.57,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+195900,761,277,36.535,700,,4,"red,blue,lawn green,gray0",2,46,True
+196600,764,278,-13.375,700,,2,"red,blue",0,50,True
+197300,766,279,-37.5475,700,,2,"lawn green,gray0",1,65,True
+198000,769,280,7.7475,700,,4,"red,blue,yellow,purple",0,67,True
+198700,772,281,-3.195,700,,4,"red,blue,yellow,purple",0,66,True
+199400,775,282,-21.4275,700,,2,"red,blue",0,65,True
+200100,777,283,-47.625,700,,2,"lawn green,gray0",0,74,True
+200800,780,284,-34.2375,700,,2,"yellow,purple",1,69,True
+201500,783,285,-22.6925,700,,4,"red,blue,lawn green,gray0",2,79,True
+202200,786,286,-2.4775,700,,4,"lawn green,gray0,yellow,purple",1,69,True
+202900,788,287,45.53,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,52,True
+203600,791,288,34.06,700,,4,"red,blue,yellow,purple",2,56,True
+204300,794,289,-45.1275,700,,2,"lawn green,gray0",0,65,True
+205000,796,290,-24.03,700,,2,"red,blue",1,68,True
+205700,799,291,51.54,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,40,True
+206400,802,292,3.8625,700,,4,"lawn green,gray0,yellow,purple",1,69,True
+207100,805,293,0.6625,700,,4,"red,blue,lawn green,gray0",0,61,True
+207800,807,294,-28.92,700,,2,"yellow,purple",1,56,True
+208500,810,295,36.4425,700,,4,"red,blue,yellow,purple",1,45,True
+209200,813,296,-5.9275,700,,4,"lawn green,gray0,yellow,purple",1,69,True
+209900,816,297,33.585,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,78,True
+210600,818,298,-57.2575,700,,2,"lawn green,gray0",0,85,True
+211300,821,299,-0.275,700,,4,"red,blue,lawn green,gray0",0,70,True
+212000,824,300,-37.0875,700,,2,"yellow,purple",0,61,True
+212700,827,301,-80.9825,700,,2,"red,blue",0,59,True
+213400,829,302,-27.95,700,,2,"red,blue",0,52,True
+214100,832,303,-50.75,700,,2,"lawn green,gray0",0,76,True
+214800,835,304,-42.8225,700,,2,"yellow,purple",0,75,True
+215500,837,305,-8.4425,700,,4,"lawn green,gray0,yellow,purple",1,55,True
+216200,840,306,-5.625,700,,4,"red,blue,lawn green,gray0",0,74,True
+216900,843,307,9.0,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,56,True
+217600,846,308,29.705,700,,4,"red,blue,yellow,purple",2,50,True
+218300,848,309,-5.24,700,,4,"lawn green,gray0,yellow,purple",1,80,True
+219000,851,310,-35.3725,700,,2,"lawn green,gray0",0,75,True
+219700,854,311,-33.2025,700,,2,"yellow,purple",0,83,True
+220400,857,312,61.1325,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,61,True
+221100,859,313,-27.3225,700,,2,"red,blue",0,75,True
+221800,862,314,6.22,700,,4,"red,blue,lawn green,gray0",1,68,True
+222500,865,315,-8.9025,700,,4,"red,blue,yellow,purple",0,59,True
+223200,868,316,24.7225,700,,4,"lawn green,gray0,yellow,purple",0,65,True
+223900,870,317,-60.1825,700,,2,"red,blue",1,79,True
+224600,873,318,-0.12,700,,4,"red,blue,lawn green,gray0",0,76,True
+225300,876,319,-33.95,700,,2,"yellow,purple",0,72,True
+226000,878,320,17.7725,700,,4,"red,blue,yellow,purple",1,61,True
+226700,881,321,-48.2525,700,,2,"lawn green,gray0",0,79,True
+227400,884,322,41.585,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,62,True
+228100,887,323,-43.1625,700,,2,"red,blue",0,63,True
+228800,889,324,31.655,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,66,True
+229500,892,325,6.025,700,,4,"lawn green,gray0,yellow,purple",0,86,True
+230200,895,326,-57.6825,700,,2,"yellow,purple",0,87,True
+230900,898,327,-57.695,700,,2,"lawn green,gray0",1,62,True
+231600,900,328,-2.68,700,,4,"red,blue,yellow,purple",0,76,True
+232300,903,329,1.81,700,,4,"red,blue,lawn green,gray0",1,56,True
+233000,906,330,0.335,700,,4,"red,blue,lawn green,gray0",0,66,True
+233700,909,331,10.47,700,,4,"red,blue,yellow,purple",0,64,True
+234400,911,332,-48.525,700,,2,"yellow,purple",1,66,True
+235100,914,333,-48.03,700,,2,"red,blue",1,56,True
+235800,917,334,-84.2275,700,,2,"lawn green,gray0",0,61,True
+236500,920,335,47.3325,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,61,True
+237200,922,336,19.375,700,,4,"lawn green,gray0,yellow,purple",1,46,True
+237900,925,337,-52.2975,700,,2,"red,blue",0,73,True
+238600,928,338,-17.8725,700,,4,"red,blue,yellow,purple",1,43,True
+239300,930,339,17.0575,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+240000,933,340,23.5775,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,67,True
+240700,936,341,-69.3775,700,,2,"lawn green,gray0",0,81,True
+241400,939,342,-81.855,700,,2,"yellow,purple",1,58,True
+242100,941,343,0.7825,700,,4,"red,blue,lawn green,gray0",1,69,True
+242800,944,344,-44.5575,700,,2,"yellow,purple",0,69,True
+243500,947,345,4.9625,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+244200,950,346,16.2875,700,,4,"red,blue,yellow,purple",1,67,True
+244900,952,347,28.4475,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,67,True
+245600,955,348,-45.2225,700,,2,"lawn green,gray0",0,75,True
+246300,958,349,-91.12,700,,2,"red,blue",0,68,True
+247000,961,350,-54.36,700,,4,"red,blue,lawn green,gray0",0,76,True
+247700,963,351,-86.375,700,,2,"lawn green,gray0",0,74,True
+248400,966,352,50.95,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,44,True
+249100,969,353,-44.02,700,,2,"yellow,purple",0,68,True
+249800,971,354,-65.3675,700,,2,"red,blue",0,73,True
+250500,974,355,18.3525,700,,4,"red,blue,yellow,purple",1,53,True
+251200,977,356,17.6675,700,,4,"red,blue,lawn green,gray0",0,47,True
+251900,980,357,20.365,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+252600,982,358,-28.895,700,,4,"red,blue,lawn green,gray0",0,74,True
+253300,985,359,47.9,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,68,True
+254000,988,360,-44.065,700,,2,"lawn green,gray0",1,74,True
+254700,991,361,-60.455,700,,2,"red,blue",0,70,True
+255400,993,362,-19.3925,700,,2,"yellow,purple",1,51,True
+256100,996,363,18.9275,700,,4,"red,blue,yellow,purple",2,63,True
+256800,999,364,-11.1675,700,,4,"lawn green,gray0,yellow,purple",1,61,True
+257500,1002,365,-14.0925,700,,4,"red,blue,lawn green,gray0",1,55,True
+258200,1004,366,-63.42,700,,2,"lawn green,gray0",0,76,True
+258900,1007,367,18.9775,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+259600,1010,368,-48.2525,700,,4,"red,blue,yellow,purple",0,75,True
+260300,1012,369,-79.155,700,,2,"yellow,purple",0,82,True
+261000,1015,370,-91.9325,700,,2,"red,blue",0,79,True
+261700,1018,371,34.72,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,52,True
+262400,1021,372,-60.5575,700,,2,"yellow,purple",0,77,True
+263100,1023,373,12.765,700,,4,"red,blue,yellow,purple",1,58,True
+263800,1026,374,-9.4975,700,,4,"red,blue,lawn green,gray0",0,61,True
+264500,1029,375,13.7675,700,,4,"lawn green,gray0,yellow,purple",2,55,True
+265200,1032,376,37.21,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,52,True
+265900,1034,377,-53.7725,700,,2,"lawn green,gray0",0,71,True
+266600,1037,378,-57.2475,700,,2,"red,blue",0,73,True
+267300,1040,379,-25.055,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+268000,1043,380,-22.4975,700,,4,"red,blue,yellow,purple",0,69,True
+268700,1045,381,-44.8025,700,,2,"yellow,purple",0,63,True
+269400,1048,382,-52.58,700,,2,"red,blue",0,64,True
+270100,1051,383,30.045,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,50,True
+270800,1053,384,-39.13,700,,2,"lawn green,gray0",1,60,True
+271500,1056,385,11.025,700,,4,"red,blue,lawn green,gray0",0,70,True
+272200,1059,386,40.195,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,58,True
+272900,1062,387,-33.3425,700,,2,"red,blue",0,71,True
+273600,1064,388,13.315,700,,4,"lawn green,gray0,yellow,purple",1,58,True
+274300,1067,389,-85.45,700,,2,"yellow,purple",0,60,True
+275000,1070,390,-27.66,700,,2,"lawn green,gray0",1,60,True
+275700,1073,391,-10.89,700,,4,"red,blue,yellow,purple",0,76,True
+276400,1075,392,7.9575,700,,4,"red,blue,lawn green,gray0",0,59,True
+277100,1078,393,4.56,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+277800,1081,394,-53.6975,700,,2,"red,blue",0,69,True
+278500,1084,395,16.5775,700,,4,"red,blue,yellow,purple",1,59,True
+279200,1086,396,-66.495,700,,2,"lawn green,gray0",0,74,True
+279900,1089,397,37.12,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,56,True
+280600,1092,398,-34.015,700,,2,"yellow,purple",0,74,True
+281300,1095,399,2.2875,700,,4,"red,blue,lawn green,gray0",1,63,True
+282000,1097,400,-46.3725,700,,2,"red,blue",1,67,True
+282700,1100,401,-70.5775,700,,2,"lawn green,gray0",0,65,True
+283400,1103,402,33.455,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,58,True
+284100,1105,403,-23.2375,700,,4,"lawn green,gray0,yellow,purple",1,57,True
+284800,1108,404,16.155,700,,4,"red,blue,yellow,purple",0,66,True
+285500,1111,405,11.2925,700,,4,"red,blue,lawn green,gray0",1,57,True
+286200,1114,406,-43.1775,700,,2,"yellow,purple",0,81,True
+286900,1116,407,-62.06,700,,2,"red,blue",1,68,True
+287600,1119,408,16.69,700,,4,"lawn green,gray0,yellow,purple",0,64,True
+288300,1122,409,-86.7425,700,,2,"yellow,purple",1,67,True
+289000,1125,410,0.3075,700,,4,"red,blue,lawn green,gray0",0,71,True
+289700,1127,411,-64.69,700,,2,"lawn green,gray0",1,56,True
+290400,1130,412,-10.355,700,,4,"red,blue,yellow,purple",0,58,True
+291100,1133,413,42.005,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+291800,1136,414,-16.045,700,,4,"red,blue,lawn green,gray0",0,66,True
+292500,1138,415,-98.835,700,,2,"yellow,purple",0,66,True
+293200,1141,416,-77.0075,700,,2,"red,blue",0,69,True
+293900,1144,417,-82.4925,700,,2,"lawn green,gray0",0,51,True
+294600,1146,418,-0.34,700,,4,"lawn green,gray0,yellow,purple",0,56,True
+295300,1149,419,47.9575,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,67,True
+296000,1152,420,-22.815,700,,4,"red,blue,yellow,purple",0,58,True
+296700,1155,421,24.675,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,58,True
+297400,1157,422,9.13,700,,4,"red,blue,lawn green,gray0",0,68,True
+298100,1160,423,-35.905,700,,4,"red,blue,yellow,purple",1,62,True
+298800,1163,424,-41.9425,700,,2,"yellow,purple",1,59,True
+299500,1166,425,-15.5575,700,,4,"lawn green,gray0,yellow,purple",1,65,True
+300200,1168,426,-48.215,700,,2,"lawn green,gray0",0,70,True
+300900,1171,427,-53.5325,700,,2,"red,blue",1,71,True
+301600,1174,428,20.9725,700,,4,"lawn green,gray0,yellow,purple",1,53,True
+302300,1177,429,-42.97,700,,2,"red,blue",0,92,True
+303000,1179,430,-81.725,700,,2,"lawn green,gray0",1,70,True
+303700,1182,431,13.325,700,,4,"red,blue,lawn green,gray0",1,70,True
+304400,1185,432,7.335,700,,4,"red,blue,yellow,purple",1,62,True
+305100,1187,433,-47.045,700,,2,"yellow,purple",0,66,True
+305800,1190,434,25.865,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,70,True
+306500,1193,435,30.32,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+307200,1196,436,-1.62,700,,4,"red,blue,yellow,purple",0,72,True
+307900,1198,437,-61.985,700,,2,"yellow,purple",0,74,True
+308600,1201,438,-46.7775,700,,2,"red,blue",0,73,True
+309300,1204,439,19.115,700,,4,"red,blue,lawn green,gray0",0,58,True
+310000,1207,440,-51.285,700,,2,"lawn green,gray0",0,58,True
+310700,1209,441,0.8375,700,,4,"lawn green,gray0,yellow,purple",3,47,True
+311400,1212,442,-34.2725,700,,2,"red,blue",2,59,True
+312100,1215,443,-77.5725,700,,2,"yellow,purple",0,59,True
+312800,1218,444,-19.6125,700,,4,"lawn green,gray0,yellow,purple",2,51,True
+313500,1220,445,-7.505,700,,4,"red,blue,lawn green,gray0",0,78,True
+314200,1223,446,-89.865,700,,2,"lawn green,gray0",0,82,True
+314900,1226,447,48.725,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,66,True
+315600,1228,448,11.61,700,,4,"red,blue,yellow,purple",1,64,True
+316300,1231,449,-95.3725,700,,2,"lawn green,gray0",0,79,True
+317000,1234,450,26.0025,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,69,True
+317700,1237,451,-89.7025,700,,2,"red,blue",0,83,True
+318400,1239,452,-12.725,700,,4,"red,blue,lawn green,gray0",1,54,True
+319100,1242,453,5.57,700,,4,"lawn green,gray0,yellow,purple",1,64,True
+319800,1245,454,-57.155,700,,2,"yellow,purple",0,82,True
+320500,1248,455,-14.5575,700,,4,"red,blue,yellow,purple",0,61,True
+321200,1250,456,-34.8775,700,,4,"red,blue,lawn green,gray0",0,77,True
+321900,1253,457,-44.1425,700,,2,"red,blue",0,63,True
+322600,1256,458,37.06,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,64,True
+323300,1259,459,-90.74,700,,2,"lawn green,gray0",0,76,True
+324000,1261,460,-67.5975,700,,2,"yellow,purple",0,73,True
+324700,1264,461,-28.16,700,,4,"red,blue,yellow,purple",0,84,True
+325400,1267,462,-11.945,700,,4,"lawn green,gray0,yellow,purple",1,58,True
+326100,1270,463,-16.195,700,,4,"lawn green,gray0,yellow,purple",0,78,True
+326800,1272,464,-80.95,700,,2,"lawn green,gray0",0,68,True
+327500,1275,465,-88.385,700,,2,"yellow,purple",0,86,True
+328200,1278,466,-60.405,700,,2,"red,blue",0,82,True
+328900,1280,467,31.5325,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,73,True
+329600,1283,468,-14.22,700,,4,"red,blue,lawn green,gray0",0,68,True
+330300,1286,469,-21.79,700,,4,"red,blue,yellow,purple",0,92,True
+331000,1289,470,4.97,700,,4,"lawn green,gray0,yellow,purple",0,72,True
+331700,1291,471,-43.575,700,,2,"lawn green,gray0",0,66,True
+332400,1294,472,-9.01,700,,4,"red,blue,yellow,purple",0,76,True
+333100,1297,473,-13.185,700,,4,"red,blue,lawn green,gray0",1,46,True
+333800,1300,474,10.0975,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+334500,1302,475,-99.92,700,,2,"yellow,purple",0,88,True
+335200,1305,476,-50.9275,700,,2,"red,blue",0,73,True
+335900,1308,477,10.955,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,70,True
+336600,1311,478,-33.03,700,,4,"red,blue,lawn green,gray0",1,68,True
+337300,1313,479,-80.83,700,,2,"yellow,purple",0,88,True
+338000,1316,480,-3.2025,700,,4,"lawn green,gray0,yellow,purple",1,71,True
+338700,1319,481,-77.225,700,,2,"lawn green,gray0",1,74,True
+339400,1321,482,-85.935,700,,2,"red,blue",0,74,True
+340100,1324,483,-6.5475,700,,4,"red,blue,yellow,purple",0,73,True
+340800,1327,484,-76.4275,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,85,True
+341500,1330,485,-19.545,700,,4,"red,blue,lawn green,gray0",0,66,True
+342200,1332,486,-52.25,700,,2,"yellow,purple",1,76,True
+342900,1335,487,-93.0675,700,,2,"lawn green,gray0",2,65,True
+343600,1338,488,-9.9625,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+344300,1341,489,-31.5725,700,,2,"red,blue",1,67,True
+345000,1343,490,-66.4575,700,,4,"red,blue,yellow,purple",1,73,True
+345700,1346,491,-27.6575,700,,4,"red,blue,lawn green,gray0",0,69,True
+346400,1349,492,34.41,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,40,True
+347100,1352,493,-5.215,700,,4,"red,blue,yellow,purple",0,70,True
+347800,1354,494,-92.5075,700,,2,"yellow,purple",0,89,True
+348500,1357,495,-53.075,700,,2,"lawn green,gray0",0,74,True
+349200,1360,496,-19.5575,700,,4,"lawn green,gray0,yellow,purple",0,81,True
+349900,1362,497,-47.1025,700,,2,"red,blue",0,51,True
+350600,1365,498,-92.4625,700,,2,"lawn green,gray0",0,79,True
+351300,1368,499,60.2475,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,55,True
+352000,1371,500,-61.45,700,,2,"yellow,purple",2,64,True
+352700,1373,501,-86.5875,700,,2,"red,blue",0,65,True
+353400,1376,502,-45.5125,700,,4,"red,blue,yellow,purple",1,59,True
+354100,1379,503,-10.055,700,,4,"lawn green,gray0,yellow,purple",1,62,True
+354800,1382,504,-10.1675,700,,4,"red,blue,lawn green,gray0",0,69,True
+355500,1384,505,-16.0925,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+356200,1387,506,-41.5825,700,,2,"lawn green,gray0",0,71,True
+356900,1390,507,-19.7625,700,,4,"red,blue,yellow,purple",0,67,True
+357600,1393,508,14.8925,700,,4,"red,blue,lawn green,gray0",0,65,True
+358300,1395,509,-88.3,700,,2,"yellow,purple",0,80,True
+359000,1398,510,45.8675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,43,True
+359700,1401,511,-71.8025,700,,2,"red,blue",0,47,True
+360400,1403,512,10.345,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+361100,1406,513,40.6,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,76,True
+361800,1409,514,-7.3075,700,,4,"red,blue,lawn green,gray0",0,61,True
+362500,1412,515,-37.1775,700,,2,"red,blue",0,57,True
+363200,1414,516,-75.45,700,,2,"lawn green,gray0",0,76,True
+363900,1417,517,-56.53,700,,2,"yellow,purple",0,72,True
+364600,1420,518,30.5575,700,,4,"red,blue,yellow,purple",1,63,True
+365300,1423,519,-21.9075,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+366000,1425,520,-14.1425,700,,4,"red,blue,lawn green,gray0",0,67,True
+366700,1428,521,-68.86,700,,2,"lawn green,gray0",0,84,True
+367400,1431,522,-73.89,700,,2,"red,blue",0,68,True
+368100,1434,523,-82.8175,700,,2,"yellow,purple",0,81,True
+368800,1436,524,13.6225,700,,4,"red,blue,yellow,purple",0,61,True
+369500,1439,525,40.0725,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,53,True
+370200,1442,526,-64.6575,700,,2,"red,blue",0,69,True
+370900,1445,527,24.1475,700,,4,"lawn green,gray0,yellow,purple",0,59,True
+371600,1447,528,9.3775,700,,4,"red,blue,lawn green,gray0",0,67,True
+372300,1450,529,-64.0,700,,2,"yellow,purple",1,68,True
+373000,1453,530,2.5375,700,,4,"red,blue,yellow,purple",0,63,True
+373700,1455,531,10.0725,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,61,True
+374400,1458,532,-88.17,700,,2,"lawn green,gray0",0,80,True
+375100,1461,533,-139.7475,700,,2,"yellow,purple",0,81,True
+375800,1464,534,-62.65,700,,2,"red,blue",0,68,True
+376500,1466,535,-57.5125,700,,2,"lawn green,gray0",0,71,True
+377200,1469,536,-21.1575,700,,4,"lawn green,gray0,yellow,purple",0,81,True
+377900,1472,537,-29.425,700,,4,"red,blue,lawn green,gray0",0,82,True
+378600,1475,538,-39.7175,700,,4,"red,blue,yellow,purple",0,73,True
+379300,1477,539,33.345,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,50,True
+380000,1480,540,-8.225,700,,4,"red,blue,yellow,purple",0,46,True
+380700,1483,541,-64.45,700,,2,"yellow,purple",0,80,True
+381400,1486,542,38.3,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,68,True
+382100,1488,543,5.065,700,,4,"red,blue,lawn green,gray0",0,50,True
+382800,1491,544,6.155,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+383500,1494,545,-79.2025,700,,2,"lawn green,gray0",0,83,True
+384200,1496,546,-61.6225,700,,2,"red,blue",0,71,True
+384900,1499,547,-92.5375,700,,2,"yellow,purple",1,77,True
+385600,1502,548,-39.7625,700,,4,"red,blue,yellow,purple",2,51,True
+386300,1505,549,-9.985,700,,4,"red,blue,lawn green,gray0",2,54,True
+387000,1507,550,-66.2225,700,,2,"lawn green,gray0",0,83,True
+387700,1510,551,35.3175,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,63,True
+388400,1513,552,-63.0725,700,,2,"red,blue",0,67,True
+389100,1516,553,-21.41,700,,4,"lawn green,gray0,yellow,purple",1,60,True
+389800,1518,554,51.3975,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,47,True
+390500,1521,555,7.245,700,,4,"red,blue,yellow,purple",0,54,True
+391200,1524,556,-64.5025,700,,2,"lawn green,gray0",0,75,True
+391900,1527,557,-0.8775,700,,4,"red,blue,lawn green,gray0",0,69,True
+392600,1529,558,-80.175,700,,2,"red,blue",0,62,True
+393300,1532,559,-57.9725,700,,4,"lawn green,gray0,yellow,purple",2,55,True
+394000,1535,560,-157.6175,700,,2,"yellow,purple",0,85,True
+394700,1537,561,-81.7225,700,,2,"yellow,purple",0,91,True
+395400,1540,562,5.44,700,,4,"red,blue,lawn green,gray0",1,64,True
+396100,1543,563,-14.6325,700,,4,"lawn green,gray0,yellow,purple",1,59,True
+396800,1546,564,-93.65,700,,2,"red,blue",0,76,True
+397500,1548,565,-80.205,700,,2,"lawn green,gray0",0,86,True
+398200,1551,566,-5.3175,700,,4,"red,blue,yellow,purple",0,77,True
+398900,1554,567,25.7525,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,57,True
+399600,1557,568,2.9325,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,65,True
+400300,1559,569,-70.2775,700,,2,"lawn green,gray0",0,81,True
+401000,1562,570,-7.4425,700,,4,"lawn green,gray0,yellow,purple",1,75,True
+401700,1565,571,-26.7425,700,,4,"red,blue,lawn green,gray0",1,71,True
+402400,1568,572,-81.1675,700,,2,"yellow,purple",0,85,True
+403100,1570,573,-25.6275,700,,4,"red,blue,yellow,purple",1,81,True
+403800,1573,574,-59.945,700,,2,"red,blue",1,58,True
+404500,1576,575,-92.1825,700,,2,"lawn green,gray0",0,87,True
+405200,1578,576,-98.065,700,,2,"red,blue",0,70,True
+405900,1581,577,40.115,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,66,True
+406600,1584,578,-17.995,700,,4,"red,blue,lawn green,gray0",0,62,True
+407300,1587,579,-1.79,700,,4,"lawn green,gray0,yellow,purple",0,80,True
+408000,1589,580,-102.335,700,,2,"yellow,purple",0,90,True
+408700,1592,581,-20.4575,700,,4,"red,blue,yellow,purple",0,53,True
+409400,1595,582,-71.055,700,,2,"yellow,purple",0,82,True
+410100,1598,583,5.255,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+410800,1600,584,-18.7875,700,,4,"red,blue,lawn green,gray0",0,69,True
+411500,1603,585,20.8575,700,,4,"red,blue,yellow,purple",0,59,True
+412200,1606,586,43.9125,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,65,True
+412900,1609,587,-55.36,700,,2,"red,blue",0,72,True
+413600,1611,588,-76.43,700,,2,"lawn green,gray0",0,80,True
+414300,1614,589,-71.975,700,,2,"lawn green,gray0",0,74,True
+415000,1617,590,-79.7625,700,,2,"red,blue",0,75,True
+415700,1620,591,-39.8725,700,,4,"red,blue,lawn green,gray0",0,67,True
+416400,1622,592,-22.125,700,,4,"lawn green,gray0,yellow,purple",0,78,True
+417100,1625,593,0.2175,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,55,True
+417800,1628,594,-66.915,700,,2,"yellow,purple",0,78,True
+418500,1630,595,-21.665,700,,4,"red,blue,yellow,purple",0,66,True
+419200,1633,596,-97.7075,700,,2,"yellow,purple",0,73,True
+419900,1636,597,63.65,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,52,True
+420600,1639,598,-14.86,700,,4,"lawn green,gray0,yellow,purple",2,56,True
+421300,1641,599,-26.4925,700,,4,"red,blue,yellow,purple",0,63,True
+422000,1644,600,-46.22,700,,2,"red,blue",0,68,True
+422700,1647,601,-59.11,700,,2,"lawn green,gray0",0,64,True
+423400,1650,602,4.25,700,,4,"red,blue,lawn green,gray0",1,76,True
+424100,1652,603,13.2475,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,47,True
+424800,1655,604,-11.54,700,,4,"red,blue,lawn green,gray0",1,56,True
+425500,1658,605,-68.0075,700,,2,"red,blue",0,77,True
+426200,1661,606,-87.1,700,,2,"yellow,purple",0,88,True
+426900,1663,607,-62.88,700,,2,"lawn green,gray0",0,72,True
+427600,1666,608,-17.05,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+428300,1669,609,-10.4425,700,,4,"red,blue,yellow,purple",0,59,True
+429000,1671,610,-112.995,700,,2,"lawn green,gray0",0,74,True
+429700,1674,611,-10.48,700,,4,"red,blue,yellow,purple",0,72,True
+430400,1677,612,-103.77,700,,2,"yellow,purple",0,88,True
+431100,1680,613,14.6675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+431800,1682,614,-86.525,700,,2,"red,blue",0,82,True
+432500,1685,615,-24.6075,700,,4,"red,blue,lawn green,gray0",0,73,True
+433200,1688,616,2.2725,700,,4,"lawn green,gray0,yellow,purple",0,65,True
+433900,1691,617,-3.24,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+434600,1693,618,-47.5,700,,2,"red,blue",0,60,True
+435300,1696,619,17.81,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+436000,1699,620,7.1675,700,,4,"red,blue,yellow,purple",0,63,True
+436700,1702,621,-91.905,700,,2,"lawn green,gray0",0,86,True
+437400,1704,622,-35.3375,700,,4,"red,blue,lawn green,gray0",2,45,True
+438100,1707,623,-97.83,700,,2,"yellow,purple",0,84,True
+438800,1710,624,36.26,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,52,True
+439500,1712,625,-67.895,700,,2,"red,blue",0,78,True
+440200,1715,626,14.2975,700,,4,"red,blue,yellow,purple",1,67,True
+440900,1718,627,-79.6325,700,,2,"yellow,purple",0,91,True
+441600,1721,628,-9.165,700,,4,"red,blue,lawn green,gray0",1,54,True
+442300,1723,629,-16.0175,700,,4,"lawn green,gray0,yellow,purple",0,73,True
+443000,1726,630,-64.66,700,,2,"lawn green,gray0",0,68,True
+443700,1729,631,-63.24,700,,2,"yellow,purple",0,76,True
+444400,1732,632,-116.1475,700,,2,"lawn green,gray0",0,85,True
+445100,1734,633,-16.975,700,,4,"lawn green,gray0,yellow,purple",1,62,True
+445800,1737,634,19.275,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,78,True
+446500,1740,635,19.2175,700,,4,"red,blue,yellow,purple",1,63,True
+447200,1743,636,-8.2675,700,,4,"red,blue,lawn green,gray0",0,69,True
+447900,1745,637,-64.3875,700,,2,"red,blue",0,65,True
+448600,1748,638,-72.6825,700,,2,"yellow,purple",0,79,True
+449300,1751,639,16.71,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,60,True
+450000,1753,640,5.835,700,,4,"red,blue,yellow,purple",0,74,True
+450700,1756,641,-38.035,700,,4,"lawn green,gray0,yellow,purple",1,66,True
+451400,1759,642,-94.3425,700,,2,"red,blue",0,83,True
+452100,1762,643,-107.8075,700,,2,"lawn green,gray0",0,85,True
+452800,1764,644,-35.6425,700,,4,"red,blue,lawn green,gray0",3,55,True
+453500,1767,645,12.12,700,,4,"red,blue,lawn green,gray0",1,44,True
+454200,1770,646,-99.515,700,,2,"red,blue",0,82,True
+454900,1773,647,-9.8275,700,,4,"red,blue,yellow,purple",0,73,True
+455600,1775,648,3.23,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,80,True
+456300,1778,649,-2.4625,700,,4,"lawn green,gray0,yellow,purple",1,55,True
+457000,1781,650,-106.565,700,,2,"lawn green,gray0",0,82,True
+457700,1784,651,-73.29,700,,2,"yellow,purple",0,76,True
+458400,1786,652,10.3525,700,,4,"red,blue,lawn green,gray0",0,69,True
+459100,1789,653,-16.7325,700,,4,"lawn green,gray0,yellow,purple",0,87,True
+459800,1792,654,1.345,700,,4,"red,blue,yellow,purple",0,70,True
+460500,1795,655,19.715,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,70,True
+461200,1797,656,-142.475,700,,2,"red,blue",0,86,True
+461900,1800,657,-123.505,700,,2,"lawn green,gray0",0,90,True
+462600,1803,658,-68.9525,700,,2,"yellow,purple",0,75,True
+463300,1805,659,-94.8975,700,,2,"red,blue",0,85,True
+464000,1808,660,-71.2375,700,,2,"yellow,purple",0,61,True
+464700,1811,661,-4.535,700,,4,"red,blue,yellow,purple",0,70,True
+465400,1814,662,-20.4675,700,,4,"lawn green,gray0,yellow,purple",0,57,True
+466100,1816,663,27.7025,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,77,True
+466800,1819,664,-10.56,700,,4,"red,blue,lawn green,gray0",0,64,True
+467500,1822,665,-105.0425,700,,2,"lawn green,gray0",0,87,True
+468200,1825,666,-43.9425,700,,2,"red,blue",0,63,True
+468900,1827,667,-18.08,700,,4,"red,blue,lawn green,gray0",1,60,True
+469600,1830,668,0.8275,700,,4,"lawn green,gray0,yellow,purple",0,59,True
+470300,1833,669,-107.1875,700,,2,"lawn green,gray0",0,93,True
+471000,1836,670,-21.7475,700,,4,"red,blue,yellow,purple",0,81,True
+471700,1838,671,-85.155,700,,2,"yellow,purple",1,82,True
+472400,1841,672,52.2525,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,45,True
+473100,1844,673,1.7225,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,53,True
+473800,1846,674,-21.67,700,,4,"red,blue,yellow,purple",0,76,True
+474500,1849,675,-61.4425,700,,2,"red,blue",0,83,True
+475200,1852,676,-84.59,700,,2,"lawn green,gray0",0,92,True
+475900,1855,677,-93.9625,700,,2,"yellow,purple",0,83,True
+476600,1857,678,-15.0875,700,,4,"lawn green,gray0,yellow,purple",0,77,True
+477300,1860,679,-7.8225,700,,4,"red,blue,lawn green,gray0",0,71,True
+478000,1863,680,-64.7,700,,2,"yellow,purple",0,84,True
+478700,1866,681,-46.4225,700,,4,"lawn green,gray0,yellow,purple",0,87,True
+479400,1868,682,-27.08,700,,4,"red,blue,yellow,purple",0,84,True
+480100,1871,683,-81.14,700,,2,"red,blue",0,84,True
+480800,1874,684,-114.395,700,,2,"lawn green,gray0",0,86,True
+481500,1877,685,-22.105,700,,4,"red,blue,lawn green,gray0",2,54,True
+482200,1879,686,37.805,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,58,True
+482900,1882,687,-23.9425,700,,4,"red,blue,lawn green,gray0",1,67,True
+483600,1885,688,-3.71,700,,4,"red,blue,yellow,purple",1,60,True
+484300,1887,689,25.8675,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,59,True
+485000,1890,690,-73.13,700,,2,"red,blue",0,48,True
+485700,1893,691,-17.9425,700,,4,"lawn green,gray0,yellow,purple",0,83,True
+486400,1896,692,-79.3075,700,,2,"lawn green,gray0",1,69,True
+487100,1898,693,-92.2775,700,,2,"yellow,purple",0,89,True
+487800,1901,694,-3.465,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+488500,1904,695,-30.9875,700,,4,"red,blue,lawn green,gray0",0,73,True
+489200,1907,696,-75.015,700,,2,"red,blue",0,82,True
+489900,1909,697,-83.2975,700,,2,"yellow,purple",0,89,True
+490600,1912,698,17.0675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,47,True
+491300,1915,699,-0.6775,700,,4,"red,blue,yellow,purple",0,73,True
+492000,1918,700,-84.6775,700,,2,"lawn green,gray0",0,61,True
+492700,1920,701,-44.3825,700,,2,"red,blue",0,71,True
+493400,1923,702,-22.705,700,,4,"red,blue,lawn green,gray0",0,74,True
+494100,1926,703,-16.195,700,,4,"red,blue,yellow,purple",0,86,True
+494800,1928,704,-127.965,700,,2,"yellow,purple",0,98,True
+495500,1931,705,24.1025,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,61,True
+496200,1934,706,-98.68,700,,2,"lawn green,gray0",0,76,True
+496900,1937,707,-84.1975,700,,4,"lawn green,gray0,yellow,purple",0,57,True
+497600,1939,708,-109.9925,700,,2,"yellow,purple",1,87,True
+498300,1942,709,-100.61,700,,2,"lawn green,gray0",0,84,True
+499000,1945,710,-62.41,700,,2,"red,blue",0,72,True
+499700,1948,711,-2.2575,700,,4,"red,blue,yellow,purple",0,73,True
+500400,1950,712,-6.565,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+501100,1953,713,-11.7525,700,,4,"red,blue,lawn green,gray0",1,63,True
+501800,1956,714,0.4075,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,67,True
+502500,1959,715,-61.76,700,,2,"lawn green,gray0",1,72,True
+503200,1961,716,-103.5875,700,,2,"yellow,purple",0,93,True
+503900,1964,717,-49.695,700,,4,"lawn green,gray0,yellow,purple",0,86,True
+504600,1967,718,-56.41,700,,2,"red,blue",0,52,True
+505300,1970,719,-147.635,700,,4,"red,blue,yellow,purple",0,74,True
+506000,1972,720,63.5875,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,47,True
+506700,1975,721,13.6225,700,,4,"red,blue,lawn green,gray0",0,61,True
+507400,1978,722,-17.95,700,,4,"red,blue,yellow,purple",0,64,True
+508100,1980,723,-60.545,700,,2,"red,blue",0,74,True
+508800,1983,724,34.8825,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,73,True
+509500,1986,725,-104.07,700,,2,"lawn green,gray0",0,72,True
+510200,1989,726,-89.0725,700,,2,"yellow,purple",0,79,True
+510900,1991,727,-3.4425,700,,4,"lawn green,gray0,yellow,purple",1,59,True
+511600,1994,728,-10.8975,700,,4,"red,blue,lawn green,gray0",0,73,True
+512300,1997,729,-14.185,700,,4,"lawn green,gray0,yellow,purple",0,78,True
+513000,2000,730,-87.02,700,,2,"yellow,purple",0,84,True
+513700,2002,731,-10.4725,700,,4,"red,blue,lawn green,gray0",0,75,True
+514400,2005,732,-75.2725,700,,2,"lawn green,gray0",0,79,True
+515100,2008,733,-54.485,700,,2,"red,blue",0,54,True
+515800,2011,734,2.1125,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,81,True
+516500,2013,735,-50.7675,700,,4,"red,blue,yellow,purple",0,65,True
+517200,2016,736,14.82,700,,4,"red,blue,yellow,purple",0,64,True
+517900,2019,737,30.26,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,52,True
+518600,2021,738,-97.9875,700,,2,"lawn green,gray0",0,89,True
+519300,2024,739,-53.6175,700,,2,"red,blue",0,81,True
+520000,2027,740,-52.8975,700,,4,"red,blue,lawn green,gray0",1,53,True
+520700,2030,741,-86.7675,700,,2,"yellow,purple",0,77,True
+521400,2032,742,-2.025,700,,4,"lawn green,gray0,yellow,purple",1,66,True
+522100,2035,743,-95.915,700,,2,"red,blue",0,78,True
+522800,2038,744,-62.5375,700,,2,"lawn green,gray0",0,81,True
+523500,2041,745,-60.8525,700,,2,"yellow,purple",0,75,True
+524200,2043,746,-8.4825,700,,4,"red,blue,yellow,purple",0,59,True
+524900,2046,747,-6.925,700,,4,"red,blue,lawn green,gray0",1,54,True
+525600,2049,748,11.935,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+526300,2052,749,10.855,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,74,True
+527000,2054,750,-82.0625,700,,2,"lawn green,gray0",0,79,True
+527700,2057,751,42.3425,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,65,True
+528400,2060,752,-7.83,700,,4,"red,blue,yellow,purple",0,64,True
+529100,2062,753,-98.12,700,,2,"red,blue",0,76,True
+529800,2065,754,-87.43,700,,4,"lawn green,gray0,yellow,purple",1,76,True
+530500,2068,755,-55.7325,700,,2,"yellow,purple",0,83,True
+531200,2071,756,-9.18,700,,4,"red,blue,lawn green,gray0",0,76,True
+531900,2073,757,4.21,700,,4,"red,blue,lawn green,gray0",1,76,True
+532600,2076,758,23.7325,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,77,True
+533300,2079,759,-83.3525,700,,2,"red,blue",0,71,True
+534000,2082,760,-68.46,700,,2,"yellow,purple",0,76,True
+534700,2084,761,-63.0125,700,,2,"lawn green,gray0",0,79,True
+535400,2087,762,-28.3325,700,,4,"lawn green,gray0,yellow,purple",0,63,True
+536100,2090,763,-9.9225,700,,4,"red,blue,yellow,purple",0,59,True
+536800,2093,764,-59.7,700,,2,"yellow,purple",0,68,True
+537500,2095,765,-70.2,700,,2,"red,blue",0,72,True
+538200,2098,766,-6.305,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+538900,2101,767,28.655,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,54,True
+539600,2103,768,-49.415,700,,4,"red,blue,lawn green,gray0",0,102,True
+540300,2106,769,-37.7775,700,,4,"red,blue,yellow,purple",0,77,True
+541000,2109,770,-64.7375,700,,2,"lawn green,gray0",0,85,True
+541700,2112,771,-10.3025,700,,4,"red,blue,lawn green,gray0",0,83,True
+542400,2114,772,2.4075,700,,4,"red,blue,yellow,purple",0,71,True
+543100,2117,773,-85.785,700,,2,"yellow,purple",0,86,True
+543800,2120,774,-81.2525,700,,2,"lawn green,gray0",0,83,True
+544500,2123,775,-33.8375,700,,4,"lawn green,gray0,yellow,purple",0,61,True
+545200,2125,776,-78.3775,700,,2,"red,blue",0,81,True
+545900,2128,777,63.03,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,56,True
+546600,2131,778,-91.6275,700,,2,"yellow,purple",0,85,True
+547300,2134,779,2.5225,700,,4,"red,blue,lawn green,gray0",2,49,True
+548000,2136,780,54.2275,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,51,True
+548700,2139,781,-22.4225,700,,4,"red,blue,yellow,purple",0,63,True
+549400,2142,782,-3.8875,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+550100,2145,783,-70.3825,700,,2,"lawn green,gray0",0,75,True
+550800,2147,784,-90.475,700,,2,"red,blue",0,70,True
+551500,2150,785,35.65,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,52,True
+552200,2153,786,-86.865,700,,2,"lawn green,gray0",0,78,True
+552900,2155,787,-10.64,700,,4,"red,blue,lawn green,gray0",1,60,True
+553600,2158,788,-78.5125,700,,2,"red,blue",0,87,True
+554300,2161,789,14.39,700,,4,"red,blue,yellow,purple",1,52,True
+555000,2164,790,-114.425,700,,2,"yellow,purple",0,54,True
+555700,2166,791,13.085,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+556400,2169,792,0.4325,700,,4,"red,blue,yellow,purple",1,57,True
+557100,2172,793,-91.37,700,,2,"yellow,purple",0,72,True
+557800,2175,794,-124.13,700,,2,"lawn green,gray0",0,100,True
+558500,2177,795,-92.7175,700,,2,"red,blue",0,85,True
+559200,2180,796,-5.87,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+559900,2183,797,18.6425,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,61,True
+560600,2186,798,-39.3775,700,,4,"red,blue,lawn green,gray0",0,73,True
+561300,2188,799,-81.545,700,,2,"yellow,purple",0,94,True
+562000,2191,800,-25.755,700,,4,"lawn green,gray0,yellow,purple",1,62,True
+562700,2194,801,-10.375,700,,4,"red,blue,yellow,purple",0,54,True
+563400,2196,802,-102.14,700,,2,"lawn green,gray0",0,88,True
+564100,2199,803,-71.87,700,,2,"red,blue",0,76,True
+564800,2202,804,-25.9925,700,,4,"red,blue,lawn green,gray0",0,55,True
+565500,2205,805,3.47,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,40,True
+566200,2207,806,-79.2525,700,,2,"lawn green,gray0",1,63,True
+566900,2210,807,-5.325,700,,4,"lawn green,gray0,yellow,purple",1,54,True
+567600,2213,808,-61.09,700,,2,"red,blue",1,60,True
+568300,2216,809,13.3275,700,,4,"red,blue,yellow,purple",0,51,True
+569000,2218,810,15.7075,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+569700,2221,811,-73.1725,700,,2,"yellow,purple",0,79,True
+570400,2224,812,1.63,700,,4,"red,blue,lawn green,gray0",2,64,True
+571100,2227,813,-35.5325,700,,4,"red,blue,lawn green,gray0",0,79,True
+571800,2229,814,38.88,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,64,True
+572500,2232,815,13.9325,700,,4,"red,blue,yellow,purple",1,69,True
+573200,2235,816,-59.42,700,,2,"yellow,purple",0,60,True
+573900,2237,817,-85.295,700,,2,"red,blue",0,78,True
+574600,2240,818,-6.65,700,,4,"lawn green,gray0,yellow,purple",0,56,True
+575300,2243,819,-51.8275,700,,2,"lawn green,gray0",1,61,True
+576000,2246,820,-71.445,700,,2,"red,blue",0,82,True
+576700,2248,821,-3.0375,700,,4,"red,blue,yellow,purple",0,69,True
+577400,2251,822,-88.315,700,,2,"yellow,purple",0,78,True
+578100,2254,823,-9.395,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+578800,2257,824,-103.6025,700,,2,"lawn green,gray0",0,71,True
+579500,2259,825,36.0225,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,61,True
+580200,2262,826,-28.91,700,,4,"red,blue,lawn green,gray0",1,64,True
+580900,2265,827,-9.7875,700,,4,"red,blue,yellow,purple",0,61,True
+581600,2268,828,-8.645,700,,4,"red,blue,lawn green,gray0",1,54,True
+582300,2270,829,-98.1825,700,,2,"yellow,purple",0,83,True
+583000,2273,830,0.9475,700,,4,"lawn green,gray0,yellow,purple",0,59,True
+583700,2276,831,46.3325,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,49,True
+584400,2278,832,-96.1325,700,,2,"lawn green,gray0",0,71,True
+585100,2281,833,-72.425,700,,2,"red,blue",0,74,True
+585800,2284,834,-6.165,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+586500,2287,835,-80.4525,700,,2,"yellow,purple",0,63,True
+587200,2289,836,15.5975,700,,4,"red,blue,yellow,purple",0,51,True
+587900,2292,837,-114.1175,700,,2,"lawn green,gray0",0,85,True
+588600,2295,838,0.97,700,,4,"red,blue,lawn green,gray0",2,60,True
+589300,2298,839,38.1825,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,57,True
+590000,2300,840,-67.5625,700,,2,"red,blue",0,75,True
+590700,2303,841,20.1275,700,,4,"red,blue,yellow,purple",0,63,True
+591400,2306,842,-90.46,700,,2,"lawn green,gray0",0,84,True
+592100,2309,843,22.455,700,,4,"lawn green,gray0,yellow,purple",1,58,True
+592800,2311,844,-90.005,700,,2,"yellow,purple",0,90,True
+593500,2314,845,34.815,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,74,True
+594200,2317,846,0.3,700,,4,"red,blue,lawn green,gray0",0,72,True
+594900,2320,847,-59.1625,700,,2,"red,blue",0,67,True
+595600,2322,848,-4.035,700,,4,"red,blue,yellow,purple",0,58,True
+596300,2325,849,-60.7225,700,,2,"red,blue",0,75,True
+597000,2328,850,31.95,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,52,True
+597700,2330,851,-71.935,700,,4,"red,blue,lawn green,gray0",1,78,True
+598400,2333,852,-82.2925,700,,2,"yellow,purple",0,71,True
+599100,2336,853,-126.94,700,,2,"lawn green,gray0",0,84,True
+599800,2339,854,13.1875,700,,4,"lawn green,gray0,yellow,purple",1,63,True
+600500,2341,855,-27.875,700,,4,"red,blue,lawn green,gray0",3,66,True
+601200,2344,856,-8.745,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+601900,2347,857,-106.93,700,,2,"lawn green,gray0",0,92,True
+602600,2350,858,-7.735,700,,4,"red,blue,yellow,purple",0,82,True
+603300,2352,859,66.5275,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,67,True
+604000,2355,860,-159.345,700,,2,"red,blue",0,66,True
+604700,2358,861,-71.9625,700,,2,"yellow,purple",0,79,True
+605400,2361,862,-78.22,700,,2,"red,blue",0,80,True
+606100,2363,863,-113.4475,700,,2,"lawn green,gray0",0,73,True
+606800,2366,864,-16.4,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+607500,2369,865,60.045,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,38,True
+608200,2371,866,-7.43,700,,4,"red,blue,yellow,purple",0,72,True
+608900,2374,867,-24.015,700,,4,"red,blue,lawn green,gray0",0,74,True
+609600,2377,868,-88.375,700,,2,"yellow,purple",0,82,True
+610300,2380,869,-21.6975,700,,4,"red,blue,lawn green,gray0",2,53,True
+611000,2382,870,-2.8275,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,69,True
+611700,2385,871,-23.265,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+612400,2388,872,-69.175,700,,2,"yellow,purple",0,62,True
+613100,2391,873,-102.7775,700,,2,"lawn green,gray0",0,81,True
+613800,2393,874,3.77,700,,4,"red,blue,yellow,purple",0,60,True
+614500,2396,875,-85.3225,700,,2,"red,blue",0,79,True
+615200,2399,876,-84.07,700,,2,"yellow,purple",0,64,True
+615900,2402,877,0.65,700,,4,"red,blue,lawn green,gray0",0,88,True
+616600,2404,878,-12.92,700,,4,"red,blue,yellow,purple",0,64,True
+617300,2407,879,-79.375,700,,2,"lawn green,gray0",0,66,True
+618000,2410,880,7.76,700,,4,"lawn green,gray0,yellow,purple",0,64,True
+618700,2412,881,44.3,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+619400,2415,882,-74.5275,700,,2,"red,blue",0,73,True
+620100,2418,883,-46.44,700,,4,"red,blue,lawn green,gray0",0,64,True
+620800,2421,884,-10.345,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+621500,2423,885,-82.4675,700,,2,"lawn green,gray0",0,77,True
+622200,2426,886,59.39,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,60,True
+622900,2429,887,-22.415,700,,2,"red,blue",0,70,True
+623600,2432,888,24.6525,700,,4,"red,blue,yellow,purple",0,57,True
+624300,2434,889,-30.805,700,,2,"yellow,purple",0,66,True
+625000,2437,890,-69.19,700,,2,"red,blue",0,72,True
+625700,2440,891,13.4225,700,,4,"red,blue,yellow,purple",1,69,True
+626400,2443,892,3.9725,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,65,True
+627100,2445,893,-30.38,700,,4,"red,blue,lawn green,gray0",1,56,True
+627800,2448,894,-63.2825,700,,2,"yellow,purple",0,79,True
+628500,2451,895,17.25,700,,4,"lawn green,gray0,yellow,purple",1,60,True
+629200,2453,896,-80.9,700,,2,"lawn green,gray0",0,72,True
+629900,2456,897,-84.615,700,,2,"yellow,purple",0,78,True
+630600,2459,898,-63.555,700,,4,"lawn green,gray0,yellow,purple",1,66,True
+631300,2462,899,-99.905,700,,2,"lawn green,gray0",0,82,True
+632000,2464,900,-30.4725,700,,4,"red,blue,lawn green,gray0",0,63,True
+632700,2467,901,-90.615,700,,2,"red,blue",0,74,True
+633400,2470,902,8.92,700,,4,"red,blue,yellow,purple",0,48,True
+634100,2473,903,56.66,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,60,True
+634800,2475,904,-114.5825,700,,2,"lawn green,gray0",1,71,True
+635500,2478,905,-18.49,700,,4,"red,blue,lawn green,gray0",2,56,True
+636200,2481,906,-67.7275,700,,2,"yellow,purple",0,69,True
+636900,2484,907,30.4525,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,61,True
+637600,2486,908,-76.915,700,,2,"red,blue",0,70,True
+638300,2489,909,-24.2825,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+639000,2492,910,-6.5975,700,,4,"red,blue,yellow,purple",1,65,True
+639700,2495,911,0.7825,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,69,True
+640400,2497,912,-1.92,700,,4,"red,blue,lawn green,gray0",1,60,True
+641100,2500,913,-51.3925,700,,2,"yellow,purple",0,71,True
+641800,2503,914,-40.24,700,,4,"lawn green,gray0,yellow,purple",1,56,True
+642500,2505,915,-100.41,700,,2,"red,blue",0,88,True
+643200,2508,916,-69.1975,700,,2,"lawn green,gray0",0,85,True
+643900,2511,917,-6.7175,700,,4,"red,blue,yellow,purple",0,73,True
+644600,2514,918,42.76,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,52,True
+645300,2516,919,-8.8425,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+646000,2519,920,-38.3625,700,,4,"red,blue,lawn green,gray0",0,71,True
+646700,2522,921,-126.005,700,,2,"lawn green,gray0",0,94,True
+647400,2525,922,8.5775,700,,4,"red,blue,yellow,purple",0,71,True
+648100,2527,923,-71.4,700,,2,"red,blue",0,60,True
+648800,2530,924,-72.3875,700,,2,"yellow,purple",1,61,True
+649500,2533,925,-59.5275,700,,2,"yellow,purple",0,73,True
+650200,2536,926,-0.22,700,,4,"red,blue,lawn green,gray0",0,56,True
+650900,2538,927,-87.2375,700,,2,"lawn green,gray0",0,69,True
+651600,2541,928,28.7725,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,49,True
+652300,2544,929,-16.39,700,,4,"lawn green,gray0,yellow,purple",2,48,True
+653000,2546,930,-88.96,700,,2,"red,blue",0,80,True
+653700,2549,931,-29.675,700,,4,"red,blue,yellow,purple",0,66,True
+654400,2552,932,-101.695,700,,2,"lawn green,gray0",0,86,True
+655100,2555,933,-11.055,700,,4,"red,blue,yellow,purple",1,66,True
+655800,2557,934,59.175,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,58,True
+656500,2560,935,-61.17,700,,2,"red,blue",0,76,True
+657200,2563,936,-19.2875,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+657900,2566,937,-68.295,700,,2,"yellow,purple",0,70,True
+658600,2568,938,20.9625,700,,4,"red,blue,lawn green,gray0",0,65,True
+659300,2571,939,-70.7275,700,,2,"lawn green,gray0",0,61,True
+660000,2574,940,-6.4925,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+660700,2577,941,3.63,700,,4,"red,blue,lawn green,gray0",0,52,True
+661400,2579,942,15.0025,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,61,True
+662100,2582,943,7.845,700,,4,"red,blue,yellow,purple",0,58,True
+662800,2585,944,-185.0925,700,,2,"red,blue",0,71,True
+663500,2587,945,-71.13,700,,2,"yellow,purple",0,76,True
+664200,2590,946,-95.08,700,,2,"lawn green,gray0",0,68,True
+664900,2593,947,-31.0525,700,,4,"red,blue,yellow,purple",0,59,True
+665600,2596,948,9.6275,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+666300,2598,949,-42.53,700,,4,"red,blue,lawn green,gray0",2,44,True
+667000,2601,950,-27.9375,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,57,True
+667700,2604,951,-81.125,700,,2,"red,blue",0,62,True
+668400,2607,952,-88.395,700,,2,"yellow,purple",1,74,True
+669100,2609,953,-90.7875,700,,2,"lawn green,gray0",0,77,True
+669800,2612,954,-0.77,700,,4,"lawn green,gray0,yellow,purple",0,76,True
+670500,2615,955,-35.32,700,,2,"yellow,purple",0,44,True
+671200,2618,956,-11.985,700,,4,"red,blue,lawn green,gray0",0,74,True
+671900,2620,957,-66.555,700,,2,"red,blue",0,54,True
+672600,2623,958,-1.18,700,,4,"red,blue,yellow,purple",0,60,True
+673300,2626,959,24.485,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,42,True
+674000,2628,960,-115.6375,700,,2,"yellow,purple",0,69,True
+674700,2631,961,25.21,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,64,True
+675400,2634,962,-94.2325,700,,2,"lawn green,gray0",0,75,True
+676100,2637,963,-23.3675,700,,4,"red,blue,yellow,purple",0,73,True
+676800,2639,964,13.0725,700,,4,"red,blue,lawn green,gray0",1,69,True
+677500,2642,965,-6.6125,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+678200,2645,966,-85.53,700,,2,"red,blue",0,56,True
+678900,2648,967,14.385,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,62,True
+679600,2650,968,-8.1325,700,,4,"red,blue,lawn green,gray0",0,59,True
+680300,2653,969,-22.3075,700,,4,"red,blue,yellow,purple",0,77,True
+681000,2656,970,-78.715,700,,2,"yellow,purple",0,78,True
+681700,2659,971,-105.425,700,,2,"red,blue",0,78,True
+682400,2661,972,18.085,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+683100,2664,973,-71.53,700,,2,"lawn green,gray0",0,76,True
+683800,2667,974,-27.8675,700,,4,"red,blue,yellow,purple",0,57,True
+684500,2670,975,-106.2725,700,,2,"red,blue",0,91,True
+685200,2672,976,-32.3125,700,,4,"red,blue,lawn green,gray0",0,59,True
+685900,2675,977,26.86,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,64,True
+686600,2678,978,-81.5575,700,,2,"yellow,purple",0,65,True
+687300,2680,979,-4.7925,700,,4,"lawn green,gray0,yellow,purple",0,55,True
+688000,2683,980,-100.6825,700,,2,"lawn green,gray0",0,95,True
+688700,2686,981,-59.4225,700,,4,"red,blue,yellow,purple",0,75,True
+689400,2689,982,25.095,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,66,True
+690100,2691,983,-72.4425,700,,2,"yellow,purple",0,71,True
+690800,2694,984,-106.11,700,,4,"red,blue,lawn green,gray0",1,60,True
+691500,2697,985,-83.35,700,,2,"lawn green,gray0",0,80,True
+692200,2700,986,-3.4025,700,,4,"lawn green,gray0,yellow,purple",0,59,True
+692900,2702,987,-102.7375,700,,2,"red,blue",0,85,True
+693600,2705,988,-77.19,700,,2,"red,blue",0,76,True
+694300,2708,989,2.1,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,76,True
+695000,2711,990,-91.84,700,,2,"lawn green,gray0",0,84,True
+695700,2713,991,-56.5775,700,,4,"lawn green,gray0,yellow,purple",0,65,True
+696400,2716,992,-76.6425,700,,2,"yellow,purple",0,79,True
+697100,2719,993,-30.88,700,,4,"red,blue,yellow,purple",0,68,True
+697800,2721,994,9.66,700,,4,"red,blue,lawn green,gray0",1,68,True
+698500,2724,995,-86.7925,700,,2,"yellow,purple",0,87,True
+699200,2727,996,-91.3025,700,,2,"red,blue",0,79,True
+699900,2730,997,-195.3375,700,,2,"lawn green,gray0",0,69,True
+700600,2732,998,2.435,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,46,True
+701300,2735,999,-45.8425,700,,4,"red,blue,yellow,purple",1,75,True
+702000,2738,1000,6.085,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+702700,2741,1001,-21.4025,700,,4,"red,blue,lawn green,gray0",1,63,True
+703400,2743,1002,-20.6775,700,,4,"red,blue,yellow,purple",0,65,True
+704100,2746,1003,-88.3025,700,,2,"yellow,purple",0,87,True
+704800,2749,1004,-73.2375,700,,2,"red,blue",0,73,True
+705500,2752,1005,16.035,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,58,True
+706200,2754,1006,-15.475,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+706900,2757,1007,-98.0275,700,,2,"lawn green,gray0",0,73,True
+707600,2760,1008,6.3975,700,,4,"red,blue,lawn green,gray0",0,63,True
+708300,2762,1009,-73.3375,700,,2,"red,blue",0,61,True
+709000,2765,1010,-3.0125,700,,4,"red,blue,yellow,purple",0,67,True
+709700,2768,1011,-39.7425,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+710400,2771,1012,-54.835,700,,2,"lawn green,gray0",0,70,True
+711100,2773,1013,-89.87,700,,2,"yellow,purple",1,72,True
+711800,2776,1014,-10.6425,700,,4,"red,blue,lawn green,gray0",1,63,True
+712500,2779,1015,47.77,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,44,True
+713200,2782,1016,-97.79,700,,2,"yellow,purple",0,84,True
+713900,2784,1017,-80.4575,700,,2,"red,blue",0,81,True
+714600,2787,1018,-129.44,700,,2,"lawn green,gray0",0,96,True
+715300,2790,1019,-4.905,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,62,True
+716000,2793,1020,-47.3325,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+716700,2795,1021,-66.9025,700,,4,"red,blue,yellow,purple",0,55,True
+717400,2798,1022,-8.4325,700,,4,"red,blue,lawn green,gray0",0,71,True
+718100,2801,1023,-62.5325,700,,2,"yellow,purple",0,67,True
+718800,2803,1024,29.415,700,,4,"lawn green,gray0,yellow,purple",0,46,True
+719500,2806,1025,-92.175,700,,2,"red,blue",0,82,True
+720200,2809,1026,8.91,700,,4,"red,blue,lawn green,gray0",2,48,True
+720900,2812,1027,-73.0775,700,,2,"lawn green,gray0",0,73,True
+721600,2814,1028,11.5425,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,61,True
+722300,2817,1029,-10.9925,700,,4,"red,blue,yellow,purple",0,71,True
+723000,2820,1030,-13.44,700,,4,"lawn green,gray0,yellow,purple",0,64,True
+723700,2823,1031,-74.515,700,,2,"yellow,purple",0,86,True
+724400,2825,1032,-119.7225,700,,2,"lawn green,gray0",0,91,True
+725100,2828,1033,15.4975,700,,4,"red,blue,lawn green,gray0",1,71,True
+725800,2831,1034,0.77,700,,4,"red,blue,yellow,purple",0,60,True
+726500,2834,1035,-59.475,700,,2,"red,blue",0,74,True
+727200,2836,1036,0.6225,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,57,True
+727900,2839,1037,-56.175,700,,2,"lawn green,gray0",0,82,True
+728600,2842,1038,-172.2825,700,,2,"yellow,purple",0,51,True
+729300,2845,1039,-33.35,700,,4,"red,blue,yellow,purple",0,64,True
+730000,2847,1040,-41.2075,700,,4,"red,blue,lawn green,gray0",0,69,True
+730700,2850,1041,3.1825,700,,4,"lawn green,gray0,yellow,purple",0,61,True
+731400,2853,1042,42.16,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,76,True
+732100,2855,1043,-91.645,700,,2,"red,blue",0,94,True
+732800,2858,1044,-98.06,700,,2,"red,blue",1,68,True
+733500,2861,1045,-83.5,700,,2,"yellow,purple",0,68,True
+734200,2864,1046,2.0875,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,59,True
+734900,2866,1047,-2.2675,700,,4,"red,blue,lawn green,gray0",2,49,True
+735600,2869,1048,-49.19,700,,4,"red,blue,yellow,purple",1,72,True
+736300,2872,1049,-92.2325,700,,2,"lawn green,gray0",0,87,True
+737000,2875,1050,5.785,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+737700,2877,1051,-37.16,700,,4,"lawn green,gray0,yellow,purple",0,56,True
+738400,2880,1052,-103.4525,700,,2,"lawn green,gray0",0,71,True
+739100,2883,1053,-16.87,700,,4,"red,blue,yellow,purple",1,76,True
+739800,2886,1054,-86.02,700,,2,"yellow,purple",0,80,True
+740500,2888,1055,-103.495,700,,2,"red,blue",1,74,True
+741200,2891,1056,4.6275,700,,4,"red,blue,lawn green,gray0",0,67,True
+741900,2894,1057,32.22,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,72,True
+742600,2896,1058,-6.665,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+743300,2899,1059,-30.89,700,,4,"red,blue,lawn green,gray0",0,76,True
+744000,2902,1060,-71.1525,700,,4,"red,blue,yellow,purple",0,63,True
+744700,2905,1061,-137.6,700,,2,"lawn green,gray0",0,88,True
+745400,2907,1062,-87.295,700,,2,"yellow,purple",0,82,True
+746100,2910,1063,-88.8975,700,,2,"red,blue",0,85,True
+746800,2913,1064,58.1475,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,55,True
+747500,2916,1065,-61.9225,700,,4,"red,blue,yellow,purple",0,63,True
+748200,2918,1066,-64.61,700,,4,"red,blue,lawn green,gray0",0,72,True
+748900,2921,1067,-122.5625,700,,2,"lawn green,gray0",0,71,True
+749600,2924,1068,2.79,700,,4,"lawn green,gray0,yellow,purple",0,76,True
+750300,2927,1069,42.0825,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,77,True
+751000,2929,1070,-97.61,700,,2,"red,blue",0,84,True
+751700,2932,1071,-95.3375,700,,2,"yellow,purple",0,89,True
+752400,2935,1072,-115.6125,700,,2,"lawn green,gray0",1,71,True
+753100,2937,1073,15.095,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+753800,2940,1074,-2.61,700,,4,"red,blue,yellow,purple",1,52,True
+754500,2943,1075,-15.645,700,,4,"lawn green,gray0,yellow,purple",0,54,True
+755200,2946,1076,3.28,700,,4,"red,blue,lawn green,gray0",1,52,True
+755900,2948,1077,-80.9,700,,2,"yellow,purple",0,72,True
+756600,2951,1078,-97.9475,700,,2,"red,blue",0,77,True
+757300,2954,1079,-38.59,700,,4,"red,blue,lawn green,gray0",0,68,True
+758000,2957,1080,-8.1375,700,,4,"red,blue,yellow,purple",0,81,True
+758700,2959,1081,-82.695,700,,2,"red,blue",0,70,True
+759400,2962,1082,-87.1625,700,,2,"lawn green,gray0",0,79,True
+760100,2965,1083,-0.8025,700,,4,"lawn green,gray0,yellow,purple",0,59,True
+760800,2968,1084,50.6275,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,55,True
+761500,2970,1085,-131.475,700,,2,"yellow,purple",0,82,True
+762200,2973,1086,-12.4825,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+762900,2976,1087,-102.5825,700,,2,"red,blue",0,79,True
+763600,2978,1088,1.01,700,,4,"red,blue,yellow,purple",0,44,True
+764300,2981,1089,-35.68,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,56,True
+765000,2984,1090,-123.8925,700,,2,"lawn green,gray0",0,95,True
+765700,2987,1091,-90.63,700,,2,"yellow,purple",0,92,True
+766400,2989,1092,-53.525,700,,4,"red,blue,lawn green,gray0",1,58,True
+767100,2992,1093,-107.7025,700,,2,"yellow,purple",0,95,True
+767800,2995,1094,-14.745,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,66,True
+768500,2998,1095,-87.42,700,,4,"red,blue,yellow,purple",1,68,True
+769200,3000,1096,-61.4125,700,,2,"red,blue",1,71,True
+769900,3003,1097,-32.3925,700,,4,"red,blue,lawn green,gray0",1,59,True
+770600,3006,1098,-123.43,700,,2,"lawn green,gray0",0,100,True
+771300,3009,1099,16.04,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+772000,3011,1100,-111.795,700,,2,"lawn green,gray0",0,98,True
+772700,3014,1101,-61.6775,700,,4,"red,blue,lawn green,gray0",1,53,True
+773400,3017,1102,-71.8025,700,,2,"yellow,purple",0,87,True
+774100,3020,1103,-8.35,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+774800,3022,1104,-81.795,700,,2,"red,blue",0,78,True
+775500,3025,1105,-60.19,700,,4,"red,blue,yellow,purple",0,68,True
+776200,3028,1106,20.6225,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,61,True
+776900,3030,1107,-31.0475,700,,4,"red,blue,lawn green,gray0",0,61,True
+777600,3033,1108,-71.63,700,,2,"lawn green,gray0",0,64,True
+778300,3036,1109,-15.745,700,,4,"lawn green,gray0,yellow,purple",0,38,True
+779000,3039,1110,-70.7025,700,,2,"red,blue",0,75,True
+779700,3041,1111,7.6175,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,59,True
+780400,3044,1112,1.945,700,,4,"red,blue,yellow,purple",0,50,True
+781100,3047,1113,-82.7675,700,,2,"yellow,purple",0,97,True
+781800,3050,1114,16.2125,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,41,True
+782500,3052,1115,-73.5225,700,,2,"red,blue",0,71,True
+783200,3055,1116,-96.805,700,,2,"yellow,purple",0,98,True
+783900,3058,1117,7.1325,700,,4,"red,blue,yellow,purple",0,65,True
+784600,3061,1118,18.4375,700,,4,"red,blue,lawn green,gray0",0,75,True
+785300,3063,1119,-24.85,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+786000,3066,1120,-85.3475,700,,2,"lawn green,gray0",0,77,True
+786700,3069,1121,4.2625,700,,4,"red,blue,yellow,purple",0,65,True
+787400,3071,1122,-19.045,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+788100,3074,1123,-74.3475,700,,2,"lawn green,gray0",0,81,True
+788800,3077,1124,-79.2525,700,,2,"yellow,purple",0,79,True
+789500,3080,1125,-35.94,700,,4,"red,blue,lawn green,gray0",0,52,True
+790200,3082,1126,15.1,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,56,True
+790900,3085,1127,-83.39,700,,2,"red,blue",0,76,True
+791600,3088,1128,18.6775,700,,4,"red,blue,yellow,purple",2,47,True
+792300,3091,1129,-11.33,700,,4,"lawn green,gray0,yellow,purple",1,52,True
+793000,3093,1130,-45.8175,700,,2,"yellow,purple",0,57,True
+793700,3096,1131,-23.2325,700,,4,"red,blue,lawn green,gray0",0,63,True
+794400,3099,1132,-114.31,700,,2,"lawn green,gray0",0,88,True
+795100,3102,1133,58.0075,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,39,True
+795800,3104,1134,-83.7275,700,,2,"red,blue",0,73,True
+796500,3107,1135,-3.325,700,,4,"red,blue,lawn green,gray0",1,62,True
+797200,3110,1136,-92.7875,700,,2,"yellow,purple",0,69,True
+797900,3112,1137,-5.73,700,,4,"lawn green,gray0,yellow,purple",1,64,True
+798600,3115,1138,-67.5425,700,,2,"lawn green,gray0",0,75,True
+799300,3118,1139,-71.7825,700,,2,"red,blue",0,67,True
+800000,3121,1140,-8.2,700,,6,"red,blue,lawn green,gray0,yellow,purple",3,44,True
+800700,3123,1141,-3.31,700,,4,"red,blue,yellow,purple",0,48,True
+801400,3126,1142,-14.405,700,,4,"red,blue,lawn green,gray0",0,62,True
+802100,3129,1143,-1.4525,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,63,True
+802800,3132,1144,-8.4725,700,,4,"lawn green,gray0,yellow,purple",1,55,True
+803500,3134,1145,-65.485,700,,2,"yellow,purple",0,62,True
+804200,3137,1146,7.3575,700,,4,"red,blue,yellow,purple",1,47,True
+804900,3140,1147,-72.59,700,,2,"red,blue",0,72,True
+805600,3143,1148,-92.01,700,,2,"lawn green,gray0",0,72,True
+806300,3145,1149,-83.52,700,,2,"yellow,purple",0,84,True
+807000,3148,1150,1.375,700,,4,"red,blue,yellow,purple",1,66,True
+807700,3151,1151,-103.97,700,,2,"lawn green,gray0",0,84,True
+808400,3153,1152,53.915,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,46,True
+809100,3156,1153,-106.005,700,,2,"red,blue",0,90,True
+809800,3159,1154,-3.7275,700,,4,"lawn green,gray0,yellow,purple",1,65,True
+810500,3162,1155,-6.5475,700,,4,"red,blue,lawn green,gray0",0,65,True
+811200,3164,1156,-133.645,700,,2,"lawn green,gray0",0,98,True
+811900,3167,1157,-92.6625,700,,2,"yellow,purple",0,95,True
+812600,3170,1158,-152.6975,700,,2,"red,blue",0,77,True
+813300,3173,1159,18.1925,700,,4,"red,blue,yellow,purple",0,57,True
+814000,3175,1160,29.605,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,58,True
+814700,3178,1161,-31.8675,700,,4,"red,blue,lawn green,gray0",1,61,True
+815400,3181,1162,-7.79,700,,4,"lawn green,gray0,yellow,purple",0,84,True
+816100,3184,1163,-45.195,700,,2,"red,blue",1,54,True
+816800,3186,1164,9.5125,700,,4,"lawn green,gray0,yellow,purple",1,49,True
+817500,3189,1165,-109.3925,700,,2,"lawn green,gray0",0,91,True
+818200,3192,1166,-58.045,700,,2,"yellow,purple",0,58,True
+818900,3195,1167,-77.07,700,,4,"red,blue,lawn green,gray0",0,84,True
+819600,3197,1168,19.6325,700,,4,"red,blue,yellow,purple",0,61,True
+820300,3200,1169,39.1075,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,59,True
+821000,3203,1170,-12.365,700,,4,"red,blue,yellow,purple",0,58,True
+821700,3205,1171,33.83,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+822400,3208,1172,-111.4825,700,,2,"lawn green,gray0",0,91,True
+823100,3211,1173,2.595,700,,4,"red,blue,lawn green,gray0",0,54,True
+823800,3214,1174,-49.425,700,,2,"red,blue",0,54,True
+824500,3216,1175,-47.5775,700,,2,"yellow,purple",0,65,True
+825200,3219,1176,1.745,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+825900,3222,1177,-80.2125,700,,2,"yellow,purple",0,75,True
+826600,3225,1178,-61.7025,700,,4,"red,blue,lawn green,gray0",1,75,True
+827300,3227,1179,-104.7425,700,,2,"lawn green,gray0",0,87,True
+828000,3230,1180,-12.6325,700,,4,"lawn green,gray0,yellow,purple",0,55,True
+828700,3233,1181,3.25,700,,4,"red,blue,yellow,purple",0,72,True
+829400,3236,1182,47.76,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,32,True
+830100,3238,1183,-65.3325,700,,2,"red,blue",0,59,True
+830800,3241,1184,-50.125,700,,4,"red,blue,lawn green,gray0",0,70,True
+831500,3244,1185,-109.3,700,,2,"lawn green,gray0",0,84,True
+832200,3246,1186,2.4425,700,,4,"lawn green,gray0,yellow,purple",0,65,True
+832900,3249,1187,35.465,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,66,True
+833600,3252,1188,-26.23,700,,4,"red,blue,yellow,purple",1,60,True
+834300,3255,1189,-74.1925,700,,2,"yellow,purple",0,75,True
+835000,3257,1190,-108.6025,700,,2,"red,blue",0,91,True
+835700,3260,1191,-27.2975,700,,4,"lawn green,gray0,yellow,purple",0,77,True
+836400,3263,1192,-15.0425,700,,4,"red,blue,lawn green,gray0",0,63,True
+837100,3266,1193,-106.31,700,,2,"lawn green,gray0",0,68,True
+837800,3268,1194,49.9825,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,57,True
+838500,3271,1195,-106.3475,700,,2,"red,blue",0,81,True
+839200,3274,1196,8.495,700,,4,"red,blue,yellow,purple",0,58,True
+839900,3277,1197,-90.3525,700,,2,"yellow,purple",0,91,True
+840600,3279,1198,-85.435,700,,4,"lawn green,gray0,yellow,purple",1,70,True
+841300,3282,1199,-93.37,700,,2,"lawn green,gray0",0,88,True
+842000,3285,1200,-72.8075,700,,2,"yellow,purple",0,77,True
+842700,3287,1201,-107.7075,700,,2,"red,blue",0,81,True
+843400,3290,1202,35.9875,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,55,True
+844100,3293,1203,-30.1975,700,,4,"red,blue,lawn green,gray0",0,61,True
+844800,3296,1204,0.4075,700,,4,"red,blue,yellow,purple",0,71,True
+845500,3298,1205,24.4775,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,43,True
+846200,3301,1206,-15.2475,700,,4,"red,blue,yellow,purple",0,73,True
+846900,3304,1207,-27.9925,700,,4,"lawn green,gray0,yellow,purple",0,55,True
+847600,3307,1208,-79.99,700,,2,"lawn green,gray0",0,76,True
+848300,3309,1209,-37.7575,700,,4,"red,blue,lawn green,gray0",0,69,True
+849000,3312,1210,-94.2125,700,,2,"red,blue",0,75,True
+849700,3315,1211,-80.3225,700,,2,"yellow,purple",0,79,True
+850400,3318,1212,-4.865,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+851100,3320,1213,28.8375,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+851800,3323,1214,-103.74,700,,2,"lawn green,gray0",0,84,True
+852500,3326,1215,-7.8275,700,,4,"red,blue,yellow,purple",0,65,True
+853200,3328,1216,-72.465,700,,2,"yellow,purple",0,74,True
+853900,3331,1217,-23.2,700,,4,"red,blue,lawn green,gray0",1,48,True
+854600,3334,1218,-116.175,700,,2,"red,blue",0,86,True
+855300,3337,1219,-92.3275,700,,2,"red,blue",0,69,True
+856000,3339,1220,-109.77,700,,2,"lawn green,gray0",0,80,True
+856700,3342,1221,-24.8675,700,,4,"red,blue,yellow,purple",0,57,True
+857400,3345,1222,-79.0275,700,,2,"yellow,purple",0,81,True
+858100,3348,1223,32.0225,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,53,True
+858800,3350,1224,-22.045,700,,4,"red,blue,lawn green,gray0",1,66,True
+859500,3353,1225,-10.0125,700,,4,"lawn green,gray0,yellow,purple",0,63,True
+860200,3356,1226,-11.905,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+860900,3359,1227,-80.09,700,,2,"lawn green,gray0",0,72,True
+861600,3361,1228,-87.5975,700,,2,"red,blue",0,77,True
+862300,3364,1229,-88.0525,700,,2,"yellow,purple",0,71,True
+863000,3367,1230,-32.145,700,,4,"red,blue,lawn green,gray0",0,66,True
+863700,3370,1231,12.07,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,68,True
+864400,3372,1232,-19.6625,700,,4,"red,blue,yellow,purple",0,67,True
+865100,3375,1233,-10.53,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,48,True
+865800,3378,1234,-17.2325,700,,4,"lawn green,gray0,yellow,purple",0,63,True
+866500,3380,1235,-26.1175,700,,4,"red,blue,lawn green,gray0",0,69,True
+867200,3383,1236,-79.1775,700,,2,"red,blue",0,57,True
+867900,3386,1237,-77.16,700,,2,"yellow,purple",0,88,True
+868600,3389,1238,-18.58,700,,4,"red,blue,yellow,purple",0,68,True
+869300,3391,1239,-87.2525,700,,2,"lawn green,gray0",0,79,True
+870000,3394,1240,22.78,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,56,True
+870700,3397,1241,-77.145,700,,2,"lawn green,gray0",0,62,True
+871400,3400,1242,-70.5325,700,,2,"yellow,purple",0,83,True
+872100,3402,1243,-146.665,700,,4,"red,blue,lawn green,gray0",0,70,True
+872800,3405,1244,-40.245,700,,2,"red,blue",0,62,True
+873500,3408,1245,-11.525,700,,4,"red,blue,yellow,purple",0,70,True
+874200,3411,1246,-20.155,700,,4,"lawn green,gray0,yellow,purple",0,58,True
+874900,3413,1247,-27.7,700,,4,"red,blue,lawn green,gray0",0,80,True
+875600,3416,1248,-104.965,700,,2,"red,blue",0,86,True
+876300,3419,1249,-333.32,700,,2,"yellow,purple",0,68,True
+877000,3421,1250,4.77,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+877700,3424,1251,-3.9225,700,,4,"red,blue,yellow,purple",0,67,True
+878400,3427,1252,-56.0775,700,,2,"lawn green,gray0",0,57,True
+879100,3430,1253,24.785,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,42,True
+879800,3432,1254,35.9375,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,51,True
+880500,3435,1255,-18.085,700,,4,"red,blue,lawn green,gray0",0,62,True
+881200,3438,1256,-32.7475,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+881900,3441,1257,-69.7925,700,,2,"lawn green,gray0",0,75,True
+882600,3443,1258,-21.9525,700,,4,"red,blue,yellow,purple",0,63,True
+883300,3446,1259,-114.455,700,,2,"yellow,purple",1,66,True
+884000,3449,1260,-61.87,700,,2,"red,blue",0,80,True
+884700,3452,1261,23.3725,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,49,True
+885400,3454,1262,-82.295,700,,2,"red,blue",0,70,True
+886100,3457,1263,-46.99,700,,2,"yellow,purple",0,76,True
+886800,3460,1264,-14.0325,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+887500,3462,1265,-36.55,700,,4,"red,blue,yellow,purple",1,64,True
+888200,3465,1266,-78.28,700,,2,"lawn green,gray0",0,76,True
+888900,3468,1267,-4.0475,700,,4,"red,blue,lawn green,gray0",0,65,True
+889600,3471,1268,-74.32,700,,2,"lawn green,gray0",1,60,True
+890300,3473,1269,-8.895,700,,4,"red,blue,yellow,purple",0,74,True
+891000,3476,1270,-68.81,700,,2,"red,blue",1,68,True
+891700,3479,1271,-2.1725,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+892400,3482,1272,-60.2725,700,,2,"yellow,purple",0,55,True
+893100,3484,1273,-31.3925,700,,4,"red,blue,lawn green,gray0",1,75,True
+893800,3487,1274,-19.52,700,,4,"lawn green,gray0,yellow,purple",0,56,True
+894500,3490,1275,-5.3975,700,,4,"red,blue,lawn green,gray0",1,49,True
+895200,3493,1276,-59.9,700,,2,"red,blue",0,64,True
+895900,3495,1277,-16.23,700,,4,"red,blue,yellow,purple",0,68,True
+896600,3498,1278,19.2225,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,45,True
+897300,3501,1279,-88.0675,700,,2,"lawn green,gray0",0,77,True
+898000,3503,1280,0.7475,700,,4,"lawn green,gray0,yellow,purple",1,67,True
+898700,3506,1281,-51.92,700,,2,"yellow,purple",0,80,True
+899400,3509,1282,-74.3725,700,,2,"yellow,purple",0,79,True
+900100,3512,1283,-29.71,700,,4,"red,blue,lawn green,gray0",0,64,True
+900800,3514,1284,-81.3225,700,,2,"red,blue",0,79,True
+901500,3517,1285,-96.7,700,,2,"lawn green,gray0",0,84,True
+902200,3520,1286,-5.4275,700,,4,"red,blue,yellow,purple",0,53,True
+902900,3523,1287,14.5425,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,61,True
+903600,3525,1288,-13.645,700,,4,"lawn green,gray0,yellow,purple",0,58,True
+904300,3528,1289,-16.7375,700,,4,"lawn green,gray0,yellow,purple",0,61,True
+905000,3531,1290,-5.855,700,,4,"red,blue,yellow,purple",0,62,True
+905700,3534,1291,29.5275,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,55,True
+906400,3536,1292,-88.2225,700,,2,"lawn green,gray0",0,87,True
+907100,3539,1293,-52.8,700,,2,"red,blue",0,64,True
+907800,3542,1294,-63.5225,700,,2,"yellow,purple",0,63,True
+908500,3545,1295,-22.5625,700,,4,"red,blue,lawn green,gray0",0,67,True
+909200,3547,1296,16.835,700,,4,"red,blue,yellow,purple",2,34,True
+909900,3550,1297,46.1575,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,51,True
+910600,3553,1298,-44.3375,700,,2,"lawn green,gray0",0,69,True
+911300,3555,1299,6.8025,700,,4,"lawn green,gray0,yellow,purple",0,61,True
+912000,3558,1300,-5.2775,700,,4,"red,blue,lawn green,gray0",1,57,True
+912700,3561,1301,-87.4125,700,,2,"red,blue",0,83,True
+913400,3564,1302,-71.5725,700,,2,"yellow,purple",0,71,True
+914100,3566,1303,-64.62,700,,2,"red,blue",0,64,True
+914800,3569,1304,-96.61,700,,2,"lawn green,gray0",0,84,True
+915500,3572,1305,-10.12,700,,4,"lawn green,gray0,yellow,purple",0,52,True
+916200,3575,1306,-89.3225,700,,4,"red,blue,yellow,purple",1,47,True
+916900,3577,1307,-16.395,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,62,True
+917600,3580,1308,-24.7875,700,,4,"red,blue,lawn green,gray0",0,73,True
+918300,3583,1309,-75.1775,700,,2,"yellow,purple",0,69,True
+919000,3586,1310,-33.59,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+919700,3588,1311,-19.595,700,,4,"red,blue,lawn green,gray0",2,58,True
+920400,3591,1312,-82.9175,700,,2,"yellow,purple",0,85,True
+921100,3594,1313,-81.3325,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,51,True
+921800,3596,1314,-74.62,700,,2,"red,blue",0,76,True
+922500,3599,1315,-119.5125,700,,2,"lawn green,gray0",0,99,True
+923200,3602,1316,12.4525,700,,4,"red,blue,yellow,purple",0,49,True
+923900,3605,1317,29.515,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,66,True
+924600,3607,1318,-5.6675,700,,4,"red,blue,yellow,purple",0,65,True
+925300,3610,1319,-95.175,700,,2,"lawn green,gray0",0,82,True
+926000,3613,1320,-59.52,700,,2,"red,blue",0,76,True
+926700,3616,1321,-101.9825,700,,2,"yellow,purple",0,79,True
+927400,3618,1322,-6.495,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+928100,3621,1323,-61.7125,700,,4,"red,blue,lawn green,gray0",1,63,True
+928800,3624,1324,-82.1075,700,,2,"yellow,purple",0,81,True
+929500,3627,1325,11.17,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,56,True
+930200,3629,1326,-102.595,700,,2,"lawn green,gray0",0,74,True
+930900,3632,1327,-70.1775,700,,2,"red,blue",0,65,True
+931600,3635,1328,-10.8575,700,,4,"red,blue,lawn green,gray0",0,73,True
+932300,3637,1329,-34.21,700,,4,"lawn green,gray0,yellow,purple",0,76,True
+933000,3640,1330,-2.26,700,,4,"red,blue,yellow,purple",0,72,True
+933700,3643,1331,-84.985,700,,2,"lawn green,gray0",0,78,True
+934400,3646,1332,-87.7025,700,,2,"red,blue",0,71,True
+935100,3648,1333,-52.865,700,,4,"red,blue,lawn green,gray0",0,66,True
+935800,3651,1334,-69.185,700,,2,"yellow,purple",0,82,True
+936500,3654,1335,-7.7975,700,,4,"red,blue,yellow,purple",0,65,True
+937200,3657,1336,-6.215,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,58,True
+937900,3659,1337,-59.9075,700,,4,"lawn green,gray0,yellow,purple",1,73,True
+938600,3662,1338,-94.3875,700,,2,"lawn green,gray0",0,93,True
+939300,3665,1339,-103.7475,700,,2,"yellow,purple",0,77,True
+940000,3668,1340,-105.5575,700,,4,"red,blue,lawn green,gray0",0,65,True
+940700,3670,1341,37.59,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,48,True
+941400,3673,1342,3.31,700,,4,"red,blue,yellow,purple",0,68,True
+942100,3676,1343,-107.335,700,,2,"red,blue",0,90,True
+942800,3678,1344,-1.155,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+943500,3681,1345,-93.23,700,,2,"yellow,purple",0,80,True
+944200,3684,1346,-5.8675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,69,True
+944900,3687,1347,-7.2475,700,,4,"red,blue,yellow,purple",0,69,True
+945600,3689,1348,-45.85,700,,4,"red,blue,lawn green,gray0",0,64,True
+946300,3692,1349,-111.0525,700,,2,"lawn green,gray0",0,91,True
+947000,3695,1350,-40.355,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+947700,3698,1351,-94.4925,700,,2,"red,blue",0,79,True
+948400,3700,1352,3.5975,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,51,True
+949100,3703,1353,-0.21,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+949800,3706,1354,-71.9675,700,,2,"red,blue",1,57,True
+950500,3709,1355,-86.7125,700,,4,"red,blue,lawn green,gray0",0,71,True
+951200,3711,1356,14.905,700,,4,"red,blue,yellow,purple",1,54,True
+951900,3714,1357,-116.5525,700,,2,"lawn green,gray0",0,87,True
+952600,3717,1358,-87.67,700,,2,"yellow,purple",0,76,True
+953300,3720,1359,-64.325,700,,2,"red,blue",0,62,True
+954000,3722,1360,-77.365,700,,2,"yellow,purple",0,74,True
+954700,3725,1361,8.85,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+955400,3728,1362,-64.205,700,,4,"red,blue,yellow,purple",0,70,True
+956100,3730,1363,8.3125,700,,4,"red,blue,lawn green,gray0",0,73,True
+956800,3733,1364,-101.3625,700,,2,"lawn green,gray0",0,75,True
+957500,3736,1365,28.4375,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,47,True
+958200,3739,1366,11.43,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,64,True
+958900,3741,1367,-83.5025,700,,2,"yellow,purple",0,71,True
+959600,3744,1368,-61.4825,700,,4,"red,blue,yellow,purple",0,67,True
+960300,3747,1369,-96.3925,700,,2,"lawn green,gray0",0,75,True
+961000,3750,1370,-104.1375,700,,2,"red,blue",0,97,True
+961700,3752,1371,-34.535,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+962400,3755,1372,-25.2325,700,,4,"red,blue,lawn green,gray0",0,63,True
+963100,3758,1373,-110.685,700,,2,"lawn green,gray0",0,90,True
+963800,3761,1374,-30.245,700,,4,"lawn green,gray0,yellow,purple",0,58,True
+964500,3763,1375,-9.905,700,,4,"red,blue,lawn green,gray0",1,70,True
+965200,3766,1376,-88.555,700,,2,"yellow,purple",0,74,True
+965900,3769,1377,-83.99,700,,2,"red,blue",0,84,True
+966600,3771,1378,-4.89,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,56,True
+967300,3774,1379,-61.52,700,,4,"red,blue,yellow,purple",0,68,True
+968000,3777,1380,-96.8625,700,,2,"red,blue",0,95,True
+968700,3780,1381,4.71,700,,4,"red,blue,yellow,purple",1,40,True
+969400,3782,1382,29.8675,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,51,True
+970100,3785,1383,-39.7375,700,,4,"red,blue,lawn green,gray0",1,57,True
+970800,3788,1384,-117.2725,700,,2,"lawn green,gray0",0,91,True
+971500,3791,1385,-83.2525,700,,2,"yellow,purple",0,75,True
+972200,3793,1386,0.295,700,,4,"lawn green,gray0,yellow,purple",1,62,True
+972900,3796,1387,-59.265,700,,4,"red,blue,lawn green,gray0",0,66,True
+973600,3799,1388,-93.4375,700,,2,"red,blue",0,77,True
+974300,3802,1389,-11.675,700,,4,"lawn green,gray0,yellow,purple",0,54,True
+975000,3804,1390,-7.04,700,,4,"red,blue,yellow,purple",1,60,True
+975700,3807,1391,-120.55,700,,2,"lawn green,gray0",0,80,True
+976400,3810,1392,-7.535,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,54,True
+977100,3812,1393,-93.635,700,,2,"yellow,purple",0,78,True
+977800,3815,1394,-41.215,700,,4,"red,blue,lawn green,gray0",0,66,True
+978500,3818,1395,-129.4425,700,,2,"lawn green,gray0",0,95,True
+979200,3821,1396,-81.91,700,,2,"red,blue",0,76,True
+979900,3823,1397,-24.8225,700,,4,"lawn green,gray0,yellow,purple",1,63,True
+980600,3826,1398,-90.805,700,,2,"yellow,purple",0,82,True
+981300,3829,1399,44.0725,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,37,True
+982000,3832,1400,-1.2025,700,,4,"red,blue,yellow,purple",0,67,True
+982700,3834,1401,-12.7175,700,,4,"lawn green,gray0,yellow,purple",0,65,True
+983400,3837,1402,-128.3625,700,,2,"lawn green,gray0",0,91,True
+984100,3840,1403,-74.2525,700,,2,"yellow,purple",1,59,True
+984800,3843,1404,14.8075,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,67,True
+985500,3845,1405,-11.14,700,,4,"red,blue,yellow,purple",1,64,True
+986200,3848,1406,-30.5075,700,,4,"red,blue,lawn green,gray0",0,73,True
+986900,3851,1407,-78.6,700,,2,"red,blue",1,56,True
+987600,3853,1408,-35.125,700,,4,"lawn green,gray0,yellow,purple",0,46,True
+988300,3856,1409,-64.5925,700,,2,"yellow,purple",0,59,True
+989000,3859,1410,41.365,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,70,True
+989700,3862,1411,-29.565,700,,4,"red,blue,lawn green,gray0",0,82,True
+990400,3864,1412,9.64,700,,4,"red,blue,yellow,purple",0,60,True
+991100,3867,1413,-100.655,700,,2,"lawn green,gray0",0,78,True
+991800,3870,1414,-121.2925,700,,2,"red,blue",0,87,True
+992500,3873,1415,4.9225,700,,4,"lawn green,gray0,yellow,purple",0,57,True
+993200,3875,1416,-11.78,700,,4,"red,blue,yellow,purple",0,68,True
+993900,3878,1417,1.6825,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,53,True
+994600,3881,1418,-131.2975,700,,2,"lawn green,gray0",0,85,True
+995300,3884,1419,-102.855,700,,2,"yellow,purple",0,74,True
+996000,3886,1420,-74.0,700,,2,"red,blue",0,68,True
+996700,3889,1421,-72.9775,700,,4,"red,blue,lawn green,gray0",0,73,True
+997400,3892,1422,-13.38,700,,4,"red,blue,yellow,purple",1,52,True
+998100,3895,1423,-138.55,700,,2,"lawn green,gray0",0,92,True
+998800,3897,1424,6.6,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,56,True
+999500,3900,1425,-46.495,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+1000200,3903,1426,-89.1325,700,,2,"yellow,purple",0,67,True
+1000900,3905,1427,-90.8025,700,,2,"red,blue",0,79,True
+1001600,3908,1428,-14.925,700,,4,"red,blue,lawn green,gray0",1,70,True
+1002300,3911,1429,-36.0025,700,,4,"red,blue,lawn green,gray0",1,71,True
+1003000,3914,1430,-11.2025,700,,4,"lawn green,gray0,yellow,purple",1,47,True
+1003700,3916,1431,-90.465,700,,2,"red,blue",0,82,True
+1004400,3919,1432,-118.5525,700,,2,"lawn green,gray0",0,95,True
+1005100,3922,1433,-103.4875,700,,2,"yellow,purple",0,69,True
+1005800,3925,1434,-65.4125,700,,4,"red,blue,yellow,purple",0,59,True
+1006500,3927,1435,10.63,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,56,True
+1007200,3930,1436,-83.65,700,,2,"yellow,purple",0,76,True
+1007900,3933,1437,-31.095,700,,4,"red,blue,lawn green,gray0",1,62,True
+1008600,3936,1438,-11.2925,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+1009300,3938,1439,-87.6,700,,2,"red,blue",0,80,True
+1010000,3941,1440,29.0325,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,61,True
+1010700,3944,1441,-106.53,700,,2,"lawn green,gray0",0,84,True
+1011400,3946,1442,-65.82,700,,4,"red,blue,yellow,purple",3,36,True
+1012100,3949,1443,-8.87,700,,4,"red,blue,lawn green,gray0",0,60,True
+1012800,3952,1444,-1.6775,700,,4,"red,blue,yellow,purple",1,57,True
+1013500,3955,1445,-109.7825,700,,2,"lawn green,gray0",0,91,True
+1014200,3957,1446,-27.0225,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,63,True
+1014900,3960,1447,-95.025,700,,2,"red,blue",1,74,True
+1015600,3963,1448,-82.38,700,,2,"yellow,purple",0,84,True
+1016300,3966,1449,-2.48,700,,4,"lawn green,gray0,yellow,purple",0,56,True
+1017000,3968,1450,-19.8675,700,,4,"red,blue,yellow,purple",0,69,True
+1017700,3971,1451,-1.32,700,,4,"red,blue,lawn green,gray0",1,68,True
+1018400,3974,1452,-9.5975,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+1019100,3977,1453,-80.525,700,,2,"lawn green,gray0",0,74,True
+1019800,3979,1454,-65.1425,700,,2,"yellow,purple",0,59,True
+1020500,3982,1455,16.2325,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,57,True
+1021200,3985,1456,-86.6325,700,,2,"red,blue",0,67,True
+1021900,3987,1457,-135.5125,700,,2,"lawn green,gray0",0,75,True
+1022600,3990,1458,-62.6225,700,,4,"red,blue,yellow,purple",0,47,True
+1023300,3993,1459,37.2625,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,49,True
+1024000,3996,1460,-2.9,700,,4,"red,blue,lawn green,gray0",1,56,True
+1024700,3998,1461,-97.7375,700,,2,"red,blue",0,73,True
+1025400,4001,1462,-99.3475,700,,2,"yellow,purple",0,77,True
+1026100,4004,1463,-17.7825,700,,4,"lawn green,gray0,yellow,purple",0,79,True
+1026800,4007,1464,-124.3125,700,,2,"yellow,purple",0,95,True
+1027500,4009,1465,-99.865,700,,2,"red,blue",0,70,True
+1028200,4012,1466,50.6025,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,57,True
+1028900,4015,1467,-54.3375,700,,4,"red,blue,lawn green,gray0",0,73,True
+1029600,4018,1468,-28.65,700,,4,"red,blue,yellow,purple",0,68,True
+1030300,4020,1469,-78.095,700,,2,"lawn green,gray0",0,86,True
+1031000,4023,1470,-9.635,700,,4,"lawn green,gray0,yellow,purple",1,66,True
+1031700,4026,1471,-105.2475,700,,4,"red,blue,yellow,purple",0,73,True
+1032400,4028,1472,-88.6575,700,,2,"red,blue",0,77,True
+1033100,4031,1473,-105.365,700,,2,"lawn green,gray0",0,82,True
+1033800,4034,1474,-44.44,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,76,True
+1034500,4037,1475,-21.8925,700,,4,"lawn green,gray0,yellow,purple",0,79,True
+1035200,4039,1476,-17.015,700,,4,"red,blue,lawn green,gray0",0,82,True
+1035900,4042,1477,-74.0675,700,,2,"yellow,purple",0,69,True
+1036600,4045,1478,-100.5425,700,,2,"lawn green,gray0",0,87,True
+1037300,4048,1479,-127.2975,700,,2,"yellow,purple",0,89,True
+1038000,4050,1480,-19.3175,700,,4,"lawn green,gray0,yellow,purple",0,73,True
+1038700,4053,1481,-93.8975,700,,2,"red,blue",0,85,True
+1039400,4056,1482,-9.8075,700,,4,"red,blue,lawn green,gray0",0,57,True
+1040100,4059,1483,-47.1525,700,,4,"red,blue,yellow,purple",0,59,True
+1040800,4061,1484,45.845,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,62,True
+1041500,4064,1485,-72.24,700,,2,"red,blue",0,88,True
+1042200,4067,1486,-69.51,700,,2,"yellow,purple",0,60,True
+1042900,4070,1487,-109.69,700,,2,"lawn green,gray0",0,72,True
+1043600,4072,1488,-48.13,700,,4,"red,blue,yellow,purple",0,60,True
+1044300,4075,1489,-15.4725,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,67,True
+1045000,4078,1490,-7.42,700,,4,"red,blue,lawn green,gray0",2,72,True
+1045700,4080,1491,7.7,700,,4,"lawn green,gray0,yellow,purple",1,44,True
+1046400,4083,1492,46.405,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,62,True
+1047100,4086,1493,-92.0625,700,,2,"yellow,purple",0,67,True
+1047800,4089,1494,-80.6475,700,,2,"red,blue",0,81,True
+1048500,4091,1495,-9.4,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+1049200,4094,1496,-128.065,700,,2,"lawn green,gray0",0,90,True
+1049900,4097,1497,-32.315,700,,4,"red,blue,lawn green,gray0",0,54,True
+1050600,4100,1498,16.66,700,,4,"red,blue,yellow,purple",0,56,True
+1051300,4102,1499,-45.8275,700,,4,"red,blue,yellow,purple",0,65,True
+1052000,4105,1500,-83.385,700,,2,"red,blue",0,82,True
+1052700,4108,1501,25.87,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,56,True
+1053400,4111,1502,-34.135,700,,4,"lawn green,gray0,yellow,purple",1,62,True
+1054100,4113,1503,-96.655,700,,2,"yellow,purple",0,82,True
+1054800,4116,1504,-8.3575,700,,4,"red,blue,lawn green,gray0",0,49,True
+1055500,4119,1505,-102.7825,700,,2,"lawn green,gray0",0,83,True
+1056200,4121,1506,-102.155,700,,2,"red,blue",0,90,True
+1056900,4124,1507,1.4025,700,,4,"lawn green,gray0,yellow,purple",0,49,True
+1057600,4127,1508,-17.4125,700,,4,"red,blue,lawn green,gray0",0,71,True
+1058300,4130,1509,-23.325,700,,4,"red,blue,yellow,purple",0,62,True
+1059000,4132,1510,-85.585,700,,2,"yellow,purple",0,82,True
+1059700,4135,1511,-129.8075,700,,2,"lawn green,gray0",0,81,True
+1060400,4138,1512,37.7175,700,,6,"red,blue,lawn green,gray0,yellow,purple",4,47,True
+1061100,4141,1513,-75.9225,700,,2,"yellow,purple",0,59,True
+1061800,4143,1514,-93.885,700,,2,"lawn green,gray0",0,66,True
+1062500,4146,1515,-62.3725,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+1063200,4149,1516,40.0825,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,57,True
+1063900,4152,1517,-97.0125,700,,2,"red,blue",0,79,True
+1064600,4154,1518,-17.905,700,,4,"red,blue,yellow,purple",0,66,True
+1065300,4157,1519,-31.6425,700,,4,"red,blue,lawn green,gray0",0,75,True
+1066000,4160,1520,52.335,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,58,True
+1066700,4162,1521,2.7725,700,,4,"red,blue,lawn green,gray0",0,73,True
+1067400,4165,1522,-77.075,700,,4,"lawn green,gray0,yellow,purple",1,66,True
+1068100,4168,1523,-88.5575,700,,2,"yellow,purple",0,77,True
+1068800,4171,1524,-78.1325,700,,2,"red,blue",0,83,True
+1069500,4173,1525,-35.09,700,,4,"red,blue,yellow,purple",1,64,True
+1070200,4176,1526,-93.6775,700,,2,"lawn green,gray0",0,73,True
+1070900,4179,1527,-47.0625,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,55,True
+1071600,4182,1528,-79.29,700,,4,"red,blue,lawn green,gray0",0,76,True
+1072300,4184,1529,17.69,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+1073000,4187,1530,8.4325,700,,4,"red,blue,yellow,purple",0,57,True
+1073700,4190,1531,-92.55,700,,2,"red,blue",0,88,True
+1074400,4193,1532,-96.5425,700,,2,"lawn green,gray0",0,79,True
+1075100,4195,1533,-73.865,700,,2,"yellow,purple",0,82,True
+1075800,4198,1534,-100.465,700,,4,"red,blue,yellow,purple",0,66,True
+1076500,4201,1535,9.885,700,,4,"lawn green,gray0,yellow,purple",0,78,True
+1077200,4203,1536,-80.7825,700,,2,"red,blue",0,79,True
+1077900,4206,1537,-92.87,700,,2,"yellow,purple",0,80,True
+1078600,4209,1538,43.0225,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,53,True
+1079300,4212,1539,-63.6675,700,,2,"lawn green,gray0",0,61,True
+1080000,4214,1540,-49.5875,700,,4,"red,blue,lawn green,gray0",0,57,True
+1080700,4217,1541,-65.52,700,,2,"yellow,purple",0,68,True
+1081400,4220,1542,-118.5,700,,2,"lawn green,gray0",0,72,True
+1082100,4223,1543,-1.9175,700,,4,"lawn green,gray0,yellow,purple",0,77,True
+1082800,4225,1544,-86.5025,700,,2,"red,blue",0,91,True
+1083500,4228,1545,2.135,700,,4,"red,blue,yellow,purple",0,74,True
+1084200,4231,1546,-19.55,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,68,True
+1084900,4234,1547,-7.1425,700,,4,"red,blue,lawn green,gray0",0,63,True
+1085600,4236,1548,-33.57,700,,4,"red,blue,lawn green,gray0",0,60,True
+1086300,4239,1549,-72.6225,700,,2,"red,blue",0,75,True
+1087000,4242,1550,-13.53,700,,4,"lawn green,gray0,yellow,purple",0,64,True
+1087700,4245,1551,-79.185,700,,2,"lawn green,gray0",0,70,True
+1088400,4247,1552,-6.375,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+1089100,4250,1553,3.375,700,,4,"red,blue,yellow,purple",0,62,True
+1089800,4253,1554,-87.0675,700,,2,"yellow,purple",0,81,True
+1090500,4255,1555,-15.4425,700,,4,"red,blue,yellow,purple",0,63,True
+1091200,4258,1556,-113.0175,700,,2,"red,blue",0,81,True
+1091900,4261,1557,30.8925,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,45,True
+1092600,4264,1558,-76.8175,700,,2,"lawn green,gray0",0,69,True
+1093300,4266,1559,-9.57,700,,4,"red,blue,lawn green,gray0",2,48,True
+1094000,4269,1560,-93.765,700,,2,"yellow,purple",0,78,True
+1094700,4272,1561,-8.25,700,,4,"lawn green,gray0,yellow,purple",1,60,True
+1095400,4275,1562,-1.31,700,,4,"red,blue,lawn green,gray0",2,48,True
+1096100,4277,1563,4.335,700,,4,"red,blue,yellow,purple",0,70,True
+1096800,4280,1564,-64.0525,700,,2,"yellow,purple",0,63,True
+1097500,4283,1565,-11.87,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+1098200,4286,1566,-86.1725,700,,2,"lawn green,gray0",0,87,True
+1098900,4288,1567,-62.5925,700,,4,"lawn green,gray0,yellow,purple",0,51,True
+1099600,4291,1568,-68.9525,700,,2,"red,blue",0,67,True
+1100300,4294,1569,35.03,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,56,True
+1101000,4296,1570,-60.08,700,,4,"red,blue,lawn green,gray0",2,60,True
+1101700,4299,1571,-151.47,700,,2,"lawn green,gray0",0,76,True
+1102400,4302,1572,-2.27,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+1103100,4305,1573,-71.15,700,,2,"yellow,purple",0,64,True
+1103800,4307,1574,-72.285,700,,2,"red,blue",0,78,True
+1104500,4310,1575,-9.0,700,,4,"red,blue,yellow,purple",1,52,True
+1105200,4313,1576,-13.95,700,,4,"lawn green,gray0,yellow,purple",0,72,True
+1105900,4316,1577,10.94,700,,4,"red,blue,lawn green,gray0",0,56,True
+1106600,4318,1578,-83.575,700,,2,"red,blue",0,78,True
+1107300,4321,1579,1.5925,700,,4,"red,blue,yellow,purple",0,65,True
+1108000,4324,1580,-70.9225,700,,2,"yellow,purple",0,63,True
+1108700,4327,1581,-14.3575,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,65,True
+1109400,4329,1582,-100.87,700,,2,"lawn green,gray0",0,72,True
+1110100,4332,1583,-6.1825,700,,4,"lawn green,gray0,yellow,purple",0,75,True
+1110800,4335,1584,2.56,700,,4,"red,blue,lawn green,gray0",1,48,True
+1111500,4337,1585,-64.985,700,,2,"red,blue",0,74,True
+1112200,4340,1586,-100.21,700,,2,"yellow,purple",0,80,True
+1112900,4343,1587,23.5675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,59,True
+1113600,4346,1588,3.2725,700,,4,"red,blue,yellow,purple",0,57,True
+1114300,4348,1589,-84.95,700,,2,"lawn green,gray0",0,84,True
+1115000,4351,1590,-80.3675,700,,2,"red,blue",0,81,True
+1115700,4354,1591,-5.4025,700,,4,"red,blue,lawn green,gray0",0,67,True
+1116400,4357,1592,-88.2425,700,,2,"lawn green,gray0",0,75,True
+1117100,4359,1593,-7.7875,700,,4,"red,blue,yellow,purple",0,73,True
+1117800,4362,1594,-8.0875,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,57,True
+1118500,4365,1595,-29.3125,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+1119200,4368,1596,-101.0825,700,,2,"yellow,purple",0,79,True
+1119900,4370,1597,-11.4475,700,,4,"red,blue,yellow,purple",1,53,True
+1120600,4373,1598,5.73,700,,4,"red,blue,lawn green,gray0",0,68,True
+1121300,4376,1599,-99.7325,700,,2,"yellow,purple",0,91,True
+1122000,4378,1600,-105.1475,700,,2,"lawn green,gray0",0,61,True
+1122700,4381,1601,-105.1575,700,,2,"red,blue",0,89,True
+1123400,4384,1602,24.735,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,50,True
+1124100,4387,1603,16.4625,700,,4,"lawn green,gray0,yellow,purple",1,49,True
+1124800,4389,1604,-11.72,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,72,True
+1125500,4392,1605,-29.6225,700,,4,"red,blue,lawn green,gray0",0,79,True
+1126200,4395,1606,-62.1925,700,,4,"red,blue,yellow,purple",0,59,True
+1126900,4398,1607,-101.9925,700,,2,"red,blue",0,83,True
+1127600,4400,1608,-113.8575,700,,2,"lawn green,gray0",0,81,True
+1128300,4403,1609,-8.1825,700,,4,"lawn green,gray0,yellow,purple",0,79,True
+1129000,4406,1610,-115.35,700,,2,"yellow,purple",0,84,True
+1129700,4409,1611,-100.59,700,,2,"red,blue",0,76,True
+1130400,4411,1612,-57.435,700,,4,"lawn green,gray0,yellow,purple",1,66,True
+1131100,4414,1613,-76.73,700,,2,"lawn green,gray0",0,72,True
+1131800,4417,1614,-66.6275,700,,4,"red,blue,yellow,purple",0,73,True
+1132500,4420,1615,-96.36,700,,2,"yellow,purple",0,60,True
+1133200,4422,1616,-24.9275,700,,4,"red,blue,lawn green,gray0",0,81,True
+1133900,4425,1617,44.85,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,48,True
+1134600,4428,1618,-66.1075,700,,4,"red,blue,lawn green,gray0",1,73,True
+1135300,4430,1619,-78.9475,700,,2,"yellow,purple",0,77,True
+1136000,4433,1620,67.5725,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,57,True
+1136700,4436,1621,-17.665,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+1137400,4439,1622,-99.8725,700,,2,"lawn green,gray0",0,79,True
+1138100,4441,1623,-119.2525,700,,2,"red,blue",0,99,True
+1138800,4444,1624,-44.0675,700,,4,"red,blue,yellow,purple",0,57,True
+1139500,4447,1625,-11.7775,700,,4,"red,blue,lawn green,gray0",1,61,True
+1140200,4450,1626,-121.31,700,,2,"lawn green,gray0",0,68,True
+1140900,4452,1627,-69.3225,700,,2,"red,blue",0,71,True
+1141600,4455,1628,3.8325,700,,4,"red,blue,yellow,purple",1,65,True
+1142300,4458,1629,-69.935,700,,2,"yellow,purple",0,74,True
+1143000,4461,1630,-12.4575,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,41,True
+1143700,4463,1631,-6.4525,700,,4,"lawn green,gray0,yellow,purple",0,55,True
+1144400,4466,1632,-7.275,700,,4,"lawn green,gray0,yellow,purple",0,58,True
+1145100,4469,1633,-43.0525,700,,4,"red,blue,lawn green,gray0",1,63,True
+1145800,4471,1634,54.055,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,50,True
+1146500,4474,1635,-83.915,700,,2,"red,blue",0,62,True
+1147200,4477,1636,-62.1,700,,2,"yellow,purple",0,64,True
+1147900,4480,1637,-53.55,700,,2,"lawn green,gray0",0,72,True
+1148600,4482,1638,-38.1675,700,,4,"red,blue,yellow,purple",0,73,True
+1149300,4485,1639,-5.21,700,,4,"red,blue,lawn green,gray0",1,60,True
+1150000,4488,1640,14.3875,700,,4,"red,blue,yellow,purple",0,75,True
+1150700,4491,1641,-147.095,700,,2,"red,blue",0,66,True
+1151400,4493,1642,-15.4675,700,,4,"lawn green,gray0,yellow,purple",0,61,True
+1152100,4496,1643,29.185,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,62,True
+1152800,4499,1644,-67.4075,700,,2,"yellow,purple",0,61,True
+1153500,4502,1645,-67.605,700,,2,"lawn green,gray0",0,70,True
+1154200,4504,1646,-36.78,700,,4,"lawn green,gray0,yellow,purple",0,76,True
+1154900,4507,1647,-98.5125,700,,4,"red,blue,yellow,purple",0,67,True
+1155600,4510,1648,-85.565,700,,2,"lawn green,gray0",0,74,True
+1156300,4512,1649,-44.71,700,,2,"red,blue",0,52,True
+1157000,4515,1650,12.22,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,68,True
+1157700,4518,1651,-63.78,700,,4,"red,blue,lawn green,gray0",0,56,True
+1158400,4521,1652,-70.6575,700,,2,"yellow,purple",0,61,True
+1159100,4523,1653,-41.0575,700,,4,"lawn green,gray0,yellow,purple",0,57,True
+1159800,4526,1654,-52.85,700,,2,"lawn green,gray0",1,48,True
+1160500,4529,1655,-140.0625,700,,2,"red,blue",0,75,True
+1161200,4532,1656,27.895,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,50,True
+1161900,4534,1657,-22.7125,700,,4,"red,blue,lawn green,gray0",0,55,True
+1162600,4537,1658,-56.195,700,,2,"yellow,purple",0,62,True
+1163300,4540,1659,9.9675,700,,4,"red,blue,yellow,purple",1,67,True
+1164000,4543,1660,-90.5625,700,,4,"red,blue,yellow,purple",1,51,True
+1164700,4545,1661,-52.335,700,,4,"red,blue,lawn green,gray0",1,66,True
+1165400,4548,1662,-91.535,700,,2,"yellow,purple",0,66,True
+1166100,4551,1663,-71.2325,700,,4,"lawn green,gray0,yellow,purple",0,55,True
+1166800,4553,1664,-109.58,700,,2,"red,blue",0,76,True
+1167500,4556,1665,-91.1425,700,,2,"lawn green,gray0",1,71,True
+1168200,4559,1666,77.96,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,48,True
+1168900,4562,1667,13.5,700,,4,"lawn green,gray0,yellow,purple",0,64,True
+1169600,4564,1668,-89.03,700,,2,"red,blue",0,72,True
+1170300,4567,1669,-66.685,700,,2,"yellow,purple",0,50,True
+1171000,4570,1670,-16.4075,700,,4,"red,blue,yellow,purple",1,49,True
+1171700,4573,1671,40.305,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,50,True
+1172400,4575,1672,-93.2325,700,,2,"lawn green,gray0",1,59,True
+1173100,4578,1673,-133.2325,700,,4,"red,blue,lawn green,gray0",1,63,True
+1173800,4581,1674,-57.8575,700,,4,"red,blue,yellow,purple",0,61,True
+1174500,4584,1675,-18.785,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+1175200,4586,1676,16.245,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,54,True
+1175900,4589,1677,-75.635,700,,2,"yellow,purple",0,74,True
+1176600,4592,1678,-61.5575,700,,4,"red,blue,lawn green,gray0",1,45,True
+1177300,4595,1679,-66.215,700,,2,"lawn green,gray0",0,74,True
+1178000,4597,1680,-93.74,700,,2,"red,blue",0,68,True
+1178700,4600,1681,-72.6325,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+1179400,4603,1682,42.3325,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,57,True
+1180100,4605,1683,-95.8575,700,,2,"lawn green,gray0",0,81,True
+1180800,4608,1684,2.035,700,,4,"red,blue,yellow,purple",2,54,True
+1181500,4611,1685,-108.425,700,,2,"red,blue",0,78,True
+1182200,4614,1686,-7.68,700,,4,"red,blue,lawn green,gray0",2,52,True
+1182900,4616,1687,-91.11,700,,2,"yellow,purple",0,84,True
+1183600,4619,1688,-113.27,700,,2,"yellow,purple",0,80,True
+1184300,4622,1689,-20.085,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+1185000,4625,1690,-82.09,700,,2,"red,blue",0,60,True
+1185700,4627,1691,-7.195,700,,4,"red,blue,yellow,purple",0,74,True
+1186400,4630,1692,24.2425,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,53,True
+1187100,4633,1693,-71.7525,700,,2,"lawn green,gray0",0,59,True
+1187800,4636,1694,-4.86,700,,4,"red,blue,lawn green,gray0",0,60,True
+1188500,4638,1695,-8.6825,700,,4,"lawn green,gray0,yellow,purple",1,51,True
+1189200,4641,1696,2.6225,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,45,True
+1189900,4644,1697,-80.79,700,,2,"red,blue",0,76,True
+1190600,4646,1698,-83.575,700,,2,"yellow,purple",0,86,True
+1191300,4649,1699,-17.3875,700,,4,"red,blue,yellow,purple",0,61,True
+1192000,4652,1700,-4.2075,700,,4,"red,blue,lawn green,gray0",1,69,True
+1192700,4655,1701,-68.3225,700,,2,"lawn green,gray0",0,71,True
+1193400,4657,1702,-63.765,700,,2,"yellow,purple",0,58,True
+1194100,4660,1703,-10.6175,700,,4,"lawn green,gray0,yellow,purple",0,49,True
+1194800,4663,1704,-44.03,700,,4,"red,blue,yellow,purple",0,56,True
+1195500,4666,1705,2.61,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,64,True
+1196200,4668,1706,-90.9,700,,2,"lawn green,gray0",0,80,True
+1196900,4671,1707,-64.8975,700,,2,"red,blue",0,57,True
+1197600,4674,1708,-3.3075,700,,4,"red,blue,lawn green,gray0",1,53,True
+1198300,4677,1709,-82.145,700,,2,"yellow,purple",0,74,True
+1199000,4679,1710,47.7525,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,53,True
+1199700,4682,1711,-24.5725,700,,4,"lawn green,gray0,yellow,purple",0,75,True
+1200400,4685,1712,-24.72,700,,4,"red,blue,lawn green,gray0",0,52,True
+1201100,4687,1713,11.685,700,,4,"red,blue,yellow,purple",0,54,True
+1201800,4690,1714,-89.51,700,,2,"red,blue",0,76,True
+1202500,4693,1715,-71.3925,700,,2,"lawn green,gray0",1,71,True
+1203200,4696,1716,-85.6825,700,,2,"yellow,purple",0,71,True
+1203900,4698,1717,36.7575,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+1204600,4701,1718,-91.2625,700,,2,"red,blue",0,83,True
+1205300,4704,1719,-26.12,700,,4,"red,blue,yellow,purple",0,64,True
+1206000,4707,1720,-18.44,700,,4,"lawn green,gray0,yellow,purple",0,56,True
+1206700,4709,1721,-52.5025,700,,4,"red,blue,lawn green,gray0",1,51,True
+1207400,4712,1722,-91.53,700,,2,"lawn green,gray0",0,72,True
+1208100,4715,1723,-58.385,700,,4,"lawn green,gray0,yellow,purple",0,78,True
+1208800,4718,1724,-92.2775,700,,2,"red,blue",0,85,True
+1209500,4720,1725,63.0525,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,41,True
+1210200,4723,1726,-96.295,700,,2,"lawn green,gray0",0,66,True
+1210900,4726,1727,-27.135,700,,4,"red,blue,lawn green,gray0",0,74,True
+1211600,4728,1728,-86.2,700,,2,"yellow,purple",0,72,True
+1212300,4731,1729,-11.93,700,,4,"red,blue,yellow,purple",0,60,True
+1213000,4734,1730,-35.1975,700,,4,"red,blue,yellow,purple",1,53,True
+1213700,4737,1731,7.335,700,,4,"lawn green,gray0,yellow,purple",1,50,True
+1214400,4739,1732,5.585,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,46,True
+1215100,4742,1733,-90.3275,700,,2,"lawn green,gray0",0,77,True
+1215800,4745,1734,-94.6,700,,2,"red,blue",0,72,True
+1216500,4748,1735,-73.105,700,,2,"yellow,purple",0,58,True
+1217200,4750,1736,-43.2175,700,,4,"red,blue,lawn green,gray0",0,85,True
+1217900,4753,1737,-92.275,700,,2,"red,blue",0,74,True
+1218600,4756,1738,-23.6,700,,4,"red,blue,yellow,purple",1,60,True
+1219300,4759,1739,-11.1625,700,,4,"red,blue,lawn green,gray0",0,71,True
+1220000,4761,1740,14.3775,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,51,True
+1220700,4764,1741,-18.515,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+1221400,4767,1742,-90.7025,700,,2,"lawn green,gray0",0,83,True
+1222100,4770,1743,-81.8375,700,,2,"yellow,purple",0,73,True
+1222800,4772,1744,-17.3725,700,,4,"red,blue,yellow,purple",0,63,True
+1223500,4775,1745,-86.6525,700,,2,"lawn green,gray0",0,79,True
+1224200,4778,1746,20.04,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,68,True
+1224900,4780,1747,0.1025,700,,4,"red,blue,lawn green,gray0",0,65,True
+1225600,4783,1748,-71.8,700,,2,"red,blue",0,72,True
+1226300,4786,1749,-78.3025,700,,2,"yellow,purple",0,83,True
+1227000,4789,1750,-0.785,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+1227700,4791,1751,-15.9225,700,,4,"lawn green,gray0,yellow,purple",0,79,True
+1228400,4794,1752,-92.275,700,,2,"red,blue",0,74,True
+1229100,4797,1753,-116.2425,700,,2,"lawn green,gray0",0,91,True
+1229800,4800,1754,24.695,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,66,True
+1230500,4802,1755,-78.17,700,,2,"yellow,purple",0,72,True
+1231200,4805,1756,-11.52,700,,4,"red,blue,yellow,purple",0,72,True
+1231900,4808,1757,-10.125,700,,4,"red,blue,lawn green,gray0",1,62,True
+1232600,4811,1758,-54.285,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,50,True
+1233300,4813,1759,-34.965,700,,4,"red,blue,yellow,purple",0,70,True
+1234000,4816,1760,-95.775,700,,2,"red,blue",0,70,True
+1234700,4819,1761,4.9,700,,4,"red,blue,lawn green,gray0",0,68,True
+1235400,4821,1762,-76.45,700,,2,"yellow,purple",0,76,True
+1236100,4824,1763,-30.09,700,,4,"lawn green,gray0,yellow,purple",0,76,True
+1236800,4827,1764,-75.275,700,,2,"lawn green,gray0",0,74,True
+1237500,4830,1765,-111.5025,700,,2,"yellow,purple",0,99,True
+1238200,4832,1766,14.8575,700,,4,"red,blue,yellow,purple",0,71,True
+1238900,4835,1767,-35.79,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,44,True
+1239600,4838,1768,-84.065,700,,2,"lawn green,gray0",0,78,True
+1240300,4841,1769,-22.115,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+1241000,4843,1770,-16.155,700,,4,"red,blue,lawn green,gray0",1,66,True
+1241700,4846,1771,-89.105,700,,2,"red,blue",0,86,True
+1242400,4849,1772,-39.3575,700,,4,"red,blue,lawn green,gray0",0,65,True
+1243100,4852,1773,-16.5125,700,,4,"lawn green,gray0,yellow,purple",0,59,True
+1243800,4854,1774,-5.4025,700,,4,"red,blue,yellow,purple",1,55,True
+1244500,4857,1775,40.73,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,44,True
+1245200,4860,1776,-79.9825,700,,2,"lawn green,gray0",1,63,True
+1245900,4862,1777,-93.4325,700,,2,"red,blue",0,83,True
+1246600,4865,1778,-60.98,700,,2,"yellow,purple",0,68,True
+1247300,4868,1779,-4.375,700,,4,"red,blue,lawn green,gray0",0,58,True
+1248000,4871,1780,4.6575,700,,4,"red,blue,yellow,purple",1,63,True
+1248700,4873,1781,-15.4,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,72,True
+1249400,4876,1782,-33.475,700,,4,"lawn green,gray0,yellow,purple",1,50,True
+1250100,4879,1783,-55.4925,700,,2,"yellow,purple",1,51,True
+1250800,4882,1784,-59.875,700,,2,"red,blue",0,54,True
+1251500,4884,1785,-94.16,700,,2,"lawn green,gray0",0,76,True
+1252200,4887,1786,18.375,700,,4,"red,blue,yellow,purple",0,58,True
+1252900,4890,1787,-93.59,700,,2,"lawn green,gray0",0,76,True
+1253600,4893,1788,-73.74,700,,2,"yellow,purple",0,64,True
+1254300,4895,1789,-8.89,700,,4,"lawn green,gray0,yellow,purple",0,56,True
+1255000,4898,1790,-40.2475,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,53,True
+1255700,4901,1791,-28.145,700,,4,"red,blue,lawn green,gray0",0,74,True
+1256400,4903,1792,-109.645,700,,2,"red,blue",0,78,True
+1257100,4906,1793,-76.825,700,,2,"yellow,purple",0,66,True
+1257800,4909,1794,-19.17,700,,4,"red,blue,yellow,purple",1,68,True
+1258500,4912,1795,19.44,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,52,True
+1259200,4914,1796,-109.5925,700,,2,"red,blue",0,83,True
+1259900,4917,1797,-20.1225,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+1260600,4920,1798,-86.285,700,,2,"lawn green,gray0",0,70,True
+1261300,4923,1799,-23.3975,700,,4,"red,blue,lawn green,gray0",0,69,True
+1262000,4925,1800,-6.1025,700,,4,"lawn green,gray0,yellow,purple",0,63,True
+1262700,4928,1801,-111.335,700,,2,"lawn green,gray0",0,86,True
+1263400,4931,1802,-3.7425,700,,4,"red,blue,lawn green,gray0",0,55,True
+1264100,4934,1803,-26.6175,700,,4,"red,blue,yellow,purple",0,73,True
+1264800,4936,1804,-91.325,700,,2,"red,blue",0,74,True
+1265500,4939,1805,40.805,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+1266200,4942,1806,-71.24,700,,2,"yellow,purple",0,72,True
+1266900,4945,1807,-16.805,700,,4,"lawn green,gray0,yellow,purple",0,78,True
+1267600,4947,1808,-66.7775,700,,2,"lawn green,gray0",0,69,True
+1268300,4950,1809,-120.0425,700,,2,"red,blue",0,83,True
+1269000,4953,1810,-92.3475,700,,2,"yellow,purple",0,69,True
+1269700,4955,1811,-8.9175,700,,4,"red,blue,lawn green,gray0",0,69,True
+1270400,4958,1812,57.635,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,54,True
+1271100,4961,1813,-5.205,700,,4,"red,blue,yellow,purple",0,62,True
+1271800,4964,1814,15.32,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+1272500,4966,1815,-18.7,700,,4,"red,blue,yellow,purple",0,56,True
+1273200,4969,1816,-202.41,700,,2,"yellow,purple",0,76,True
+1273900,4972,1817,-64.2075,700,,2,"lawn green,gray0",0,65,True
+1274600,4975,1818,-38.1275,700,,4,"red,blue,lawn green,gray0",0,73,True
+1275300,4977,1819,-119.5,700,,2,"red,blue",0,84,True
+1276000,4980,1820,-120.1025,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+1276700,4983,1821,-70.325,700,,2,"lawn green,gray0",0,70,True
+1277400,4986,1822,24.025,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,62,True
+1278100,4988,1823,-106.2925,700,,2,"red,blue",0,79,True
+1278800,4991,1824,-10.285,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+1279500,4994,1825,-93.8775,700,,2,"yellow,purple",0,81,True
+1280200,4996,1826,-18.14,700,,4,"red,blue,yellow,purple",0,68,True
+1280900,4999,1827,-27.9525,700,,4,"red,blue,lawn green,gray0",1,67,True
+1281600,5002,1828,-82.2325,700,,2,"lawn green,gray0",0,87,True
+1282300,5005,1829,-72.76,700,,2,"yellow,purple",0,60,True
+1283000,5007,1830,19.8225,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,53,True
+1283700,5010,1831,-64.93,700,,2,"red,blue",0,60,True
+1284400,5013,1832,-27.41,700,,4,"red,blue,lawn green,gray0",0,80,True
+1285100,5016,1833,-24.7325,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+1285800,5018,1834,-2.3875,700,,4,"red,blue,yellow,purple",0,57,True
+1286500,5021,1835,-36.5075,700,,4,"red,blue,lawn green,gray0",1,69,True
+1287200,5024,1836,-110.5975,700,,2,"yellow,purple",0,85,True
+1287900,5027,1837,-76.61,700,,2,"red,blue",0,80,True
+1288600,5029,1838,-82.36,700,,2,"lawn green,gray0",0,80,True
+1289300,5032,1839,-8.6575,700,,4,"lawn green,gray0,yellow,purple",0,81,True
+1290000,5035,1840,23.1775,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,55,True
+1290700,5037,1841,9.3025,700,,4,"red,blue,yellow,purple",0,73,True
+1291400,5040,1842,-13.5575,700,,4,"lawn green,gray0,yellow,purple",0,65,True
+1292100,5043,1843,-25.2675,700,,4,"red,blue,yellow,purple",0,61,True
+1292800,5046,1844,-72.7825,700,,2,"lawn green,gray0",0,79,True
+1293500,5048,1845,16.28,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+1294200,5051,1846,-87.69,700,,2,"yellow,purple",0,84,True
+1294900,5054,1847,-99.14,700,,2,"red,blue",0,84,True
+1295600,5057,1848,-76.2925,700,,4,"red,blue,lawn green,gray0",0,67,True
+1296300,5059,1849,-106.9025,700,,2,"red,blue",0,75,True
+1297000,5062,1850,43.8425,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,65,True
+1297700,5065,1851,-3.7075,700,,4,"red,blue,yellow,purple",0,73,True
+1298400,5068,1852,2.155,700,,4,"red,blue,lawn green,gray0",0,62,True
+1299100,5070,1853,-2.835,700,,4,"lawn green,gray0,yellow,purple",1,70,True
+1299800,5073,1854,-55.385,700,,2,"yellow,purple",0,70,True
+1300500,5076,1855,-164.3625,700,,2,"lawn green,gray0",0,79,True
+1301200,5078,1856,-47.5725,700,,4,"red,blue,lawn green,gray0",0,75,True
+1301900,5081,1857,62.2025,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,45,True
+1302600,5084,1858,-108.905,700,,2,"lawn green,gray0",0,82,True
+1303300,5087,1859,-20.4775,700,,4,"red,blue,yellow,purple",0,73,True
+1304000,5089,1860,-78.69,700,,2,"red,blue",0,80,True
+1304700,5092,1861,-116.3525,700,,2,"yellow,purple",0,87,True
+1305400,5095,1862,-21.26,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+1306100,5098,1863,-15.0425,700,,4,"red,blue,yellow,purple",0,67,True
+1306800,5100,1864,-92.945,700,,2,"yellow,purple",0,86,True
+1307500,5103,1865,-107.4825,700,,2,"lawn green,gray0",0,91,True
+1308200,5106,1866,-25.895,700,,4,"red,blue,lawn green,gray0",1,78,True
+1308900,5109,1867,8.695,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+1309600,5111,1868,-90.045,700,,2,"red,blue",0,82,True
+1310300,5114,1869,-4.37,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,48,True
+1311000,5117,1870,-19.415,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+1311700,5120,1871,-62.975,700,,2,"yellow,purple",0,66,True
+1312400,5122,1872,-96.97,700,,2,"lawn green,gray0",0,76,True
+1313100,5125,1873,-99.9975,700,,2,"red,blue",0,73,True
+1313800,5128,1874,-64.6425,700,,4,"red,blue,yellow,purple",0,83,True
+1314500,5130,1875,-14.2575,700,,4,"red,blue,lawn green,gray0",1,93,True
+1315200,5133,1876,9.715,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,82,True
+1315900,5136,1877,8.605,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,82,True
+1316600,5139,1878,-89.6475,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+1317300,5141,1879,-93.4675,700,,2,"red,blue",0,93,True
+1318000,5144,1880,-83.0125,700,,2,"yellow,purple",0,75,True
+1318700,5147,1881,-36.715,700,,4,"red,blue,lawn green,gray0",0,78,True
+1319400,5150,1882,-50.8025,700,,4,"red,blue,yellow,purple",1,47,True
+1320100,5152,1883,-77.255,700,,2,"lawn green,gray0",1,70,True
+1320800,5155,1884,-63.21,700,,2,"red,blue",0,68,True
+1321500,5158,1885,-36.71,700,,4,"red,blue,yellow,purple",0,56,True
+1322200,5161,1886,-89.3325,700,,2,"yellow,purple",0,79,True
+1322900,5163,1887,26.8725,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,61,True
+1323600,5166,1888,-44.64,700,,4,"red,blue,lawn green,gray0",0,84,True
+1324300,5169,1889,-126.895,700,,2,"lawn green,gray0",0,98,True
+1325000,5171,1890,-70.5525,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+1325700,5174,1891,-23.61,700,,4,"red,blue,yellow,purple",0,88,True
+1326400,5177,1892,-106.01,700,,2,"yellow,purple",0,88,True
+1327100,5180,1893,-18.8975,700,,4,"red,blue,lawn green,gray0",0,61,True
+1327800,5182,1894,-93.8375,700,,2,"lawn green,gray0",0,69,True
+1328500,5185,1895,-79.805,700,,2,"red,blue",1,66,True
+1329200,5188,1896,2.77,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+1329900,5191,1897,-16.06,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+1330600,5193,1898,-72.6125,700,,2,"yellow,purple",0,71,True
+1331300,5196,1899,-16.1,700,,4,"red,blue,lawn green,gray0",0,68,True
+1332000,5199,1900,-79.165,700,,2,"red,blue",0,86,True
+1332700,5202,1901,-20.9825,700,,4,"lawn green,gray0,yellow,purple",0,55,True
+1333400,5204,1902,-3.8025,700,,4,"red,blue,yellow,purple",0,67,True
+1334100,5207,1903,39.4125,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,45,True
+1334800,5210,1904,-79.0975,700,,2,"lawn green,gray0",0,85,True
+1335500,5212,1905,17.805,700,,4,"lawn green,gray0,yellow,purple",0,82,True
+1336200,5215,1906,41.2375,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,59,True
+1336900,5218,1907,-70.6175,700,,2,"red,blue",0,69,True
+1337600,5221,1908,-67.7,700,,2,"yellow,purple",0,80,True
+1338300,5223,1909,19.5575,700,,4,"red,blue,lawn green,gray0",1,55,True
+1339000,5226,1910,-57.7975,700,,4,"red,blue,yellow,purple",0,65,True
+1339700,5229,1911,-202.99,700,,2,"lawn green,gray0",0,80,True
+1340400,5232,1912,-115.285,700,,4,"red,blue,lawn green,gray0",0,66,True
+1341100,5234,1913,-8.5125,700,,4,"red,blue,yellow,purple",1,63,True
+1341800,5237,1914,33.4825,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,53,True
+1342500,5240,1915,-70.405,700,,2,"yellow,purple",0,82,True
+1343200,5243,1916,-77.5975,700,,2,"red,blue",0,85,True
+1343900,5245,1917,14.6325,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+1344600,5248,1918,-83.0175,700,,2,"lawn green,gray0",0,61,True
+1345300,5251,1919,12.6725,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,61,True
+1346000,5253,1920,-63.92,700,,2,"yellow,purple",0,80,True
+1346700,5256,1921,-73.3225,700,,2,"red,blue",0,75,True
+1347400,5259,1922,7.09,700,,4,"red,blue,yellow,purple",0,76,True
+1348100,5262,1923,8.475,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+1348800,5264,1924,-7.4025,700,,4,"red,blue,lawn green,gray0",0,51,True
+1349500,5267,1925,-79.9425,700,,2,"lawn green,gray0",0,67,True
+1350200,5270,1926,-57.255,700,,2,"red,blue",0,58,True
+1350900,5273,1927,-22.585,700,,4,"red,blue,lawn green,gray0",0,70,True
+1351600,5275,1928,-65.4775,700,,2,"lawn green,gray0",0,69,True
+1352300,5278,1929,11.91,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,48,True
+1353000,5281,1930,14.9375,700,,4,"red,blue,yellow,purple",1,67,True
+1353700,5284,1931,-22.435,700,,4,"lawn green,gray0,yellow,purple",0,82,True
+1354400,5286,1932,-146.7075,700,,2,"yellow,purple",0,77,True
+1355100,5289,1933,-1.05,700,,4,"red,blue,yellow,purple",0,56,True
+1355800,5292,1934,34.915,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,58,True
+1356500,5295,1935,-42.1425,700,,4,"lawn green,gray0,yellow,purple",2,63,True
+1357200,5297,1936,-75.7075,700,,2,"red,blue",0,77,True
+1357900,5300,1937,-104.095,700,,2,"lawn green,gray0",0,78,True
+1358600,5303,1938,-74.2525,700,,2,"yellow,purple",0,75,True
+1359300,5305,1939,-56.6625,700,,4,"red,blue,lawn green,gray0",1,55,True
+1360000,5308,1940,-3.46,700,,4,"lawn green,gray0,yellow,purple",0,64,True
+1360700,5311,1941,-80.7325,700,,2,"red,blue",0,71,True
+1361400,5314,1942,-99.8625,700,,2,"yellow,purple",0,83,True
+1362100,5316,1943,-103.7975,700,,2,"lawn green,gray0",0,81,True
+1362800,5319,1944,-10.7125,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,47,True
+1363500,5322,1945,-0.49,700,,4,"red,blue,yellow,purple",0,76,True
+1364200,5325,1946,-49.41,700,,4,"red,blue,lawn green,gray0",1,64,True
+1364900,5327,1947,-22.2275,700,,4,"lawn green,gray0,yellow,purple",0,93,True
+1365600,5330,1948,-118.485,700,,2,"yellow,purple",0,90,True
+1366300,5333,1949,-81.2425,700,,2,"red,blue",0,83,True
+1367000,5336,1950,-35.225,700,,4,"red,blue,yellow,purple",0,58,True
+1367700,5338,1951,-113.6975,700,,2,"lawn green,gray0",0,81,True
+1368400,5341,1952,25.9,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,44,True
+1369100,5344,1953,3.9,700,,4,"red,blue,lawn green,gray0",0,72,True
+1369800,5346,1954,-0.0325,700,,4,"red,blue,lawn green,gray0",1,71,True
+1370500,5349,1955,-22.39,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+1371200,5352,1956,-83.9275,700,,2,"yellow,purple",0,77,True
+1371900,5355,1957,-90.115,700,,2,"lawn green,gray0",0,70,True
+1372600,5357,1958,-19.86,700,,4,"red,blue,yellow,purple",0,80,True
+1373300,5360,1959,-72.8375,700,,2,"red,blue",0,81,True
+1374000,5363,1960,-31.675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,78,True
+1374700,5366,1961,-13.7575,700,,4,"lawn green,gray0,yellow,purple",0,73,True
+1375400,5368,1962,-34.28,700,,4,"red,blue,lawn green,gray0",2,56,True
+1376100,5371,1963,55.315,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,54,True
+1376800,5374,1964,-100.2825,700,,2,"yellow,purple",0,87,True
+1377500,5377,1965,-42.3025,700,,4,"red,blue,yellow,purple",0,79,True
+1378200,5379,1966,-121.1375,700,,2,"lawn green,gray0",0,85,True
+1378900,5382,1967,-97.3775,700,,2,"red,blue",0,69,True
+1379600,5385,1968,-23.245,700,,4,"red,blue,yellow,purple",0,74,True
+1380300,5387,1969,-77.275,700,,2,"lawn green,gray0",0,82,True
+1381000,5390,1970,-79.0675,700,,2,"yellow,purple",0,69,True
+1381700,5393,1971,-28.835,700,,4,"red,blue,lawn green,gray0",1,66,True
+1382400,5396,1972,24.945,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,58,True
+1383100,5398,1973,-35.4875,700,,4,"lawn green,gray0,yellow,purple",1,57,True
+1383800,5401,1974,-95.4825,700,,2,"red,blue",0,83,True
+1384500,5404,1975,-60.82,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+1385200,5407,1976,-76.8875,700,,2,"red,blue",0,73,True
+1385900,5409,1977,-15.1175,700,,4,"red,blue,yellow,purple",0,53,True
+1386600,5412,1978,-91.8325,700,,2,"yellow,purple",1,63,True
+1387300,5415,1979,-22.4775,700,,4,"red,blue,lawn green,gray0",0,85,True
+1388000,5418,1980,22.4375,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,71,True
+1388700,5420,1981,-72.1175,700,,2,"lawn green,gray0",0,73,True
+1389400,5423,1982,50.8575,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,59,True
+1390100,5426,1983,-11.3025,700,,4,"lawn green,gray0,yellow,purple",1,63,True
+1390800,5428,1984,-31.9075,700,,4,"red,blue,yellow,purple",0,69,True
+1391500,5431,1985,-127.01,700,,2,"lawn green,gray0",0,84,True
+1392200,5434,1986,-50.89,700,,4,"red,blue,lawn green,gray0",0,72,True
+1392900,5437,1987,-66.99,700,,2,"red,blue",0,56,True
+1393600,5439,1988,-98.9575,700,,2,"yellow,purple",0,77,True
+1394300,5442,1989,-0.83,700,,4,"red,blue,lawn green,gray0",0,76,True
+1395000,5445,1990,-115.79,700,,2,"lawn green,gray0",0,88,True
+1395700,5448,1991,-71.3275,700,,2,"red,blue",0,73,True
+1396400,5450,1992,-73.225,700,,2,"yellow,purple",0,82,True
+1397100,5453,1993,-29.0325,700,,4,"red,blue,yellow,purple",0,59,True
+1397800,5456,1994,42.45,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,68,True
+1398500,5459,1995,-44.775,700,,4,"lawn green,gray0,yellow,purple",0,58,True
+1399200,5461,1996,28.31,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+1399900,5464,1997,-80.2225,700,,2,"red,blue",0,67,True
+1400600,5467,1998,13.875,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+1401300,5470,1999,-135.91,700,,2,"lawn green,gray0",0,88,True
+1402000,5472,2000,-61.66,700,,2,"yellow,purple",0,64,True
+1402700,5475,2001,-15.18,700,,4,"red,blue,lawn green,gray0",1,56,True
+1403400,5478,2002,-126.14,700,,4,"red,blue,yellow,purple",0,80,True
+1404100,5480,2003,-30.15,700,,4,"red,blue,yellow,purple",1,64,True
+1404800,5483,2004,-175.9875,700,,2,"yellow,purple",0,69,True
+1405500,5486,2005,-52.055,700,,4,"red,blue,lawn green,gray0",0,66,True
+1406200,5489,2006,-73.26,700,,2,"red,blue",0,72,True
+1406900,5491,2007,-13.305,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,54,True
+1407600,5494,2008,-73.105,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+1408300,5497,2009,-91.96,700,,2,"lawn green,gray0",0,80,True
+1409000,5500,2010,-48.465,700,,4,"lawn green,gray0,yellow,purple",1,62,True
+1409700,5502,2011,-105.1125,700,,2,"lawn green,gray0",0,79,True
+1410400,5505,2012,-92.0525,700,,2,"red,blue",0,79,True
+1411100,5508,2013,-5.915,700,,4,"red,blue,lawn green,gray0",1,58,True
+1411800,5511,2014,51.8025,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,37,True
+1412500,5513,2015,-15.3675,700,,4,"red,blue,yellow,purple",0,53,True
+1413200,5516,2016,-73.33,700,,2,"yellow,purple",0,68,True
+1413900,5519,2017,-37.6125,700,,4,"lawn green,gray0,yellow,purple",0,55,True
+1414600,5521,2018,-66.33,700,,2,"red,blue",0,76,True
+1415300,5524,2019,-92.3725,700,,4,"red,blue,yellow,purple",0,59,True
+1416000,5527,2020,-1.7675,700,,4,"red,blue,lawn green,gray0",0,69,True
+1416700,5530,2021,-64.39,700,,2,"lawn green,gray0",0,72,True
+1417400,5532,2022,-52.585,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,70,True
+1418100,5535,2023,-77.3075,700,,2,"yellow,purple",0,85,True
+1418800,5538,2024,-13.4825,700,,4,"red,blue,yellow,purple",0,55,True
+1419500,5541,2025,59.745,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,58,True
+1420200,5543,2026,-81.22,700,,2,"red,blue",0,84,True
+1420900,5546,2027,-79.3475,700,,2,"yellow,purple",0,69,True
+1421600,5549,2028,5.825,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+1422300,5552,2029,-13.8875,700,,4,"red,blue,lawn green,gray0",0,77,True
+1423000,5554,2030,-92.74,700,,2,"lawn green,gray0",0,72,True
+1423700,5557,2031,-94.93,700,,2,"red,blue",0,88,True
+1424400,5560,2032,33.3125,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,73,True
+1425100,5562,2033,-4.8675,700,,4,"red,blue,yellow,purple",0,77,True
+1425800,5565,2034,3.3775,700,,4,"red,blue,lawn green,gray0",1,59,True
+1426500,5568,2035,-95.74,700,,2,"lawn green,gray0",0,60,True
+1427200,5571,2036,-8.8975,700,,4,"lawn green,gray0,yellow,purple",0,73,True
+1427900,5573,2037,-56.0325,700,,2,"yellow,purple",0,63,True
+1428600,5576,2038,-64.6475,700,,4,"lawn green,gray0,yellow,purple",1,73,True
+1429300,5579,2039,22.305,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,74,True
+1430000,5582,2040,21.5425,700,,4,"red,blue,yellow,purple",0,49,True
+1430700,5584,2041,-68.9275,700,,2,"lawn green,gray0",0,77,True
+1431400,5587,2042,-66.4075,700,,2,"yellow,purple",0,73,True
+1432100,5590,2043,-94.405,700,,4,"red,blue,lawn green,gray0",0,78,True
+1432800,5593,2044,-79.5975,700,,2,"red,blue",0,81,True
+1433500,5595,2045,-72.1025,700,,2,"yellow,purple",0,67,True
+1434200,5598,2046,5.66,700,,4,"red,blue,yellow,purple",0,56,True
+1434900,5601,2047,-16.0375,700,,4,"lawn green,gray0,yellow,purple",0,65,True
+1435600,5603,2048,-1.535,700,,4,"red,blue,lawn green,gray0",0,62,True
+1436300,5606,2049,-90.4275,700,,2,"lawn green,gray0",0,73,True
+1437000,5609,2050,-67.22,700,,2,"red,blue",0,56,True
+1437700,5612,2051,49.95,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+1438400,5614,2052,-79.1475,700,,2,"yellow,purple",0,69,True
+1439100,5617,2053,-92.3975,700,,2,"red,blue",0,81,True
+1439800,5620,2054,-20.14,700,,4,"red,blue,yellow,purple",0,64,True
+1440500,5623,2055,9.6375,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,47,True
+1441200,5625,2056,-121.1825,700,,2,"lawn green,gray0",0,87,True
+1441900,5628,2057,-41.6825,700,,4,"red,blue,lawn green,gray0",1,67,True
+1442600,5631,2058,-116.1425,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+1443300,5634,2059,-89.545,700,,2,"yellow,purple",0,74,True
+1444000,5636,2060,-123.195,700,,2,"red,blue",0,86,True
+1444700,5639,2061,-88.555,700,,2,"lawn green,gray0",1,82,True
+1445400,5642,2062,5.8775,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+1446100,5645,2063,1.6,700,,4,"red,blue,yellow,purple",0,64,True
+1446800,5647,2064,-6.2575,700,,4,"lawn green,gray0,yellow,purple",1,69,True
+1447500,5650,2065,-15.0975,700,,4,"red,blue,lawn green,gray0",0,73,True
+1448200,5653,2066,1.64,700,,4,"lawn green,gray0,yellow,purple",0,84,True
+1448900,5655,2067,43.785,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,54,True
+1449600,5658,2068,-106.9225,700,,2,"yellow,purple",0,67,True
+1450300,5661,2069,-86.02,700,,2,"red,blue",0,76,True
+1451000,5664,2070,-90.5125,700,,2,"lawn green,gray0",0,75,True
+1451700,5666,2071,6.6125,700,,4,"red,blue,yellow,purple",0,61,True
+1452400,5669,2072,10.665,700,,4,"red,blue,lawn green,gray0",1,58,True
+1453100,5672,2073,-28.1975,700,,4,"red,blue,lawn green,gray0",0,73,True
+1453800,5675,2074,-11.65,700,,4,"red,blue,yellow,purple",1,60,True
+1454500,5677,2075,4.34,700,,4,"lawn green,gray0,yellow,purple",0,76,True
+1455200,5680,2076,-72.955,700,,2,"yellow,purple",0,62,True
+1455900,5683,2077,34.6775,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,55,True
+1456600,5686,2078,-90.01,700,,2,"red,blue",0,76,True
+1457300,5688,2079,-76.45,700,,2,"lawn green,gray0",0,72,True
+1458000,5691,2080,2.735,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,58,True
+1458700,5694,2081,-88.295,700,,2,"lawn green,gray0",0,78,True
+1459400,5696,2082,-13.8725,700,,4,"red,blue,lawn green,gray0",0,79,True
+1460100,5699,2083,-13.7525,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+1460800,5702,2084,-40.0275,700,,4,"red,blue,yellow,purple",0,77,True
+1461500,5705,2085,-73.3625,700,,2,"red,blue",0,83,True
+1462200,5707,2086,-108.505,700,,2,"yellow,purple",0,74,True
+1462900,5710,2087,-16.905,700,,4,"red,blue,lawn green,gray0",0,78,True
+1463600,5713,2088,-207.975,700,,2,"lawn green,gray0",0,78,True
+1464300,5716,2089,-27.8475,700,,4,"red,blue,yellow,purple",0,77,True
+1465000,5718,2090,39.39,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,52,True
+1465700,5721,2091,-2.75,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+1466400,5724,2092,-112.8175,700,,2,"red,blue",0,81,True
+1467100,5727,2093,-99.895,700,,2,"yellow,purple",0,74,True
+1467800,5729,2094,-130.165,700,,2,"lawn green,gray0",0,82,True
+1468500,5732,2095,27.3675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,71,True
+1469200,5735,2096,-47.68,700,,4,"red,blue,yellow,purple",0,76,True
+1469900,5737,2097,-112.0775,700,,2,"yellow,purple",0,81,True
+1470600,5740,2098,-38.9125,700,,4,"red,blue,lawn green,gray0",0,75,True
+1471300,5743,2099,-37.9075,700,,4,"lawn green,gray0,yellow,purple",0,57,True
+1472000,5746,2100,-113.0825,700,,2,"red,blue",0,71,True
+1472700,5748,2101,-106.8075,700,,2,"red,blue",0,81,True
+1473400,5751,2102,-38.115,700,,4,"red,blue,lawn green,gray0",0,70,True
+1474100,5754,2103,-14.625,700,,4,"red,blue,yellow,purple",0,70,True
+1474800,5757,2104,-102.135,700,,2,"yellow,purple",0,74,True
+1475500,5759,2105,35.9725,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,49,True
+1476200,5762,2106,-104.1575,700,,2,"lawn green,gray0",0,85,True
+1476900,5765,2107,-19.7175,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+1477600,5768,2108,-32.525,700,,4,"red,blue,lawn green,gray0",1,66,True
+1478300,5770,2109,-113.9325,700,,2,"red,blue",0,99,True
+1479000,5773,2110,-32.52,700,,4,"red,blue,yellow,purple",0,76,True
+1479700,5776,2111,-82.8775,700,,2,"lawn green,gray0",0,61,True
+1480400,5778,2112,30.4675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,71,True
+1481100,5781,2113,-14.7325,700,,4,"lawn green,gray0,yellow,purple",1,51,True
+1481800,5784,2114,-107.53,700,,2,"yellow,purple",0,84,True
+1482500,5787,2115,17.4475,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+1483200,5789,2116,-87.6375,700,,2,"lawn green,gray0",0,77,True
+1483900,5792,2117,-90.6725,700,,2,"yellow,purple",0,87,True
+1484600,5795,2118,-103.495,700,,2,"red,blue",0,82,True
+1485300,5798,2119,-25.8975,700,,4,"red,blue,yellow,purple",0,85,True
+1486000,5800,2120,-15.5875,700,,4,"red,blue,lawn green,gray0",0,73,True
+1486700,5803,2121,0.3075,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+1487400,5806,2122,-105.1475,700,,2,"lawn green,gray0",0,81,True
+1488100,5809,2123,-94.4925,700,,2,"red,blue",0,79,True
+1488800,5811,2124,-83.8775,700,,2,"yellow,purple",0,73,True
+1489500,5814,2125,-14.2225,700,,4,"red,blue,lawn green,gray0",0,71,True
+1490200,5817,2126,-5.22,700,,4,"red,blue,yellow,purple",0,76,True
+1490900,5820,2127,-7.92,700,,4,"lawn green,gray0,yellow,purple",0,64,True
+1491600,5822,2128,20.8975,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+1492300,5825,2129,38.7225,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,65,True
+1493000,5828,2130,-80.8375,700,,2,"lawn green,gray0",0,65,True
+1493700,5830,2131,-78.35,700,,2,"red,blue",0,88,True
+1494400,5833,2132,-107.8675,700,,2,"yellow,purple",0,85,True
+1495100,5836,2133,-48.6,700,,4,"red,blue,lawn green,gray0",0,68,True
+1495800,5839,2134,-35.77,700,,4,"lawn green,gray0,yellow,purple",0,64,True
+1496500,5841,2135,-56.2725,700,,4,"red,blue,yellow,purple",0,63,True
+1497200,5844,2136,-77.765,700,,4,"red,blue,yellow,purple",0,82,True
+1497900,5847,2137,-1.6,700,,4,"lawn green,gray0,yellow,purple",0,72,True
+1498600,5850,2138,-132.3975,700,,2,"yellow,purple",0,101,True
+1499300,5852,2139,36.2675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+1500000,5855,2140,-94.63,700,,4,"red,blue,lawn green,gray0",0,76,True
+1500700,5858,2141,-84.7575,700,,2,"lawn green,gray0",0,81,True
+1501400,5861,2142,-94.895,700,,2,"red,blue",0,82,True
+1502100,5863,2143,-110.295,700,,2,"red,blue",0,94,True
+1502800,5866,2144,19.2975,700,,6,"red,blue,lawn green,gray0,yellow,purple",3,55,True
+1503500,5869,2145,-44.0025,700,,4,"red,blue,yellow,purple",0,59,True
+1504200,5871,2146,-33.875,700,,4,"red,blue,lawn green,gray0",0,74,True
+1504900,5874,2147,-7.47,700,,4,"lawn green,gray0,yellow,purple",1,60,True
+1505600,5877,2148,-92.3225,700,,2,"lawn green,gray0",0,67,True
+1506300,5880,2149,-111.4275,700,,2,"yellow,purple",0,81,True
+1507000,5882,2150,14.965,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+1507700,5885,2151,-103.065,700,,2,"red,blue",1,82,True
+1508400,5888,2152,-94.2875,700,,2,"yellow,purple",0,77,True
+1509100,5891,2153,-87.435,700,,2,"lawn green,gray0",0,74,True
+1509800,5893,2154,66.315,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,46,True
+1510500,5896,2155,-11.52,700,,4,"red,blue,lawn green,gray0",0,64,True
+1511200,5899,2156,-31.055,700,,4,"red,blue,yellow,purple",0,70,True
+1511900,5902,2157,-8.16,700,,4,"red,blue,yellow,purple",0,68,True
+1512600,5904,2158,-84.1275,700,,2,"yellow,purple",0,69,True
+1513300,5907,2159,-28.5075,700,,4,"lawn green,gray0,yellow,purple",0,65,True
+1514000,5910,2160,-97.7975,700,,2,"red,blue",0,85,True
+1514700,5912,2161,7.9275,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,59,True
+1515400,5915,2162,-23.2425,700,,4,"red,blue,lawn green,gray0",0,55,True
+1516100,5918,2163,-110.8175,700,,2,"lawn green,gray0",0,73,True
+1516800,5921,2164,-7.98,700,,4,"lawn green,gray0,yellow,purple",0,76,True
+1517500,5923,2165,-49.76,700,,4,"red,blue,lawn green,gray0",0,80,True
+1518200,5926,2166,-112.885,700,,2,"lawn green,gray0",1,70,True
+1518900,5929,2167,-100.805,700,,2,"yellow,purple",0,70,True
+1519600,5932,2168,-85.39,700,,2,"red,blue",0,76,True
+1520300,5934,2169,52.2675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,55,True
+1521000,5937,2170,-14.4925,700,,4,"red,blue,yellow,purple",0,67,True
+1521700,5940,2171,5.5225,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,53,True
+1522400,5943,2172,-40.1875,700,,4,"red,blue,yellow,purple",0,69,True
+1523100,5945,2173,-8.2425,700,,4,"lawn green,gray0,yellow,purple",1,59,True
+1523800,5948,2174,-71.27,700,,2,"lawn green,gray0",0,64,True
+1524500,5951,2175,-98.4625,700,,2,"yellow,purple",0,75,True
+1525200,5953,2176,-94.6575,700,,2,"red,blue",0,85,True
+1525900,5956,2177,-145.195,700,,4,"red,blue,lawn green,gray0",0,66,True
+1526600,5959,2178,-22.6975,700,,4,"lawn green,gray0,yellow,purple",1,69,True
+1527300,5962,2179,-82.9075,700,,2,"red,blue",1,85,True
+1528000,5964,2180,-49.9925,700,,4,"red,blue,yellow,purple",0,63,True
+1528700,5967,2181,2.4375,700,,4,"red,blue,lawn green,gray0",0,71,True
+1529400,5970,2182,24.0075,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,51,True
+1530100,5973,2183,-72.7875,700,,2,"lawn green,gray0",0,73,True
+1530800,5975,2184,-69.1375,700,,2,"yellow,purple",0,69,True
+1531500,5978,2185,-29.685,700,,4,"red,blue,yellow,purple",1,66,True
+1532200,5981,2186,-48.1975,700,,4,"lawn green,gray0,yellow,purple",0,77,True
+1532900,5984,2187,-76.49,700,,2,"red,blue",0,80,True
+1533600,5986,2188,-88.49,700,,2,"lawn green,gray0",0,68,True
+1534300,5989,2189,-17.0375,700,,4,"red,blue,lawn green,gray0",0,77,True
+1535000,5992,2190,-79.605,700,,2,"yellow,purple",0,74,True
+1535700,5995,2191,49.5325,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,53,True
+1536400,5997,2192,-17.685,700,,4,"red,blue,lawn green,gray0",0,50,True
+1537100,6000,2193,-91.29,700,,2,"red,blue",0,76,True
+1537800,6003,2194,5.015,700,,4,"red,blue,yellow,purple",0,78,True
+1538500,6005,2195,50.59,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,56,True
+1539200,6008,2196,1.1175,700,,4,"lawn green,gray0,yellow,purple",0,51,True
+1539900,6011,2197,-84.7475,700,,2,"lawn green,gray0",0,69,True
+1540600,6014,2198,-110.16,700,,2,"yellow,purple",0,88,True
+1541300,6016,2199,-18.86,700,,4,"red,blue,yellow,purple",1,68,True
+1542000,6019,2200,-96.335,700,,2,"yellow,purple",0,82,True
+1542700,6022,2201,-74.61,700,,2,"lawn green,gray0",0,72,True
+1543400,6025,2202,-90.125,700,,2,"red,blue",0,78,True
+1544100,6027,2203,-18.25,700,,4,"lawn green,gray0,yellow,purple",0,76,True
+1544800,6030,2204,12.525,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,62,True
+1545500,6033,2205,-2.9975,700,,4,"red,blue,lawn green,gray0",0,65,True
+1546200,6036,2206,-35.73,700,,4,"red,blue,yellow,purple",0,68,True
+1546900,6038,2207,-27.9375,700,,4,"red,blue,lawn green,gray0",0,65,True
+1547600,6041,2208,14.4925,700,,4,"lawn green,gray0,yellow,purple",0,57,True
+1548300,6044,2209,-107.6725,700,,2,"yellow,purple",0,83,True
+1549000,6046,2210,-111.8675,700,,2,"red,blue",0,97,True
+1549700,6049,2211,-7.8325,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,59,True
+1550400,6052,2212,-77.3,700,,2,"lawn green,gray0",0,72,True
+1551100,6055,2213,-95.29,700,,2,"yellow,purple",0,88,True
+1551800,6057,2214,-108.915,700,,2,"lawn green,gray0",0,78,True
+1552500,6060,2215,-16.2,700,,4,"red,blue,lawn green,gray0",1,68,True
+1553200,6063,2216,-18.1925,700,,4,"red,blue,yellow,purple",0,87,True
+1553900,6066,2217,-131.4075,700,,2,"red,blue",0,93,True
+1554600,6068,2218,0.245,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+1555300,6071,2219,48.3925,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,77,True
+1556000,6074,2220,-96.39,700,,2,"yellow,purple",0,64,True
+1556700,6077,2221,-103.985,700,,2,"lawn green,gray0",0,74,True
+1557400,6079,2222,36.9975,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+1558100,6082,2223,4.7,700,,4,"red,blue,lawn green,gray0",0,60,True
+1558800,6085,2224,-120.2825,700,,2,"red,blue",0,79,True
+1559500,6087,2225,-25.5125,700,,4,"red,blue,yellow,purple",0,71,True
+1560200,6090,2226,-8.3325,700,,4,"lawn green,gray0,yellow,purple",0,59,True
+1560900,6093,2227,-129.5975,700,,2,"red,blue",0,93,True
+1561600,6096,2228,6.43,700,,4,"red,blue,lawn green,gray0",0,68,True
+1562300,6098,2229,-16.3075,700,,4,"red,blue,yellow,purple",0,73,True
+1563000,6101,2230,32.175,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,58,True
+1563700,6104,2231,-30.1625,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+1564400,6107,2232,-131.0675,700,,2,"yellow,purple",0,85,True
+1565100,6109,2233,-118.7275,700,,2,"lawn green,gray0",0,85,True
+1565800,6112,2234,6.1025,700,,4,"lawn green,gray0,yellow,purple",1,61,True
+1566500,6115,2235,-105.2925,700,,2,"red,blue",0,83,True
+1567200,6118,2236,-137.47,700,,4,"red,blue,lawn green,gray0",0,60,True
+1567900,6120,2237,-99.46,700,,2,"lawn green,gray0",0,72,True
+1568600,6123,2238,57.8875,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,59,True
+1569300,6126,2239,-87.3175,700,,4,"red,blue,yellow,purple",1,65,True
+1570000,6128,2240,-88.855,700,,2,"yellow,purple",0,82,True
+1570700,6131,2241,-66.49,700,,4,"red,blue,lawn green,gray0",0,72,True
+1571400,6134,2242,-110.9925,700,,2,"yellow,purple",0,79,True
+1572100,6137,2243,-48.25,700,,4,"red,blue,yellow,purple",0,68,True
+1572800,6139,2244,5.9225,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+1573500,6142,2245,-106.51,700,,2,"lawn green,gray0",0,76,True
+1574200,6145,2246,-116.9175,700,,2,"red,blue",0,97,True
+1574900,6148,2247,35.65,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,56,True
+1575600,6150,2248,-60.4775,700,,4,"red,blue,yellow,purple",0,57,True
+1576300,6153,2249,-98.245,700,,2,"red,blue",0,78,True
+1577000,6156,2250,-129.37,700,,2,"yellow,purple",0,88,True
+1577700,6159,2251,-73.7375,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,57,True
+1578400,6161,2252,-6.5025,700,,4,"red,blue,lawn green,gray0",0,79,True
+1579100,6164,2253,-7.395,700,,4,"lawn green,gray0,yellow,purple",0,78,True
+1579800,6167,2254,-158.5775,700,,2,"lawn green,gray0",0,77,True
+1580500,6170,2255,-90.3625,700,,2,"lawn green,gray0",0,71,True
+1581200,6172,2256,1.875,700,,4,"lawn green,gray0,yellow,purple",1,70,True
+1581900,6175,2257,30.1325,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,57,True
+1582600,6178,2258,0.8975,700,,4,"red,blue,lawn green,gray0",1,63,True
+1583300,6180,2259,-99.3375,700,,2,"yellow,purple",0,73,True
+1584000,6183,2260,-75.9975,700,,2,"red,blue",0,89,True
+1584700,6186,2261,-21.7275,700,,4,"red,blue,yellow,purple",0,81,True
+1585400,6189,2262,-89.275,700,,2,"lawn green,gray0",0,78,True
+1586100,6191,2263,-100.3875,700,,2,"yellow,purple",0,85,True
+1586800,6194,2264,-120.14,700,,2,"red,blue",0,88,True
+1587500,6197,2265,-42.49,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,64,True
+1588200,6200,2266,29.625,700,,4,"lawn green,gray0,yellow,purple",1,54,True
+1588900,6202,2267,-17.445,700,,4,"red,blue,yellow,purple",0,70,True
+1589600,6205,2268,-38.705,700,,4,"red,blue,lawn green,gray0",0,78,True
+1590300,6208,2269,-26.8675,700,,4,"lawn green,gray0,yellow,purple",0,49,True
+1591000,6211,2270,-94.81,700,,2,"yellow,purple",0,68,True
+1591700,6213,2271,-4.025,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,50,True
+1592400,6216,2272,-33.74,700,,4,"red,blue,yellow,purple",0,68,True
+1593100,6219,2273,-15.11,700,,4,"red,blue,lawn green,gray0",0,72,True
+1593800,6221,2274,-122.66,700,,2,"red,blue",0,96,True
+1594500,6224,2275,-72.91,700,,2,"lawn green,gray0",0,72,True
+1595200,6227,2276,9.24,700,,4,"red,blue,yellow,purple",0,52,True
+1595900,6230,2277,32.7525,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,53,True
+1596600,6232,2278,-101.23,700,,2,"yellow,purple",0,72,True
+1597300,6235,2279,-63.985,700,,2,"lawn green,gray0",0,62,True
+1598000,6238,2280,10.4775,700,,4,"lawn green,gray0,yellow,purple",1,67,True
+1598700,6241,2281,-122.5175,700,,2,"red,blue",1,57,True
+1599400,6243,2282,12.9625,700,,4,"red,blue,lawn green,gray0",1,69,True
+1600100,6246,2283,-83.24,700,,2,"yellow,purple",0,68,True
+1600800,6249,2284,-69.2875,700,,2,"lawn green,gray0",0,53,True
+1601500,6252,2285,-20.405,700,,4,"red,blue,yellow,purple",0,70,True
+1602200,6254,2286,-25.7025,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+1602900,6257,2287,7.0325,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,53,True
+1603600,6260,2288,-90.4125,700,,2,"red,blue",0,79,True
+1604300,6262,2289,-23.155,700,,4,"red,blue,lawn green,gray0",0,70,True
+1605000,6265,2290,-57.425,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+1605700,6268,2291,-23.7075,700,,4,"red,blue,yellow,purple",0,65,True
+1606400,6271,2292,-94.3575,700,,2,"yellow,purple",0,77,True
+1607100,6273,2293,-70.825,700,,2,"red,blue",1,70,True
+1607800,6276,2294,-77.5975,700,,2,"lawn green,gray0",0,73,True
+1608500,6279,2295,-9.585,700,,4,"red,blue,lawn green,gray0",0,78,True
+1609200,6282,2296,-5.0025,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+1609900,6284,2297,-120.3375,700,,2,"red,blue",0,77,True
+1610600,6287,2298,-35.8225,700,,4,"lawn green,gray0,yellow,purple",0,63,True
+1611300,6290,2299,-79.1675,700,,2,"yellow,purple",0,81,True
+1612000,6293,2300,-120.645,700,,2,"lawn green,gray0",0,94,True
+1612700,6295,2301,12.3,700,,4,"red,blue,yellow,purple",1,56,True
+1613400,6298,2302,-39.59,700,,4,"red,blue,lawn green,gray0",0,72,True
+1614100,6301,2303,8.8975,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,55,True
+1614800,6303,2304,-16.12,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,56,True
+1615500,6306,2305,-10.4275,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+1616200,6309,2306,-72.8125,700,,2,"lawn green,gray0",1,59,True
+1616900,6312,2307,-101.5475,700,,2,"red,blue",0,85,True
+1617600,6314,2308,-22.7825,700,,4,"red,blue,lawn green,gray0",0,99,True
+1618300,6317,2309,-82.02,700,,2,"yellow,purple",0,72,True
+1619000,6320,2310,-62.48,700,,4,"red,blue,yellow,purple",1,68,True
+1619700,6323,2311,-37.485,700,,4,"red,blue,yellow,purple",1,62,True
+1620400,6325,2312,34.53,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,64,True
+1621100,6328,2313,-20.235,700,,4,"lawn green,gray0,yellow,purple",1,66,True
+1621800,6331,2314,-369.735,700,,2,"red,blue",0,66,True
+1622500,6334,2315,1.6,700,,4,"red,blue,lawn green,gray0",0,72,True
+1623200,6336,2316,-80.22,700,,2,"lawn green,gray0",0,72,True
+1623900,6339,2317,-108.3275,700,,2,"yellow,purple",0,85,True
+1624600,6342,2318,-23.0875,700,,4,"lawn green,gray0,yellow,purple",1,49,True
+1625300,6345,2319,-18.2125,700,,4,"red,blue,lawn green,gray0",0,67,True
+1626000,6347,2320,-60.3975,700,,4,"red,blue,yellow,purple",0,65,True
+1626700,6350,2321,-135.6,700,,2,"red,blue",0,100,True
+1627400,6353,2322,-127.855,700,,2,"lawn green,gray0",0,78,True
+1628100,6355,2323,22.14,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,76,True
+1628800,6358,2324,-88.7175,700,,2,"yellow,purple",0,81,True
+1629500,6361,2325,-95.165,700,,2,"yellow,purple",0,86,True
+1630200,6364,2326,-120.2125,700,,2,"lawn green,gray0",0,91,True
+1630900,6366,2327,-25.55,700,,4,"red,blue,yellow,purple",0,68,True
+1631600,6369,2328,24.8275,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,47,True
+1632300,6372,2329,10.5725,700,,4,"lawn green,gray0,yellow,purple",0,77,True
+1633000,6375,2330,-126.385,700,,2,"red,blue",0,94,True
+1633700,6377,2331,-16.1425,700,,4,"red,blue,lawn green,gray0",1,67,True
+1634400,6380,2332,-16.065,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+1635100,6383,2333,18.105,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,50,True
+1635800,6386,2334,-43.1225,700,,4,"red,blue,lawn green,gray0",0,71,True
+1636500,6388,2335,-25.0425,700,,4,"red,blue,yellow,purple",0,59,True
+1637200,6391,2336,-129.3675,700,,2,"red,blue",0,105,True
+1637900,6394,2337,-106.5925,700,,2,"yellow,purple",0,83,True
+1638600,6396,2338,-139.97,700,,2,"lawn green,gray0",0,68,True
+1639300,6399,2339,-129.235,700,,2,"yellow,purple",0,94,True
+1640000,6402,2340,-51.185,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+1640700,6405,2341,-135.205,700,,2,"red,blue",1,62,True
+1641400,6407,2342,-88.0975,700,,2,"lawn green,gray0",0,61,True
+1642100,6410,2343,-80.945,700,,4,"red,blue,lawn green,gray0",0,62,True
+1642800,6413,2344,-2.5125,700,,4,"red,blue,yellow,purple",0,79,True
+1643500,6416,2345,-1.2325,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,67,True
+1644200,6418,2346,-95.29,700,,2,"yellow,purple",0,76,True
+1644900,6421,2347,22.8775,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,59,True
+1645600,6424,2348,-6.19,700,,4,"red,blue,lawn green,gray0",1,64,True
+1646300,6427,2349,-138.3425,700,,2,"red,blue",0,99,True
+1647000,6429,2350,-43.8475,700,,4,"lawn green,gray0,yellow,purple",0,73,True
+1647700,6432,2351,-78.255,700,,4,"red,blue,yellow,purple",0,62,True
+1648400,6435,2352,-146.405,700,,2,"lawn green,gray0",1,74,True
+1649100,6437,2353,-70.4975,700,,4,"red,blue,lawn green,gray0",0,65,True
+1649800,6440,2354,-112.47,700,,2,"red,blue",1,68,True
+1650500,6443,2355,-24.82,700,,4,"lawn green,gray0,yellow,purple",0,52,True
+1651200,6446,2356,-79.5,700,,2,"yellow,purple",0,68,True
+1651900,6448,2357,-8.3925,700,,4,"red,blue,yellow,purple",1,67,True
+1652600,6451,2358,-32.5125,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,55,True
+1653300,6454,2359,-92.2975,700,,2,"lawn green,gray0",0,77,True
+1654000,6457,2360,-86.62,700,,2,"lawn green,gray0",0,80,True
+1654700,6459,2361,-12.68,700,,4,"red,blue,yellow,purple",1,40,True
+1655400,6462,2362,9.125,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+1656100,6465,2363,-121.7025,700,,4,"red,blue,lawn green,gray0",1,55,True
+1656800,6468,2364,-89.2325,700,,2,"yellow,purple",0,71,True
+1657500,6470,2365,1.585,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,54,True
+1658200,6473,2366,-73.9875,700,,2,"red,blue",1,61,True
+1658900,6476,2367,-54.29,700,,4,"red,blue,yellow,purple",0,60,True
+1659600,6478,2368,-23.8525,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,59,True
+1660300,6481,2369,-83.3125,700,,2,"yellow,purple",0,71,True
+1661000,6484,2370,-73.365,700,,4,"lawn green,gray0,yellow,purple",0,54,True
+1661700,6487,2371,-83.3425,700,,4,"red,blue,lawn green,gray0",0,75,True
+1662400,6489,2372,-197.82,700,,2,"red,blue",1,76,True
+1663100,6492,2373,-93.55,700,,2,"lawn green,gray0",0,80,True
+1663800,6495,2374,-72.53,700,,2,"lawn green,gray0",0,72,True
+1664500,6498,2375,-6.2775,700,,4,"red,blue,lawn green,gray0",0,69,True
+1665200,6500,2376,-96.3975,700,,4,"red,blue,yellow,purple",0,77,True
+1665900,6503,2377,-84.6925,700,,2,"yellow,purple",0,71,True
+1666600,6506,2378,-46.12,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,64,True
+1667300,6509,2379,-28.1325,700,,4,"lawn green,gray0,yellow,purple",1,63,True
+1668000,6511,2380,-99.595,700,,2,"red,blue",0,74,True
+1668700,6514,2381,-65.1775,700,,2,"red,blue",0,69,True
+1669400,6517,2382,-84.915,700,,2,"yellow,purple",0,78,True
+1670100,6520,2383,-99.5975,700,,2,"lawn green,gray0",0,81,True
+1670800,6522,2384,11.7925,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,53,True
+1671500,6525,2385,-82.3775,700,,4,"red,blue,yellow,purple",0,61,True
+1672200,6528,2386,-14.2825,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+1672900,6530,2387,-8.565,700,,4,"red,blue,lawn green,gray0",0,62,True
+1673600,6533,2388,-25.3425,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+1674300,6536,2389,-108.1575,700,,2,"red,blue",0,85,True
+1675000,6539,2390,-26.715,700,,4,"red,blue,lawn green,gray0",0,62,True
+1675700,6541,2391,-45.63,700,,4,"red,blue,yellow,purple",1,64,True
+1676400,6544,2392,-107.2075,700,,2,"yellow,purple",0,81,True
+1677100,6547,2393,-100.3825,700,,2,"lawn green,gray0",0,87,True
+1677800,6550,2394,11.4075,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,55,True
+1678500,6552,2395,-82.4925,700,,2,"lawn green,gray0",0,79,True
+1679200,6555,2396,-88.745,700,,2,"red,blue",0,86,True
+1679900,6558,2397,3.195,700,,4,"lawn green,gray0,yellow,purple",0,70,True
+1680600,6561,2398,-26.63,700,,4,"red,blue,yellow,purple",0,72,True
+1681300,6563,2399,-11.0825,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,59,True
+1682000,6566,2400,-106.08,700,,2,"yellow,purple",0,80,True
+1682700,6569,2401,1.0375,700,,4,"red,blue,lawn green,gray0",0,75,True
+1683400,6571,2402,-28.465,700,,4,"red,blue,yellow,purple",0,70,True
+1684100,6574,2403,-11.7125,700,,4,"red,blue,lawn green,gray0",0,55,True
+1684800,6577,2404,-104.025,700,,2,"yellow,purple",0,82,True
+1685500,6580,2405,-38.815,700,,4,"lawn green,gray0,yellow,purple",0,78,True
+1686200,6582,2406,-83.515,700,,2,"lawn green,gray0",0,78,True
+1686900,6585,2407,-304.055,700,,2,"red,blue",1,66,True
+1687600,6588,2408,-29.75,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,68,True
+1688300,6591,2409,-11.195,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,42,True
+1689000,6593,2410,-20.21,700,,4,"lawn green,gray0,yellow,purple",0,72,True
+1689700,6596,2411,-87.6675,700,,2,"yellow,purple",0,81,True
+1690400,6599,2412,-97.365,700,,2,"lawn green,gray0",0,74,True
+1691100,6602,2413,-19.2925,700,,4,"red,blue,yellow,purple",1,67,True
+1691800,6604,2414,-123.16,700,,2,"red,blue",0,88,True
+1692500,6607,2415,-12.3275,700,,4,"red,blue,lawn green,gray0",0,81,True
+1693200,6610,2416,58.555,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,42,True
+1693900,6612,2417,-96.1675,700,,2,"red,blue",1,65,True
+1694600,6615,2418,-7.665,700,,4,"lawn green,gray0,yellow,purple",0,58,True
+1695300,6618,2419,-107.2225,700,,2,"lawn green,gray0",0,75,True
+1696000,6621,2420,-107.155,700,,4,"red,blue,yellow,purple",0,70,True
+1696700,6623,2421,-112.055,700,,2,"yellow,purple",0,86,True
+1697400,6626,2422,-80.365,700,,4,"red,blue,lawn green,gray0",1,62,True
+1698100,6629,2423,-123.2375,700,,2,"red,blue",0,85,True
+1698800,6632,2424,-64.5025,700,,4,"lawn green,gray0,yellow,purple",0,59,True
+1699500,6634,2425,-101.615,700,,2,"lawn green,gray0",0,82,True
+1700200,6637,2426,32.8525,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,57,True
+1700900,6640,2427,-53.8025,700,,4,"red,blue,yellow,purple",0,71,True
+1701600,6643,2428,-10.5275,700,,4,"red,blue,lawn green,gray0",0,73,True
+1702300,6645,2429,-91.3075,700,,2,"yellow,purple",0,65,True
+1703000,6648,2430,4.175,700,,4,"red,blue,yellow,purple",0,58,True
+1703700,6651,2431,-90.8775,700,,2,"lawn green,gray0",0,77,True
+1704400,6653,2432,-75.765,700,,2,"yellow,purple",0,66,True
+1705100,6656,2433,-19.155,700,,4,"lawn green,gray0,yellow,purple",0,78,True
+1705800,6659,2434,-11.0375,700,,4,"red,blue,lawn green,gray0",0,61,True
+1706500,6662,2435,-90.6925,700,,2,"red,blue",0,75,True
+1707200,6664,2436,45.375,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,50,True
+1707900,6667,2437,-20.3725,700,,4,"red,blue,yellow,purple",0,83,True
+1708600,6670,2438,-73.0675,700,,2,"lawn green,gray0",0,73,True
+1709300,6673,2439,-102.12,700,,2,"yellow,purple",0,80,True
+1710000,6675,2440,8.295,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+1710700,6678,2441,-45.5575,700,,4,"red,blue,lawn green,gray0",0,85,True
+1711400,6681,2442,-115.2175,700,,2,"red,blue",0,97,True
+1712100,6684,2443,48.1125,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,49,True
+1712800,6686,2444,-110.8325,700,,2,"red,blue",1,63,True
+1713500,6689,2445,-32.885,700,,4,"red,blue,lawn green,gray0",0,70,True
+1714200,6692,2446,41.3825,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,65,True
+1714900,6695,2447,-40.8425,700,,4,"red,blue,yellow,purple",0,79,True
+1715600,6697,2448,-18.1575,700,,4,"lawn green,gray0,yellow,purple",1,61,True
+1716300,6700,2449,-91.5325,700,,2,"lawn green,gray0",0,83,True
+1717000,6703,2450,-110.1275,700,,2,"yellow,purple",0,85,True
+1717700,6705,2451,-73.1,700,,2,"yellow,purple",0,64,True
+1718400,6708,2452,-95.5925,700,,2,"lawn green,gray0",0,79,True
+1719100,6711,2453,0.8625,700,,4,"lawn green,gray0,yellow,purple",0,61,True
+1719800,6714,2454,-5.7425,700,,4,"red,blue,yellow,purple",0,63,True
+1720500,6716,2455,-8.7325,700,,4,"red,blue,lawn green,gray0",1,71,True
+1721200,6719,2456,7.6925,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,45,True
+1721900,6722,2457,-109.6025,700,,2,"red,blue",1,75,True
+1722600,6725,2458,-140.9325,700,,4,"red,blue,yellow,purple",1,63,True
+1723300,6727,2459,-18.225,700,,4,"red,blue,lawn green,gray0",1,70,True
+1724000,6730,2460,-1.0075,700,,4,"lawn green,gray0,yellow,purple",0,57,True
+1724700,6733,2461,-111.37,700,,2,"red,blue",0,80,True
+1725400,6736,2462,-49.4425,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,63,True
+1726100,6738,2463,-105.41,700,,2,"yellow,purple",0,88,True
+1726800,6741,2464,-87.2325,700,,2,"lawn green,gray0",0,75,True
+1727500,6744,2465,-116.6525,700,,2,"yellow,purple",0,87,True
+1728200,6746,2466,-19.7775,700,,4,"lawn green,gray0,yellow,purple",0,61,True
+1728900,6749,2467,-100.6825,700,,2,"lawn green,gray0",0,75,True
+1729600,6752,2468,-121.65,700,,2,"red,blue",0,88,True
+1730300,6755,2469,-63.2075,700,,4,"red,blue,lawn green,gray0",0,69,True
+1731000,6757,2470,-27.4525,700,,4,"red,blue,yellow,purple",1,59,True
+1731700,6760,2471,27.055,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,46,True
+1732400,6763,2472,-101.4525,700,,4,"lawn green,gray0,yellow,purple",0,63,True
+1733100,6766,2473,-52.93,700,,4,"red,blue,lawn green,gray0",0,88,True
+1733800,6768,2474,-101.8325,700,,2,"red,blue",0,79,True
+1734500,6771,2475,5.1075,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,55,True
+1735200,6774,2476,-126.2225,700,,2,"yellow,purple",0,87,True
+1735900,6777,2477,-108.0,700,,2,"lawn green,gray0",0,80,True
+1736600,6779,2478,-1.3875,700,,4,"red,blue,yellow,purple",0,69,True
+1737300,6782,2479,-123.99,700,,2,"red,blue",0,76,True
+1738000,6785,2480,46.98,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,64,True
+1738700,6787,2481,-24.9,700,,4,"red,blue,yellow,purple",0,80,True
+1739400,6790,2482,-87.395,700,,2,"lawn green,gray0",0,70,True
+1740100,6793,2483,-11.6025,700,,4,"red,blue,lawn green,gray0",0,75,True
+1740800,6796,2484,-198.72,700,,2,"yellow,purple",0,80,True
+1741500,6798,2485,-15.89,700,,4,"lawn green,gray0,yellow,purple",0,60,True
+1742200,6801,2486,-7.85,700,,4,"red,blue,yellow,purple",1,72,True
+1742900,6804,2487,-9.1325,700,,4,"lawn green,gray0,yellow,purple",0,79,True
+1743600,6807,2488,27.2525,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,45,True
+1744300,6809,2489,-102.035,700,,2,"red,blue",0,78,True
+1745000,6812,2490,-4.5225,700,,4,"red,blue,lawn green,gray0",0,67,True
+1745700,6815,2491,-116.08,700,,2,"lawn green,gray0",0,80,True
+1746400,6818,2492,-86.5275,700,,2,"yellow,purple",0,73,True
+1747100,6820,2493,-4.5425,700,,4,"red,blue,lawn green,gray0",0,75,True
+1747800,6823,2494,-106.3725,700,,2,"red,blue",0,87,True
+1748500,6826,2495,-87.8325,700,,2,"lawn green,gray0",0,79,True
+1749200,6828,2496,-9.955,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+1749900,6831,2497,-109.9,700,,2,"yellow,purple",0,96,True
+1750600,6834,2498,51.82,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,60,True
+1751300,6837,2499,-12.025,700,,4,"red,blue,yellow,purple",0,78,True
+1752000,6839,2500,-119.84,700,,2,"red,blue",0,80,True
+1752700,6842,2501,-36.96,700,,4,"red,blue,lawn green,gray0",0,76,True
+1753400,6845,2502,-105.9475,700,,2,"lawn green,gray0",0,81,True
+1754100,6848,2503,-3.7375,700,,4,"red,blue,yellow,purple",0,49,True
+1754800,6850,2504,-129.6075,700,,2,"yellow,purple",0,93,True
+1755500,6853,2505,24.4075,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,63,True
+1756200,6856,2506,-2.9275,700,,4,"lawn green,gray0,yellow,purple",1,57,True
+1756900,6859,2507,-100.4975,700,,2,"red,blue",0,73,True
+1757600,6861,2508,-84.8475,700,,2,"lawn green,gray0",1,57,True
+1758300,6864,2509,-17.3425,700,,4,"red,blue,yellow,purple",0,63,True
+1759000,6867,2510,-10.8925,700,,4,"lawn green,gray0,yellow,purple",0,83,True
+1759700,6870,2511,-45.6375,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,61,True
+1760400,6872,2512,-125.605,700,,2,"yellow,purple",0,94,True
+1761100,6875,2513,-18.9075,700,,4,"red,blue,lawn green,gray0",0,53,True
+1761800,6878,2514,-79.9975,700,,2,"lawn green,gray0",0,73,True
+1762500,6880,2515,-89.72,700,,2,"red,blue",0,76,True
+1763200,6883,2516,50.8775,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,55,True
+1763900,6886,2517,6.6,700,,4,"red,blue,lawn green,gray0",0,76,True
+1764600,6889,2518,-40.445,700,,4,"red,blue,yellow,purple",0,78,True
+1765300,6891,2519,-1.7875,700,,4,"lawn green,gray0,yellow,purple",0,65,True
+1766000,6894,2520,-117.1725,700,,2,"yellow,purple",0,95,True
+1766700,6897,2521,-127.8875,700,,2,"yellow,purple",0,97,True
+1767400,6900,2522,-120.25,700,,2,"red,blue",0,80,True
+1768100,6902,2523,-99.35,700,,2,"lawn green,gray0",0,80,True
+1768800,6905,2524,-22.975,700,,4,"lawn green,gray0,yellow,purple",0,58,True
+1769500,6908,2525,38.1725,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,41,True
+1770200,6911,2526,-18.485,700,,4,"red,blue,lawn green,gray0",0,62,True
+1770900,6913,2527,8.6825,700,,4,"red,blue,yellow,purple",1,61,True
+1771600,6916,2528,32.47,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+1772300,6919,2529,-111.0775,700,,2,"yellow,purple",0,97,True
+1773000,6921,2530,-93.43,700,,2,"lawn green,gray0",0,76,True
+1773700,6924,2531,-106.8875,700,,2,"red,blue",1,65,True
+1774400,6927,2532,-97.1275,700,,4,"red,blue,yellow,purple",0,69,True
+1775100,6930,2533,-11.6925,700,,4,"lawn green,gray0,yellow,purple",0,67,True
+1775800,6932,2534,20.5375,700,,4,"red,blue,lawn green,gray0",0,71,True
+1776500,6935,2535,-97.515,700,,2,"red,blue",0,74,True
+1777200,6938,2536,-14.1225,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,43,True
+1777900,6941,2537,-109.7175,700,,2,"lawn green,gray0",0,89,True
+1778600,6943,2538,3.8775,700,,4,"red,blue,lawn green,gray0",0,67,True
+1779300,6946,2539,0.89,700,,4,"red,blue,yellow,purple",0,60,True
+1780000,6949,2540,-2.2425,700,,4,"lawn green,gray0,yellow,purple",0,59,True
+1780700,6952,2541,-119.2875,700,,2,"yellow,purple",0,97,True
+1781400,6954,2542,-52.0225,700,,4,"red,blue,yellow,purple",1,51,True
+1782100,6957,2543,-106.1275,700,,2,"yellow,purple",0,85,True
+1782800,6960,2544,-36.575,700,,4,"red,blue,lawn green,gray0",0,78,True
+1783500,6962,2545,-71.6825,700,,2,"lawn green,gray0",0,75,True
+1784200,6965,2546,-87.4925,700,,2,"red,blue",0,67,True
+1784900,6968,2547,-38.2725,700,,4,"lawn green,gray0,yellow,purple",0,63,True
+1785600,6971,2548,21.74,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,72,True
+1786300,6973,2549,-22.115,700,,4,"red,blue,yellow,purple",0,82,True
+1787000,6976,2550,-32.27,700,,4,"red,blue,lawn green,gray0",0,60,True
+1787700,6979,2551,-104.3325,700,,2,"red,blue",0,67,True
+1788400,6982,2552,35.6225,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,57,True
+1789100,6984,2553,-104.3175,700,,2,"yellow,purple",0,97,True
+1789800,6987,2554,-5.59,700,,4,"lawn green,gray0,yellow,purple",1,48,True
+1790500,6990,2555,-79.81,700,,2,"lawn green,gray0",0,84,True
+1791200,6993,2556,-87.5075,700,,2,"red,blue",0,73,True
+1791900,6995,2557,-13.115,700,,4,"red,blue,yellow,purple",0,62,True
+1792600,6998,2558,42.48,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+1793300,7001,2559,-5.295,700,,4,"red,blue,lawn green,gray0",0,66,True
+1794000,7003,2560,-53.6925,700,,4,"lawn green,gray0,yellow,purple",0,59,True
+1794700,7006,2561,-99.505,700,,2,"lawn green,gray0",0,94,True
+1795400,7009,2562,-90.5525,700,,2,"yellow,purple",0,87,True
+1796100,7012,2563,36.42,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,64,True
+1796800,7014,2564,-11.435,700,,4,"red,blue,yellow,purple",1,54,True
+1797500,7017,2565,-8.435,700,,4,"lawn green,gray0,yellow,purple",2,66,True
+1798200,7020,2566,-117.6975,700,,2,"yellow,purple",0,93,True
+1798900,7023,2567,-82.8775,700,,2,"lawn green,gray0",0,69,True
+1799600,7025,2568,-97.1675,700,,2,"red,blue",0,81,True
+1800300,7028,2569,-22.2175,700,,4,"red,blue,lawn green,gray0",0,69,True
+1801000,7031,2570,-80.56,700,,2,"yellow,purple",1,72,True
+1801700,7034,2571,-95.64,700,,2,"lawn green,gray0",0,72,True
+1802400,7036,2572,-37.4325,700,,4,"red,blue,lawn green,gray0",0,83,True
+1803100,7039,2573,-7.17,700,,4,"red,blue,yellow,purple",0,68,True
+1803800,7042,2574,-67.1375,700,,4,"lawn green,gray0,yellow,purple",1,73,True
+1804500,7045,2575,-101.3175,700,,2,"red,blue",0,81,True
+1805200,7047,2576,28.765,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+1805900,7050,2577,-92.4925,700,,2,"yellow,purple",0,95,True
+1806600,7053,2578,-51.375,700,,4,"red,blue,yellow,purple",1,78,True
+1807300,7055,2579,16.3625,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,41,True
+1808000,7058,2580,-34.2875,700,,4,"red,blue,lawn green,gray0",1,65,True
+1808700,7061,2581,2.115,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+1809400,7064,2582,-58.685,700,,2,"lawn green,gray0",0,62,True
+1810100,7066,2583,-82.49,700,,2,"red,blue",0,72,True
+1810800,7069,2584,-39.1125,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,59,True
+1811500,7072,2585,-79.4475,700,,2,"yellow,purple",0,77,True
+1812200,7075,2586,5.7125,700,,4,"red,blue,lawn green,gray0",0,77,True
+1812900,7077,2587,-67.5325,700,,2,"red,blue",1,63,True
+1813600,7080,2588,-95.3275,700,,2,"lawn green,gray0",0,89,True
+1814300,7083,2589,13.855,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+1815000,7086,2590,-14.6225,700,,4,"red,blue,yellow,purple",1,55,True
+1815700,7088,2591,-10.125,700,,4,"red,blue,yellow,purple",0,58,True
+1816400,7091,2592,-72.07,700,,2,"yellow,purple",0,64,True
+1817100,7094,2593,-62.1825,700,,2,"red,blue",0,59,True
+1817800,7096,2594,-34.8425,700,,4,"lawn green,gray0,yellow,purple",0,63,True
+1818500,7099,2595,-82.06,700,,4,"red,blue,lawn green,gray0",0,68,True
+1819200,7102,2596,-114.3175,700,,2,"lawn green,gray0",0,85,True
+1819900,7105,2597,-5.5975,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,53,True
+1820600,7107,2598,-99.0275,700,,2,"red,blue",0,89,True
+1821300,7110,2599,18.44,700,,4,"lawn green,gray0,yellow,purple",1,56,True
+1822000,7113,2600,20.49,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,60,True
+1822700,7116,2601,-100.1575,700,,2,"lawn green,gray0",0,81,True
+1823400,7118,2602,1.1775,700,,4,"red,blue,yellow,purple",0,63,True
+1824100,7121,2603,-59.9125,700,,4,"red,blue,lawn green,gray0",0,71,True
+1824800,7124,2604,-117.505,700,,2,"yellow,purple",0,98,True
+1825500,7127,2605,15.53,700,,4,"lawn green,gray0,yellow,purple",0,52,True
+1826200,7129,2606,-165.3125,700,,2,"yellow,purple",0,87,True
+1826900,7132,2607,-112.3475,700,,2,"red,blue",0,81,True
+1827600,7135,2608,21.6425,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,57,True
+1828300,7137,2609,-35.73,700,,4,"red,blue,yellow,purple",0,68,True
+1829000,7140,2610,-83.82,700,,2,"lawn green,gray0",0,76,True
+1829700,7143,2611,-32.375,700,,4,"red,blue,lawn green,gray0",1,78,True
+1830400,7146,2612,-67.255,700,,4,"lawn green,gray0,yellow,purple",0,62,True
+1831100,7148,2613,-9.9675,700,,4,"red,blue,yellow,purple",0,65,True
+1831800,7151,2614,-117.28,700,,2,"lawn green,gray0",0,96,True
+1832500,7154,2615,50.235,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,54,True
+1833200,7157,2616,-87.735,700,,2,"yellow,purple",0,74,True
+1833900,7159,2617,-108.9075,700,,2,"red,blue",0,81,True
+1834600,7162,2618,-22.595,700,,4,"red,blue,lawn green,gray0",0,74,True
+1835300,7165,2619,-22.4425,700,,4,"red,blue,lawn green,gray0",0,79,True
+1836000,7168,2620,5.545,700,,4,"red,blue,yellow,purple",0,46,True
+1836700,7170,2621,-111.13,700,,2,"lawn green,gray0",0,92,True
+1837400,7173,2622,28.9825,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,61,True
+1838100,7176,2623,-119.9275,700,,2,"red,blue",0,85,True
+1838800,7178,2624,9.8,700,,4,"lawn green,gray0,yellow,purple",1,72,True
+1839500,7181,2625,-107.91,700,,2,"yellow,purple",0,84,True
+1840200,7184,2626,-35.3675,700,,4,"red,blue,lawn green,gray0",0,77,True
+1840900,7187,2627,-40.025,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+1841600,7189,2628,-120.705,700,,2,"yellow,purple",0,98,True
+1842300,7192,2629,-101.975,700,,2,"red,blue",0,82,True
+1843000,7195,2630,-65.215,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,54,True
+1843700,7198,2631,-92.41,700,,2,"lawn green,gray0",0,84,True
+1844400,7200,2632,-15.2,700,,4,"red,blue,yellow,purple",0,72,True
+1845100,7203,2633,-97.7625,700,,2,"red,blue",0,71,True
+1845800,7206,2634,-6.99,700,,4,"lawn green,gray0,yellow,purple",0,64,True
+1846500,7209,2635,-141.8375,700,,2,"lawn green,gray0",0,101,True
+1847200,7211,2636,-3.105,700,,4,"red,blue,lawn green,gray0",0,66,True
+1847900,7214,2637,-125.8575,700,,2,"yellow,purple",0,97,True
+1848600,7217,2638,-7.5925,700,,4,"red,blue,yellow,purple",0,71,True
+1849300,7220,2639,20.2325,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,61,True
+1850000,7222,2640,-84.175,700,,2,"lawn green,gray0",0,86,True
+1850700,7225,2641,-102.605,700,,2,"yellow,purple",0,82,True
+1851400,7228,2642,-322.2075,700,,2,"red,blue",0,69,True
+1852100,7230,2643,-47.8375,700,,4,"red,blue,yellow,purple",1,69,True
+1852800,7233,2644,-21.0925,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,55,True
+1853500,7236,2645,-11.955,700,,4,"red,blue,lawn green,gray0",0,74,True
+1854200,7239,2646,-6.0275,700,,4,"lawn green,gray0,yellow,purple",0,49,True
+1854900,7241,2647,2.4275,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+1855600,7244,2648,-100.4125,700,,2,"lawn green,gray0",0,87,True
+1856300,7247,2649,-44.4625,700,,4,"red,blue,lawn green,gray0",0,71,True
+1857000,7250,2650,2.185,700,,4,"red,blue,yellow,purple",0,62,True
+1857700,7252,2651,55.69,700,,6,"red,blue,lawn green,gray0,yellow,purple",3,44,True
+1858400,7255,2652,-82.45,700,,2,"red,blue",0,76,True
+1859100,7258,2653,-73.1575,700,,2,"yellow,purple",0,73,True
+1859800,7261,2654,-21.195,700,,4,"lawn green,gray0,yellow,purple",0,74,True
+1860500,7263,2655,-24.82,700,,4,"red,blue,yellow,purple",1,56,True
+1861200,7266,2656,-102.74,700,,2,"yellow,purple",0,96,True
+1861900,7269,2657,-20.105,700,,4,"red,blue,lawn green,gray0",0,70,True
+1862600,7271,2658,-82.62,700,,2,"lawn green,gray0",0,68,True
+1863300,7274,2659,46.39,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,52,True
+1864000,7277,2660,-86.2025,700,,2,"red,blue",0,71,True
+1864700,7280,2661,-80.3175,700,,2,"red,blue",0,73,True
+1865400,7282,2662,9.67,700,,4,"lawn green,gray0,yellow,purple",1,56,True
+1866100,7285,2663,-230.015,700,,2,"yellow,purple",0,90,True
+1866800,7288,2664,-115.0775,700,,2,"lawn green,gray0",0,93,True
+1867500,7291,2665,-15.785,700,,4,"red,blue,lawn green,gray0",1,54,True
+1868200,7293,2666,28.1325,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,53,True
+1868900,7296,2667,-11.2875,700,,4,"red,blue,yellow,purple",1,69,True
+1869600,7299,2668,-90.28,700,,2,"yellow,purple",0,88,True
+1870300,7302,2669,-9.3175,700,,4,"red,blue,lawn green,gray0",0,73,True
+1871000,7304,2670,-23.2875,700,,4,"red,blue,yellow,purple",1,53,True
+1871700,7307,2671,20.0775,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,47,True
+1872400,7310,2672,-107.805,700,,2,"red,blue",1,70,True
+1873100,7312,2673,3.5075,700,,4,"lawn green,gray0,yellow,purple",0,71,True
+1873800,7315,2674,-101.6925,700,,2,"lawn green,gray0",0,83,True
+1874500,7318,2675,-127.7175,700,,2,"red,blue",0,81,True
+1875200,7321,2676,-120.925,700,,2,"lawn green,gray0",0,90,True
+1875900,7323,2677,-19.86,700,,4,"red,blue,lawn green,gray0",1,76,True
+1876600,7326,2678,-8.57,700,,4,"lawn green,gray0,yellow,purple",1,68,True
+1877300,7329,2679,-32.9675,700,,4,"red,blue,yellow,purple",1,65,True
+1878000,7332,2680,47.4275,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,59,True
+1878700,7334,2681,-107.7325,700,,2,"yellow,purple",0,91,True
+1879400,7337,2682,36.49,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,60,True
+1880100,7340,2683,-13.825,700,,4,"red,blue,yellow,purple",0,82,True
+1880800,7343,2684,-113.3625,700,,2,"lawn green,gray0",0,83,True
+1881500,7345,2685,-35.4125,700,,4,"lawn green,gray0,yellow,purple",0,75,True
+1882200,7348,2686,-20.49,700,,4,"red,blue,lawn green,gray0",0,84,True
+1882900,7351,2687,-88.4375,700,,2,"red,blue",0,85,True
+1883600,7353,2688,-107.8375,700,,2,"yellow,purple",0,85,True
+1884300,7356,2689,-94.1275,700,,2,"yellow,purple",0,77,True
+1885000,7359,2690,-3.425,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+1885700,7362,2691,-105.9,700,,2,"red,blue",0,72,True
+1886400,7364,2692,-115.46,700,,2,"lawn green,gray0",0,76,True
+1887100,7367,2693,-34.445,700,,4,"red,blue,lawn green,gray0",0,74,True
+1887800,7370,2694,-259.2225,700,,4,"red,blue,yellow,purple",0,79,True
+1888500,7373,2695,-41.895,700,,4,"lawn green,gray0,yellow,purple",0,78,True
+1889200,7375,2696,-112.645,700,,2,"red,blue",0,98,True
+1889900,7378,2697,-55.3075,700,,4,"red,blue,yellow,purple",0,85,True
+1890600,7381,2698,-18.3175,700,,4,"lawn green,gray0,yellow,purple",0,89,True
+1891300,7384,2699,-46.4375,700,,4,"red,blue,lawn green,gray0",0,81,True
+1892000,7386,2700,-160.265,700,,2,"yellow,purple",0,94,True
+1892700,7389,2701,44.8675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,59,True
+1893400,7392,2702,-81.83,700,,2,"lawn green,gray0",0,80,True
+1894100,7395,2703,-47.5625,700,,4,"red,blue,yellow,purple",0,67,True
+1894800,7397,2704,-3.8875,700,,4,"lawn green,gray0,yellow,purple",0,73,True
+1895500,7400,2705,-93.02,700,,2,"red,blue",0,80,True
+1896200,7403,2706,45.615,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,58,True
+1896900,7405,2707,-27.35,700,,4,"red,blue,lawn green,gray0",1,80,True
+1897600,7408,2708,-95.4725,700,,2,"lawn green,gray0",0,75,True
+1898300,7411,2709,-116.7625,700,,2,"yellow,purple",1,95,True
+1899000,7414,2710,-110.275,700,,2,"lawn green,gray0",0,86,True
+1899700,7416,2711,-22.6025,700,,4,"red,blue,yellow,purple",0,63,True
+1900400,7419,2712,-9.85,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+1901100,7422,2713,-74.3625,700,,2,"red,blue",0,67,True
+1901800,7425,2714,-23.385,700,,4,"red,blue,lawn green,gray0",1,62,True
+1902500,7427,2715,-63.39,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,48,True
+1903200,7430,2716,-116.9725,700,,2,"yellow,purple",0,103,True
+1903900,7433,2717,-15.57,700,,4,"red,blue,yellow,purple",0,80,True
+1904600,7436,2718,-18.78,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+1905300,7438,2719,-100.72,700,,2,"yellow,purple",0,88,True
+1906000,7441,2720,-115.1325,700,,2,"red,blue",0,79,True
+1906700,7444,2721,-118.1425,700,,2,"lawn green,gray0",0,95,True
+1907400,7446,2722,44.495,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,66,True
+1908100,7449,2723,-8.295,700,,4,"red,blue,lawn green,gray0",0,62,True
+1908800,7452,2724,-5.1675,700,,4,"red,blue,lawn green,gray0",0,69,True
+1909500,7455,2725,-99.8475,700,,2,"red,blue",0,69,True
+1910200,7457,2726,-125.3825,700,,2,"yellow,purple",0,103,True
+1910900,7460,2727,-47.2975,700,,4,"red,blue,yellow,purple",0,73,True
+1911600,7463,2728,-92.28,700,,2,"lawn green,gray0",0,80,True
+1912300,7466,2729,47.0225,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,57,True
+1913000,7468,2730,-2.9175,700,,4,"lawn green,gray0,yellow,purple",0,61,True
+1913700,7471,2731,37.7825,700,,6,"red,blue,lawn green,gray0,yellow,purple",2,41,True
+1914400,7474,2732,1.865,700,,4,"lawn green,gray0,yellow,purple",1,58,True
+1915100,7477,2733,-8.64,700,,4,"red,blue,lawn green,gray0",0,68,True
+1915800,7479,2734,-85.58,700,,2,"red,blue",0,72,True
+1916500,7482,2735,-14.1725,700,,4,"red,blue,yellow,purple",0,71,True
+1917200,7485,2736,-125.5475,700,,2,"lawn green,gray0",0,85,True
+1917900,7487,2737,-73.2325,700,,2,"yellow,purple",0,75,True
+1918600,7490,2738,50.97,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,68,True
+1919300,7493,2739,-38.8375,700,,4,"lawn green,gray0,yellow,purple",0,73,True
+1920000,7496,2740,-120.6875,700,,2,"yellow,purple",0,101,True
+1920700,7498,2741,-47.99,700,,4,"red,blue,yellow,purple",0,84,True
+1921400,7501,2742,-25.99,700,,4,"red,blue,lawn green,gray0",0,84,True
+1922100,7504,2743,-80.6,700,,2,"red,blue",0,84,True
+1922800,7507,2744,-93.05,700,,2,"lawn green,gray0",0,76,True
+1923500,7509,2745,-20.6125,700,,4,"red,blue,yellow,purple",0,55,True
+1924200,7512,2746,-40.9175,700,,4,"red,blue,lawn green,gray0",2,69,True
+1924900,7515,2747,-134.0025,700,,2,"yellow,purple",0,103,True
+1925600,7518,2748,-50.4375,700,,4,"lawn green,gray0,yellow,purple",1,57,True
+1926300,7520,2749,-508.67,700,,2,"red,blue",1,68,True
+1927000,7523,2750,47.2225,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,53,True
+1927700,7526,2751,-92.3775,700,,2,"lawn green,gray0",0,73,True
+1928400,7528,2752,-18.03,700,,4,"lawn green,gray0,yellow,purple",0,88,True
+1929100,7531,2753,42.3325,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,49,True
+1929800,7534,2754,-127.0825,700,,2,"yellow,purple",0,103,True
+1930500,7537,2755,-82.605,700,,2,"red,blue",0,70,True
+1931200,7539,2756,-6.63,700,,4,"red,blue,lawn green,gray0",0,64,True
+1931900,7542,2757,-29.28,700,,4,"red,blue,yellow,purple",0,56,True
+1932600,7545,2758,-63.4675,700,,2,"lawn green,gray0",0,69,True
+1933300,7548,2759,-33.4075,700,,4,"lawn green,gray0,yellow,purple",0,101,True
+1934000,7550,2760,-126.05,700,,2,"yellow,purple",0,104,True
+1934700,7553,2761,-68.8325,700,,2,"lawn green,gray0",0,79,True
+1935400,7556,2762,-24.595,700,,4,"red,blue,lawn green,gray0",0,70,True
+1936100,7559,2763,-26.475,700,,4,"red,blue,yellow,purple",0,74,True
+1936800,7561,2764,-75.4875,700,,2,"red,blue",0,69,True
+1937500,7564,2765,5.42,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,64,True
+1938200,7567,2766,-88.18,700,,2,"red,blue",1,52,True
+1938900,7570,2767,-42.765,700,,4,"red,blue,lawn green,gray0",0,82,True
+1939600,7572,2768,15.255,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+1940300,7575,2769,9.8325,700,,4,"lawn green,gray0,yellow,purple",0,53,True
+1941000,7578,2770,-114.7075,700,,2,"yellow,purple",0,97,True
+1941700,7580,2771,-39.0575,700,,4,"red,blue,yellow,purple",1,61,True
+1942400,7583,2772,-71.145,700,,2,"lawn green,gray0",0,74,True
+1943100,7586,2773,-7.3125,700,,4,"red,blue,lawn green,gray0",0,71,True
+1943800,7589,2774,-108.8775,700,,2,"yellow,purple",0,89,True
+1944500,7591,2775,-87.295,700,,2,"red,blue",0,74,True
+1945200,7594,2776,63.9325,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,61,True
+1945900,7597,2777,3.4225,700,,4,"lawn green,gray0,yellow,purple",0,69,True
+1946600,7600,2778,-14.105,700,,4,"red,blue,yellow,purple",0,54,True
+1947300,7602,2779,-107.55,700,,2,"lawn green,gray0",0,88,True
+1948000,7605,2780,-120.88,700,,2,"red,blue",0,84,True
+1948700,7608,2781,-87.9075,700,,2,"yellow,purple",1,69,True
+1949400,7611,2782,-52.2375,700,,4,"red,blue,yellow,purple",1,73,True
+1950100,7613,2783,-5.775,700,,4,"red,blue,lawn green,gray0",0,78,True
+1950800,7616,2784,40.5725,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,45,True
+1951500,7619,2785,-113.0075,700,,2,"lawn green,gray0",0,81,True
+1952200,7621,2786,-95.035,700,,4,"lawn green,gray0,yellow,purple",0,66,True
+1952900,7624,2787,-0.445,700,,6,"red,blue,lawn green,gray0,yellow,purple",3,34,True
+1953600,7627,2788,-120.91,700,,2,"yellow,purple",0,92,True
+1954300,7630,2789,-85.5975,700,,4,"lawn green,gray0,yellow,purple",0,77,True
+1955000,7632,2790,-118.105,700,,2,"lawn green,gray0",0,90,True
+1955700,7635,2791,-21.2675,700,,4,"red,blue,lawn green,gray0",1,77,True
+1956400,7638,2792,-115.98,700,,2,"red,blue",0,88,True
+1957100,7641,2793,-81.4075,700,,4,"red,blue,yellow,purple",1,65,True
+1957800,7643,2794,-18.12,700,,4,"red,blue,lawn green,gray0",0,72,True
+1958500,7646,2795,15.225,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,66,True
+1959200,7649,2796,-12.755,700,,4,"lawn green,gray0,yellow,purple",0,58,True
+1959900,7652,2797,-94.2575,700,,2,"lawn green,gray0",0,81,True
+1960600,7654,2798,-112.2375,700,,2,"yellow,purple",0,85,True
+1961300,7657,2799,-77.2475,700,,4,"red,blue,yellow,purple",0,85,True
+1962000,7660,2800,-338.2375,700,,2,"red,blue",0,69,True
+1962700,7662,2801,-12.495,700,,4,"red,blue,lawn green,gray0",0,82,True
+1963400,7665,2802,-27.0,700,,4,"lawn green,gray0,yellow,purple",0,68,True
+1964100,7668,2803,-2.985,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,78,True
+1964800,7671,2804,-102.23,700,,2,"yellow,purple",0,84,True
+1965500,7673,2805,-100.87,700,,2,"red,blue",0,80,True
+1966200,7676,2806,-87.075,700,,2,"lawn green,gray0",0,86,True
+1966900,7679,2807,-8.3925,700,,4,"red,blue,yellow,purple",0,67,True
+1967600,7682,2808,14.1525,700,,4,"lawn green,gray0,yellow,purple",1,61,True
+1968300,7684,2809,-26.6125,700,,4,"red,blue,lawn green,gray0",0,75,True
+1969000,7687,2810,-79.6175,700,,2,"lawn green,gray0",1,77,True
+1969700,7690,2811,-93.4125,700,,2,"red,blue",0,67,True
+1970400,7693,2812,-108.39,700,,2,"yellow,purple",0,68,True
+1971100,7695,2813,-43.6625,700,,4,"red,blue,yellow,purple",0,63,True
+1971800,7698,2814,52.8925,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,65,True
+1972500,7701,2815,-11.305,700,,4,"red,blue,lawn green,gray0",0,82,True
+1973200,7703,2816,-115.285,700,,2,"yellow,purple",0,78,True
+1973900,7706,2817,-84.2025,700,,2,"lawn green,gray0",0,79,True
+1974600,7709,2818,45.7325,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,65,True
+1975300,7712,2819,-34.2325,700,,4,"red,blue,yellow,purple",0,55,True
+1976000,7714,2820,-98.58,700,,2,"red,blue",0,88,True
+1976700,7717,2821,-22.8175,700,,4,"lawn green,gray0,yellow,purple",0,65,True
+1977400,7720,2822,-106.4275,700,,2,"yellow,purple",0,85,True
+1978100,7723,2823,-16.775,700,,4,"lawn green,gray0,yellow,purple",0,78,True
+1978800,7725,2824,-70.7,700,,2,"red,blue",0,56,True
+1979500,7728,2825,-99.82,700,,2,"lawn green,gray0",0,96,True
+1980200,7731,2826,-8.185,700,,4,"red,blue,lawn green,gray0",0,66,True
+1980900,7734,2827,6.8625,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,65,True
+1981600,7736,2828,-169.3425,700,,4,"red,blue,yellow,purple",1,71,True
+1982300,7739,2829,-14.86,700,,4,"red,blue,lawn green,gray0",0,72,True
+1983000,7742,2830,-38.03,700,,4,"lawn green,gray0,yellow,purple",0,76,True
+1983700,7745,2831,-108.75,700,,2,"red,blue",0,76,True
+1984400,7747,2832,-106.8375,700,,2,"yellow,purple",0,81,True
+1985100,7750,2833,8.405,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,62,True
+1985800,7753,2834,-85.28,700,,2,"lawn green,gray0",0,72,True
+1986500,7755,2835,-35.1275,700,,4,"red,blue,yellow,purple",0,73,True
+1987200,7758,2836,-80.0575,700,,2,"yellow,purple",0,81,True
+1987900,7761,2837,-24.8925,700,,4,"red,blue,yellow,purple",0,75,True
+1988600,7764,2838,-76.695,700,,4,"lawn green,gray0,yellow,purple",1,62,True
+1989300,7766,2839,10.2625,700,,6,"red,blue,lawn green,gray0,yellow,purple",1,57,True
+1990000,7769,2840,-112.0925,700,,2,"red,blue",0,91,True
+1990700,7772,2841,-117.4375,700,,4,"red,blue,lawn green,gray0",0,65,True
+1991400,7775,2842,-101.515,700,,2,"lawn green,gray0",0,82,True
+1992100,7777,2843,-46.445,700,,4,"red,blue,yellow,purple",0,78,True
+1992800,7780,2844,-113.9025,700,,2,"yellow,purple",0,87,True
+1993500,7783,2845,-3.705,700,,4,"red,blue,lawn green,gray0",0,78,True
+1994200,7786,2846,-7.4825,700,,4,"lawn green,gray0,yellow,purple",0,79,True
+1994900,7788,2847,-114.6125,700,,2,"red,blue",0,95,True
+1995600,7791,2848,45.7675,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,71,True
+1996300,7794,2849,-97.8725,700,,2,"lawn green,gray0",0,71,True
+1997000,7796,2850,-121.7575,700,,2,"red,blue",0,89,True
+1997700,7799,2851,-94.385,700,,2,"lawn green,gray0",0,78,True
+1998400,7802,2852,-8.15,700,,4,"red,blue,lawn green,gray0",0,84,True
+1999100,7805,2853,22.22,700,,6,"red,blue,lawn green,gray0,yellow,purple",0,56,True
+1999800,7807,2854,-74.3925,700,,2,"yellow,purple",0,71,True

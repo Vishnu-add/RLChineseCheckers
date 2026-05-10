@@ -5,6 +5,7 @@ from __future__ import annotations
 import contextlib
 import io
 import random
+from collections import defaultdict
 from typing import Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
 
 import numpy as np
@@ -111,9 +112,14 @@ class RLChineseCheckersEnv:
         self,
         colours: Sequence[str] = ("red", "blue"),
         max_steps: int = 500,
-        win_reward: float = 1.0,
+        win_reward: float = 10.0,
         illegal_reward: float = -1.0,
-        step_penalty: float = 0.005,
+        step_penalty: float = 0.002,
+        distance_reward_scale: float = 0.25,
+        goal_entry_reward: float = 2.0,
+        goal_exit_penalty: float = 4.0,
+        repeat_position_penalty: float = 0.02,
+        truncation_progress_scale: float = 0.15,
         seed: Optional[int] = None,
     ):
         if len(colours) < 2:
@@ -123,6 +129,11 @@ class RLChineseCheckersEnv:
         self.win_reward = float(win_reward)
         self.illegal_reward = float(illegal_reward)
         self.step_penalty = float(step_penalty)
+        self.distance_reward_scale = float(distance_reward_scale)
+        self.goal_entry_reward = float(goal_entry_reward)
+        self.goal_exit_penalty = float(goal_exit_penalty)
+        self.repeat_position_penalty = float(repeat_position_penalty)
+        self.truncation_progress_scale = float(truncation_progress_scale)
         self.rng = random.Random(seed)
 
         self.board: HexBoard = make_quiet_board()
@@ -136,16 +147,26 @@ class RLChineseCheckersEnv:
         self.move_count = 0
         self.done = False
         self.winner: Optional[str] = None
+        self.position_visit_counts = defaultdict(int)
         self.reset(seed=seed)
 
-    def reset(self, seed: Optional[int] = None) -> np.ndarray:
+    def reset(
+        self,
+        seed: Optional[int] = None,
+        colours: Optional[Sequence[str]] = None,
+    ) -> np.ndarray:
         """Start a new self-play game and return the first observation."""
         if seed is not None:
             self.rng.seed(seed)
+        if colours is not None:
+            if len(colours) < 2:
+                raise ValueError("RL self-play requires at least two colours")
+            self.colours = tuple(colours)
         self.board = make_quiet_board()
         self.encoder = ChineseCheckersStateEncoder(self.board, max_steps=self.max_steps)
         self.action_space = ChineseCheckersActionSpace(self.encoder.board_size)
         self.pins_by_colour = {}
+        self.position_visit_counts = defaultdict(int)
         for colour in self.colours:
             starts = self.board.axial_of_colour(colour)[:10]
             self.pins_by_colour[colour] = [
@@ -157,6 +178,9 @@ class RLChineseCheckersEnv:
         self.move_count = 0
         self.done = False
         self.winner = None
+        for colour, pins in self.pins_by_colour.items():
+            for pin in pins:
+                self.position_visit_counts[(colour, pin.id, pin.axialindex)] += 1
         return self.get_observation()
 
     def _compute_turn_order(self, colours: Sequence[str]) -> List[str]:
@@ -210,10 +234,15 @@ class RLChineseCheckersEnv:
         ds = abs((-a.q - a.r) - (-b.q - b.r))
         return max(dq, dr, ds)
 
-    def progress_score(self, colour: str) -> float:
-        """Dense shaping signal: target occupancy plus distance progress."""
+    def pin_distance_to_target(self, colour: str, pin_index: int) -> int:
+        """Return the nearest distance from a pin/cell to its target triangle."""
         target_colour = self.board.colour_opposites[colour]
         target_indices = self.board.axial_of_colour(target_colour)
+        return min(self._axial_distance(pin_index, target) for target in target_indices)
+
+    def target_stats(self, colour: str) -> Dict[str, float]:
+        """Return interpretable progress stats for reward shaping and logging."""
+        target_colour = self.board.colour_opposites[colour]
         pins = self.pins_by_colour[colour]
         pins_in_goal = 0
         total_distance = 0
@@ -221,11 +250,16 @@ class RLChineseCheckersEnv:
             if self.board.cells[pin.axialindex].postype == target_colour:
                 pins_in_goal += 1
             else:
-                total_distance += min(
-                    self._axial_distance(pin.axialindex, target)
-                    for target in target_indices
-                )
-        return float(pins_in_goal * 2.0 - total_distance * 0.1)
+                total_distance += self.pin_distance_to_target(colour, pin.axialindex)
+        return {
+            "pins_in_goal": float(pins_in_goal),
+            "total_distance": float(total_distance),
+        }
+
+    def progress_score(self, colour: str) -> float:
+        """Dense shaping signal: target occupancy plus distance progress."""
+        stats = self.target_stats(colour)
+        return float(stats["pins_in_goal"] * 5.0 - stats["total_distance"] * 0.25)
 
     def check_win(self, colour: str) -> bool:
         target_colour = self.board.colour_opposites[colour]
@@ -265,8 +299,10 @@ class RLChineseCheckersEnv:
 
         decoded = self.action_space.decode(action_id)
         pin = self.pins_by_colour[colour][decoded.pin_id]
-        before = self.progress_score(colour)
+        before = self.target_stats(colour)
         from_index = pin.axialindex
+        from_distance = self.pin_distance_to_target(colour, from_index)
+        was_in_goal = self.board.cells[from_index].postype == self.board.colour_opposites[colour]
         with contextlib.redirect_stdout(io.StringIO()):
             moved_ok = pin.placePin(decoded.to_index)
 
@@ -279,14 +315,36 @@ class RLChineseCheckersEnv:
             }
 
         self.move_count += 1
-        after = self.progress_score(colour)
-        reward = (after - before) - self.step_penalty
+        after = self.target_stats(colour)
+        to_distance = self.pin_distance_to_target(colour, decoded.to_index)
+        is_in_goal = self.board.cells[decoded.to_index].postype == self.board.colour_opposites[colour]
+        distance_delta = from_distance - to_distance
+        goal_delta = after["pins_in_goal"] - before["pins_in_goal"]
+        move_span = self._axial_distance(from_index, decoded.to_index)
+
+        reward = (
+            distance_delta * self.distance_reward_scale
+            + goal_delta * self.goal_entry_reward
+            + min(move_span, 6) * 0.01
+            - self.step_penalty
+        )
+        if was_in_goal and not is_in_goal:
+            reward -= self.goal_exit_penalty
+
+        visit_key = (colour, decoded.pin_id, decoded.to_index)
+        repeat_count = self.position_visit_counts[visit_key]
+        if repeat_count:
+            reward -= min(0.25, repeat_count * self.repeat_position_penalty)
+        self.position_visit_counts[visit_key] += 1
+
         info = {
             "colour": colour,
             "pin_id": decoded.pin_id,
             "from_index": from_index,
             "to_index": decoded.to_index,
             "winner": None,
+            "pins_in_goal": int(after["pins_in_goal"]),
+            "total_distance": int(after["total_distance"]),
         }
 
         if self.check_win(colour):
@@ -297,6 +355,7 @@ class RLChineseCheckersEnv:
         elif self.move_count >= self.max_steps:
             self.done = True
             info["truncated"] = True
+            reward += self.progress_score(colour) * self.truncation_progress_scale
         else:
             skipped = 0
             self._advance_turn()
@@ -309,8 +368,10 @@ class RLChineseCheckersEnv:
 
         return self.get_observation(), float(reward), self.done, info
 
+    def all_pins(self) -> List[Pin]:
+        """Return all live pins, useful for GUI visualization."""
+        return [pin for pins in self.pins_by_colour.values() for pin in pins]
+
     def render_ascii(self):
         """Print the current board with the existing ASCII renderer."""
-        pins = [pin for pins in self.pins_by_colour.values() for pin in pins]
-        self.board.print_ascii(pins=pins)
-
+        self.board.print_ascii(pins=self.all_pins())

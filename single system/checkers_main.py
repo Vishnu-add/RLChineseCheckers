@@ -39,16 +39,31 @@ def parse_cli_args():
     )
     parser.add_argument("--checkpoint-dir", default=None)
     parser.add_argument("--checkpoint-path", default=None)
+    parser.add_argument("--log-dir", default=None)
     parser.add_argument("--deterministic", action="store_true", help="Use greedy PPO inference.")
     parser.add_argument("--no-random-fallback", action="store_true")
     parser.add_argument("--ai-delay", type=float, default=0.0)
     parser.add_argument("--max-ai-turns", type=int, default=300)
     parser.add_argument("--total-timesteps", type=int, default=20_000)
     parser.add_argument("--rollout-steps", type=int, default=1024)
-    parser.add_argument("--max-episode-steps", type=int, default=500)
-    parser.add_argument("--train-colours", default="red,blue")
+    parser.add_argument("--max-episode-steps", type=int, default=700)
+    parser.add_argument(
+        "--train-colours",
+        default="all",
+        help="Comma-separated colours for one setup, or 'all' for sampled 2/4/6-player combinations.",
+    )
+    parser.add_argument("--player-counts", default="2,4,6")
+    parser.add_argument("--single-colour-scenario", action="store_true")
     parser.add_argument("--seed", type=int, default=7)
     parser.add_argument("--tensorboard", action="store_true")
+    parser.add_argument("--visualize-training", action="store_true")
+    parser.add_argument("--visualize-every", type=int, default=20)
+    parser.add_argument("--save-interval", type=int, default=5)
+    parser.add_argument("--eval-episodes", type=int, default=4)
+    parser.add_argument("--learning-rate", type=float, default=3e-4)
+    parser.add_argument("--update-epochs", type=int, default=4)
+    parser.add_argument("--minibatch-size", type=int, default=256)
+    parser.add_argument("--memory-cleanup-interval", type=int, default=1)
     return parser.parse_args()
 
 
@@ -78,14 +93,26 @@ def select_ai_move(board, board_pins, colour, selector):
 
 def run_training_from_args(args):
     colours = tuple(parse_colour_list(args.train_colours))
+    player_counts = tuple(int(count.strip()) for count in args.player_counts.split(",") if count.strip())
     config = TrainConfig(
         total_timesteps=args.total_timesteps,
         rollout_steps=args.rollout_steps,
         max_episode_steps=args.max_episode_steps,
         colours=colours,
+        player_counts=player_counts,
+        all_combinations=not args.single_colour_scenario,
         seed=args.seed,
         checkpoint_dir=args.checkpoint_dir,
+        log_dir=args.log_dir,
+        save_interval=args.save_interval,
+        eval_episodes=args.eval_episodes,
         tensorboard=args.tensorboard,
+        visualize=args.visualize_training,
+        visualize_every=args.visualize_every,
+        learning_rate=args.learning_rate,
+        update_epochs=args.update_epochs,
+        minibatch_size=args.minibatch_size,
+        memory_cleanup_interval=args.memory_cleanup_interval,
     )
     train_ppo_agent(config)
 

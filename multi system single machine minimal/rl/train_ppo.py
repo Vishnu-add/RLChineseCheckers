@@ -4,11 +4,13 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gc
+import itertools
 import os
 import sys
 from dataclasses import dataclass
 from pathlib import Path
-from typing import List, Optional, Sequence
+from typing import List, Optional, Sequence, Tuple
 
 import numpy as np
 
@@ -21,12 +23,22 @@ else:
     from .ppo_agent import PPOAgent, PPOConfig
 
 
+OPPOSITE_PAIRS = (
+    ("red", "blue"),
+    ("lawn green", "gray0"),
+    ("yellow", "purple"),
+)
+REWARD_VERSION = "dense_target_v2"
+
+
 @dataclass
 class TrainConfig:
     total_timesteps: int = 20_000
-    rollout_steps: int = 1024
-    max_episode_steps: int = 500
-    colours: Sequence[str] = ("red", "blue")
+    rollout_steps: int = 512
+    max_episode_steps: int = 700
+    colours: Sequence[str] = ("all",)
+    player_counts: Sequence[int] = (2, 4, 6)
+    all_combinations: bool = True
     seed: int = 7
     checkpoint_dir: Optional[str] = None
     log_dir: Optional[str] = None
@@ -34,6 +46,108 @@ class TrainConfig:
     eval_episodes: int = 4
     deterministic_eval: bool = True
     tensorboard: bool = False
+    visualize: bool = False
+    visualize_every: int = 20
+    learning_rate: float = 3e-4
+    update_epochs: int = 4
+    minibatch_size: int = 256
+    memory_cleanup_interval: int = 1
+
+
+def build_colour_scenarios(config: TrainConfig) -> List[Tuple[str, ...]]:
+    """
+    Return colour/player combinations used for self-play.
+
+    The default is all valid opposite-pair combinations:
+      - 2 players: each opposite pair
+      - 4 players: every two-pair combination
+      - 6 players: all three pairs
+    """
+    colours = tuple(colour for colour in config.colours if colour)
+    if not config.all_combinations and colours and colours != ("all",):
+        return [colours]
+    if colours and colours != ("all",):
+        return [colours]
+
+    scenarios: List[Tuple[str, ...]] = []
+    valid_counts = {int(count) for count in config.player_counts}
+    for player_count in sorted(valid_counts):
+        if player_count % 2 != 0 or player_count < 2 or player_count > 6:
+            continue
+        pair_count = player_count // 2
+        for pair_group in itertools.combinations(OPPOSITE_PAIRS, pair_count):
+            scenario = tuple(colour for pair in pair_group for colour in pair)
+            scenarios.append(scenario)
+    return scenarios or [("red", "blue")]
+
+
+class ScenarioSampler:
+    """Cycles through scenarios in shuffled rounds so all combinations are seen."""
+
+    def __init__(self, scenarios: Sequence[Tuple[str, ...]], seed: int):
+        self.scenarios = list(scenarios)
+        self.rng = np.random.default_rng(seed)
+        self.order: List[int] = []
+        self.position = 0
+        self._reshuffle()
+
+    def _reshuffle(self):
+        self.order = list(range(len(self.scenarios)))
+        self.rng.shuffle(self.order)
+        self.position = 0
+
+    def next(self) -> Tuple[str, ...]:
+        if self.position >= len(self.order):
+            self._reshuffle()
+        scenario = self.scenarios[self.order[self.position]]
+        self.position += 1
+        return scenario
+
+
+class TrainingVisualizer:
+    """Non-blocking Tkinter visualizer for self-play training."""
+
+    def __init__(self, env: RLChineseCheckersEnv):
+        from checkers_gui import BoardGUI
+        import tkinter as tk
+
+        self.tk = tk
+        self.gui = BoardGUI(env.board, env.all_pins())
+        self.status_var = tk.StringVar(value="Training visualization starting...")
+        self.status_label = tk.Label(
+            self.gui.root,
+            textvariable=self.status_var,
+            anchor="w",
+            padx=8,
+            pady=4,
+            bg="white",
+        )
+        self.status_label.pack(side="bottom", fill="x")
+        self.closed = False
+        self.gui.root.protocol("WM_DELETE_WINDOW", self.close)
+
+    def close(self):
+        self.closed = True
+        try:
+            self.gui.root.destroy()
+        except Exception:
+            pass
+
+    def update(self, env: RLChineseCheckersEnv, total_steps: int, episode: int, scenario):
+        if self.closed:
+            return
+        try:
+            self.gui.board = env.board
+            self.gui.refresh(env.all_pins())
+            self.status_var.set(
+                f"step={total_steps} episode={episode} "
+                f"players={len(scenario)} colours={','.join(scenario)} "
+                f"turn={env.current_colour} move={env.move_count}"
+            )
+            self.gui.root.update_idletasks()
+            self.gui.root.update()
+        except self.tk.TclError:
+            self.closed = True
 
 
 def compute_gae(rewards, dones, values, last_value, gamma, gae_lambda):
@@ -59,18 +173,28 @@ def append_csv(path: str, row: dict):
         writer.writerow(row)
 
 
-def evaluate(agent: PPOAgent, config: TrainConfig) -> dict:
+def evaluate(agent: PPOAgent, config: TrainConfig, scenarios: Sequence[Tuple[str, ...]]) -> dict:
     """Run short deterministic self-play evaluation with the current policy."""
+    first_scenario = scenarios[0]
     env = RLChineseCheckersEnv(
-        colours=config.colours,
+        colours=first_scenario,
         max_steps=config.max_episode_steps,
         seed=config.seed + 10_000,
     )
-    wins = {colour: 0 for colour in config.colours}
+    wins = {}
     lengths: List[int] = []
     returns: List[float] = []
-    for _ in range(config.eval_episodes):
-        obs = env.reset()
+    scenario_counts = {",".join(scenario): 0 for scenario in scenarios}
+    eval_count = max(1, config.eval_episodes, len(scenarios))
+    eval_plan = list(scenarios)
+    if eval_count > len(eval_plan):
+        for i in range(eval_count - len(eval_plan)):
+            eval_plan.append(scenarios[i % len(scenarios)])
+
+    for scenario in eval_plan[:eval_count]:
+        scenario_key = ",".join(scenario)
+        scenario_counts[scenario_key] = scenario_counts.get(scenario_key, 0) + 1
+        obs = env.reset(colours=scenario)
         done = False
         total_reward = 0.0
         while not done:
@@ -84,10 +208,12 @@ def evaluate(agent: PPOAgent, config: TrainConfig) -> dict:
             wins[env.winner] = wins.get(env.winner, 0) + 1
         lengths.append(env.move_count)
         returns.append(total_reward)
+    del env
     return {
         "eval_mean_return": float(np.mean(returns)) if returns else 0.0,
         "eval_mean_length": float(np.mean(lengths)) if lengths else 0.0,
         "eval_wins": wins,
+        "eval_scenarios": scenario_counts,
     }
 
 
@@ -107,27 +233,47 @@ def train(config: TrainConfig) -> PPOAgent:
         except Exception as exc:
             print(f"TensorBoard disabled: {exc}")
 
+    scenarios = build_colour_scenarios(config)
+    sampler = ScenarioSampler(scenarios, config.seed)
+    current_scenario = sampler.next()
+    print(
+        "Training scenarios: "
+        + "; ".join(",".join(scenario) for scenario in scenarios)
+    )
+
     env = RLChineseCheckersEnv(
-        colours=config.colours,
+        colours=current_scenario,
         max_steps=config.max_episode_steps,
         seed=config.seed,
     )
+    visualizer = TrainingVisualizer(env) if config.visualize else None
     agent = PPOAgent(
         env.observation_dim,
         env.action_space.n,
-        config=PPOConfig(),
+        config=PPOConfig(
+            learning_rate=config.learning_rate,
+            update_epochs=config.update_epochs,
+            minibatch_size=config.minibatch_size,
+        ),
         checkpoint_dir=checkpoint_dir,
     )
     checkpoint = agent.load()
     total_steps = int(checkpoint.get("total_steps", 0)) if checkpoint else 0
     update = int(checkpoint.get("update", 0)) if checkpoint else 0
     best_metric = checkpoint.get("best_metric") if checkpoint else None
+    checkpoint_reward_version = (checkpoint.get("extra") or {}).get("reward_version") if checkpoint else None
+    if checkpoint and checkpoint_reward_version != REWARD_VERSION:
+        print(
+            "Checkpoint weights loaded, but reward shaping changed; "
+            "resetting best_model comparison metric."
+        )
+        best_metric = None
     if checkpoint:
         print(f"Resumed PPO from {agent.latest_path()} at step {total_steps}")
     else:
         print("No PPO checkpoint found; starting fresh")
 
-    obs = env.reset(seed=config.seed)
+    obs = env.reset(seed=config.seed, colours=current_scenario)
     episode_return = 0.0
     episode_length = 0
     episode = 0
@@ -145,7 +291,8 @@ def train(config: TrainConfig) -> PPOAgent:
         for _ in range(config.rollout_steps):
             mask = env.get_valid_actions()
             if not mask.any():
-                obs = env.reset()
+                current_scenario = sampler.next()
+                obs = env.reset(colours=current_scenario)
                 episode_return = 0.0
                 episode_length = 0
                 mask = env.get_valid_actions()
@@ -175,14 +322,23 @@ def train(config: TrainConfig) -> PPOAgent:
                     "episode_return": round(episode_return, 6),
                     "episode_length": episode_length,
                     "winner": info.get("winner") or "",
+                    "players": len(current_scenario),
+                    "colours": ",".join(current_scenario),
+                    "pins_in_goal": info.get("pins_in_goal", ""),
+                    "total_distance": info.get("total_distance", ""),
+                    "truncated": bool(info.get("truncated")),
                 }
                 append_csv(csv_path, row)
                 if writer:
                     writer.add_scalar("episode/return", episode_return, total_steps)
                     writer.add_scalar("episode/length", episode_length, total_steps)
-                obs = env.reset()
+                current_scenario = sampler.next()
+                obs = env.reset(colours=current_scenario)
                 episode_return = 0.0
                 episode_length = 0
+
+            if visualizer and total_steps % max(1, config.visualize_every) == 0:
+                visualizer.update(env, total_steps, episode, current_scenario)
 
             if total_steps >= config.total_timesteps:
                 break
@@ -213,7 +369,7 @@ def train(config: TrainConfig) -> PPOAgent:
 
         eval_stats = {}
         if update % config.save_interval == 0 or total_steps >= config.total_timesteps:
-            eval_stats = evaluate(agent, config)
+            eval_stats = evaluate(agent, config, scenarios)
             metric = eval_stats["eval_mean_return"]
             if best_metric is None or metric > best_metric:
                 best_metric = metric
@@ -222,14 +378,14 @@ def train(config: TrainConfig) -> PPOAgent:
                     total_steps=total_steps,
                     update=update,
                     best_metric=best_metric,
-                    extra={"eval": eval_stats},
+                    extra={"eval": eval_stats, "reward_version": REWARD_VERSION},
                 )
             agent.save(
                 agent.latest_path(),
                 total_steps=total_steps,
                 update=update,
                 best_metric=best_metric,
-                extra={"eval": eval_stats},
+                extra={"eval": eval_stats, "reward_version": REWARD_VERSION},
             )
 
         log_row = {
@@ -244,44 +400,93 @@ def train(config: TrainConfig) -> PPOAgent:
                 writer.add_scalar(f"ppo/{key}", value, total_steps)
             if eval_stats:
                 writer.add_scalar("eval/mean_return", eval_stats["eval_mean_return"], total_steps)
+            writer.flush()
 
         print(
             f"step={total_steps} update={update} "
             f"loss={metrics['loss']:.4f} entropy={metrics['entropy']:.4f} "
+            f"players={len(current_scenario)} colours={','.join(current_scenario)} "
             f"best={best_metric if best_metric is not None else 'n/a'}"
         )
 
-    agent.save(agent.latest_path(), total_steps=total_steps, update=update, best_metric=best_metric)
+        del batch, obs_buf, mask_buf, action_buf, logprob_buf, reward_buf, done_buf, value_buf
+        del values, rewards, dones, advantages, returns
+        if update % max(1, config.memory_cleanup_interval) == 0:
+            agent.cleanup_memory()
+            gc.collect()
+
+    agent.save(
+        agent.latest_path(),
+        total_steps=total_steps,
+        update=update,
+        best_metric=best_metric,
+        extra={"reward_version": REWARD_VERSION},
+    )
     if writer:
         writer.close()
+    if visualizer:
+        visualizer.close()
     return agent
 
 
 def parse_args(argv=None) -> TrainConfig:
     parser = argparse.ArgumentParser(description="Train a masked PPO self-play agent.")
     parser.add_argument("--total-timesteps", type=int, default=20_000)
-    parser.add_argument("--rollout-steps", type=int, default=1024)
-    parser.add_argument("--max-episode-steps", type=int, default=500)
-    parser.add_argument("--colours", default="red,blue")
+    parser.add_argument("--rollout-steps", type=int, default=512)
+    parser.add_argument("--max-episode-steps", type=int, default=700)
+    parser.add_argument(
+        "--colours",
+        default="all",
+        help="Comma-separated colours for one setup, or 'all' for sampled 2/4/6-player combinations.",
+    )
+    parser.add_argument(
+        "--player-counts",
+        default="2,4,6",
+        help="Player counts to include when --colours all is used.",
+    )
+    parser.add_argument(
+        "--single-colour-scenario",
+        action="store_true",
+        help="Use exactly --colours instead of all valid combinations.",
+    )
     parser.add_argument("--seed", type=int, default=7)
     parser.add_argument("--checkpoint-dir", default=None)
     parser.add_argument("--log-dir", default=None)
     parser.add_argument("--save-interval", type=int, default=5)
     parser.add_argument("--eval-episodes", type=int, default=4)
     parser.add_argument("--tensorboard", action="store_true")
+    parser.add_argument("--visualize", action="store_true")
+    parser.add_argument("--visualize-every", type=int, default=20)
+    parser.add_argument("--learning-rate", type=float, default=3e-4)
+    parser.add_argument("--update-epochs", type=int, default=4)
+    parser.add_argument("--minibatch-size", type=int, default=256)
+    parser.add_argument("--memory-cleanup-interval", type=int, default=1)
     args = parser.parse_args(argv)
     colours = tuple(colour.strip() for colour in args.colours.split(",") if colour.strip())
+    player_counts = tuple(
+        int(count.strip())
+        for count in args.player_counts.split(",")
+        if count.strip()
+    )
     return TrainConfig(
         total_timesteps=args.total_timesteps,
         rollout_steps=args.rollout_steps,
         max_episode_steps=args.max_episode_steps,
         colours=colours,
+        player_counts=player_counts,
+        all_combinations=not args.single_colour_scenario,
         seed=args.seed,
         checkpoint_dir=args.checkpoint_dir,
         log_dir=args.log_dir,
         save_interval=args.save_interval,
         eval_episodes=args.eval_episodes,
         tensorboard=args.tensorboard,
+        visualize=args.visualize,
+        visualize_every=args.visualize_every,
+        learning_rate=args.learning_rate,
+        update_epochs=args.update_epochs,
+        minibatch_size=args.minibatch_size,
+        memory_cleanup_interval=args.memory_cleanup_interval,
     )
 
 
@@ -291,4 +496,3 @@ def main(argv=None):
 
 if __name__ == "__main__":
     main()
-
