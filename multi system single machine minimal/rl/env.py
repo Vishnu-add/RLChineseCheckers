@@ -111,15 +111,17 @@ class RLChineseCheckersEnv:
     def __init__(
         self,
         colours: Sequence[str] = ("red", "blue"),
-        max_steps: int = 500,
-        win_reward: float = 10.0,
-        illegal_reward: float = -1.0,
-        step_penalty: float = 0.002,
-        distance_reward_scale: float = 0.25,
-        goal_entry_reward: float = 2.0,
-        goal_exit_penalty: float = 4.0,
-        repeat_position_penalty: float = 0.02,
-        truncation_progress_scale: float = 0.15,
+        max_steps: int = 1000,
+        win_reward: float = 50.0,
+        illegal_reward: float = -5.0,
+        step_penalty: float = 0.01,
+        distance_reward_scale: float = 0.50,
+        goal_entry_reward: float = 5.0,
+        goal_exit_penalty: float = 8.0,
+        repeat_position_penalty: float = 0.05,
+        truncation_progress_scale: float = -5.0,
+        inactivity_threshold: int = 200,
+        inactivity_penalty: float = -10.0,
         seed: Optional[int] = None,
     ):
         if len(colours) < 2:
@@ -134,6 +136,8 @@ class RLChineseCheckersEnv:
         self.goal_exit_penalty = float(goal_exit_penalty)
         self.repeat_position_penalty = float(repeat_position_penalty)
         self.truncation_progress_scale = float(truncation_progress_scale)
+        self.inactivity_threshold = int(inactivity_threshold)
+        self.inactivity_penalty = float(inactivity_penalty)
         self.rng = random.Random(seed)
 
         self.board: HexBoard = make_quiet_board()
@@ -178,6 +182,8 @@ class RLChineseCheckersEnv:
         self.move_count = 0
         self.done = False
         self.winner = None
+        self.inactivity_steps = 0
+        self.last_progress_score = {colour: 0.0 for colour in self.colours}
         for colour, pins in self.pins_by_colour.items():
             for pin in pins:
                 self.position_visit_counts[(colour, pin.id, pin.axialindex)] += 1
@@ -322,19 +328,21 @@ class RLChineseCheckersEnv:
         goal_delta = after["pins_in_goal"] - before["pins_in_goal"]
         move_span = self._axial_distance(from_index, decoded.to_index)
 
-        reward = (
-            distance_delta * self.distance_reward_scale
-            + goal_delta * self.goal_entry_reward
-            + min(move_span, 6) * 0.01
-            - self.step_penalty
-        )
+        # Base reward structure
+        distance_reward = distance_delta * self.distance_reward_scale
+        goal_reward = goal_delta * self.goal_entry_reward
+        move_reward = min(move_span, 6) * 0.05
+        
+        reward = distance_reward + goal_reward + move_reward - self.step_penalty
+        
         if was_in_goal and not is_in_goal:
             reward -= self.goal_exit_penalty
 
+        # Penalize repetitive moves
         visit_key = (colour, decoded.pin_id, decoded.to_index)
         repeat_count = self.position_visit_counts[visit_key]
-        if repeat_count:
-            reward -= min(0.25, repeat_count * self.repeat_position_penalty)
+        if repeat_count > 2:
+            reward -= min(0.50, repeat_count * self.repeat_position_penalty)
         self.position_visit_counts[visit_key] += 1
 
         info = {
@@ -347,24 +355,45 @@ class RLChineseCheckersEnv:
             "total_distance": int(after["total_distance"]),
         }
 
+        # Check for win condition
         if self.check_win(colour):
             self.done = True
             self.winner = colour
             reward += self.win_reward
             info["winner"] = colour
+            info["episode_completion"] = "WIN"
+        # Check for truncation (max steps exceeded)
         elif self.move_count >= self.max_steps:
             self.done = True
             info["truncated"] = True
-            reward += self.progress_score(colour) * self.truncation_progress_scale
+            # Heavy penalty for not completing
+            reward += self.truncation_progress_scale
+            info["episode_completion"] = "TRUNCATED"
         else:
-            skipped = 0
-            self._advance_turn()
-            while not self._has_any_legal_move(self.current_colour) and skipped < len(self.turn_order):
-                self._advance_turn()
-                skipped += 1
-            if skipped >= len(self.turn_order):
+            # Check for inactivity (no progress)
+            current_progress = self.progress_score(colour)
+            if current_progress <= self.last_progress_score[colour]:
+                self.inactivity_steps += 1
+            else:
+                self.inactivity_steps = 0
+                self.last_progress_score[colour] = current_progress
+            
+            if self.inactivity_steps >= self.inactivity_threshold:
                 self.done = True
-                info["draw"] = True
+                reward += self.inactivity_penalty
+                info["inactivity_termination"] = True
+                info["episode_completion"] = "INACTIVITY"
+            else:
+                # Advance turn
+                skipped = 0
+                self._advance_turn()
+                while not self._has_any_legal_move(self.current_colour) and skipped < len(self.turn_order):
+                    self._advance_turn()
+                    skipped += 1
+                if skipped >= len(self.turn_order):
+                    self.done = True
+                    info["draw"] = True
+                    info["episode_completion"] = "DRAW"
 
         return self.get_observation(), float(reward), self.done, info
 

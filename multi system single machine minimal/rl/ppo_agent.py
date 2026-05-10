@@ -15,7 +15,7 @@ from torch.distributions import Categorical
 
 @dataclass
 class PPOConfig:
-    learning_rate: float = 3e-4
+    learning_rate: float = 1e-4
     gamma: float = 0.99
     gae_lambda: float = 0.95
     clip_coef: float = 0.2
@@ -23,8 +23,8 @@ class PPOConfig:
     vf_coef: float = 0.5
     max_grad_norm: float = 0.5
     update_epochs: int = 4
-    minibatch_size: int = 256
-    hidden_sizes: Sequence[int] = (256, 256)
+    minibatch_size: int = 128
+    hidden_sizes: Sequence[int] = (512, 512)
 
 
 class ActorCritic(nn.Module):

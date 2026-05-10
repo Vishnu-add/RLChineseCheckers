@@ -33,52 +33,64 @@ REWARD_VERSION = "dense_target_v2"
 
 @dataclass
 class TrainConfig:
-    total_timesteps: int = 20_000
+    total_timesteps: int = 5_000_000
     rollout_steps: int = 512
-    max_episode_steps: int = 700
-    colours: Sequence[str] = ("all",)
-    player_counts: Sequence[int] = (2, 4, 6)
-    all_combinations: bool = True
+    max_episode_steps: int = 1000
+    num_of_players: Sequence[int] = (2,)
+    all_combinations: bool = False
     seed: int = 7
     checkpoint_dir: Optional[str] = None
     log_dir: Optional[str] = None
-    save_interval: int = 5
-    eval_episodes: int = 4
+    save_interval: int = 10
+    eval_episodes: int = 8
     deterministic_eval: bool = True
     tensorboard: bool = False
     visualize: bool = False
-    visualize_every: int = 20
-    learning_rate: float = 3e-4
+    visualize_every: int = 50
+    learning_rate: float = 1e-4
     update_epochs: int = 4
-    minibatch_size: int = 256
-    memory_cleanup_interval: int = 1
+    minibatch_size: int = 128
+    memory_cleanup_interval: int = 5
+    strict_training: bool = True
 
 
 def build_colour_scenarios(config: TrainConfig) -> List[Tuple[str, ...]]:
     """
-    Return colour/player combinations used for self-play.
-
-    The default is all valid opposite-pair combinations:
-      - 2 players: each opposite pair
-      - 4 players: every two-pair combination
-      - 6 players: all three pairs
+    Build colour/player combinations for training.
+    
+    If num_of_players is provided, generates all valid combinations for those counts.
+    Otherwise generates combinations for all even player counts from 2 to 6.
+    
+    Args:
+        config: TrainConfig with num_of_players list
+        
+    Returns:
+        List of colour tuples representing player scenarios
     """
-    colours = tuple(colour for colour in config.colours if colour)
-    if not config.all_combinations and colours and colours != ("all",):
-        return [colours]
-    if colours and colours != ("all",):
-        return [colours]
-
     scenarios: List[Tuple[str, ...]] = []
-    valid_counts = {int(count) for count in config.player_counts}
-    for player_count in sorted(valid_counts):
+    
+    # Use num_of_players if provided, otherwise default to (2,)
+    player_counts = list(config.num_of_players) if config.num_of_players else [2]
+    
+    for player_count in sorted(set(player_counts)):
+        # Validate player count
         if player_count % 2 != 0 or player_count < 2 or player_count > 6:
+            print(f"Warning: skipping invalid player count {player_count} (must be even, 2-6)")
             continue
+        
         pair_count = player_count // 2
+        
+        # Generate all combinations of opposite pairs
         for pair_group in itertools.combinations(OPPOSITE_PAIRS, pair_count):
             scenario = tuple(colour for pair in pair_group for colour in pair)
             scenarios.append(scenario)
-    return scenarios or [("red", "blue")]
+    
+    # If no valid scenarios, default to 2-player
+    if not scenarios:
+        print("Warning: no valid scenarios generated, defaulting to 2-player red vs blue")
+        scenarios = [("red", "blue")]
+    
+    return scenarios
 
 
 class ScenarioSampler:
@@ -174,14 +186,26 @@ def append_csv(path: str, row: dict):
 
 
 def evaluate(agent: PPOAgent, config: TrainConfig, scenarios: Sequence[Tuple[str, ...]]) -> dict:
-    """Run short deterministic self-play evaluation with the current policy."""
+    """Run deterministic self-play evaluation with the current policy."""
+    if not scenarios:
+        return {
+            "eval_mean_return": 0.0,
+            "eval_mean_length": 0.0,
+            "eval_wins": {},
+            "eval_scenarios": {},
+            "eval_completion_rate": 0.0,
+            "eval_games_completed": 0,
+        }
+    
     first_scenario = scenarios[0]
     env = RLChineseCheckersEnv(
         colours=first_scenario,
         max_steps=config.max_episode_steps,
         seed=config.seed + 10_000,
     )
+    
     wins = {}
+    completions = {"WIN": 0, "TRUNCATED": 0, "DRAW": 0, "INACTIVITY": 0}
     lengths: List[int] = []
     returns: List[float] = []
     scenario_counts = {",".join(scenario): 0 for scenario in scenarios}
@@ -204,16 +228,30 @@ def evaluate(agent: PPOAgent, config: TrainConfig, scenarios: Sequence[Tuple[str
             action, _, _ = agent.act(obs, mask, deterministic=config.deterministic_eval)
             obs, reward, done, info = env.step(action)
             total_reward += reward
+        
         if env.winner:
             wins[env.winner] = wins.get(env.winner, 0) + 1
+        
+        completion_type = info.get("episode_completion", "UNKNOWN")
+        if completion_type in completions:
+            completions[completion_type] += 1
+        
         lengths.append(env.move_count)
         returns.append(total_reward)
+    
     del env
+    
+    total_games = eval_count if eval_count > 0 else 1
+    completion_rate = float(completions["WIN"]) / float(total_games) if total_games > 0 else 0.0
+    
     return {
         "eval_mean_return": float(np.mean(returns)) if returns else 0.0,
         "eval_mean_length": float(np.mean(lengths)) if lengths else 0.0,
         "eval_wins": wins,
+        "eval_completions": completions,
         "eval_scenarios": scenario_counts,
+        "eval_completion_rate": completion_rate,
+        "eval_games_completed": completions["WIN"],
     }
 
 
@@ -278,6 +316,7 @@ def train(config: TrainConfig) -> PPOAgent:
     episode_length = 0
     episode = 0
     csv_path = os.path.join(log_dir, "ppo_training.csv")
+    eval_csv_path = os.path.join(log_dir, "ppo_evaluation.csv")
 
     while total_steps < config.total_timesteps:
         obs_buf = []
@@ -315,23 +354,25 @@ def train(config: TrainConfig) -> PPOAgent:
 
             if done:
                 episode += 1
+                completion = info.get("episode_completion", "UNKNOWN")
                 row = {
                     "total_steps": total_steps,
                     "update": update,
                     "episode": episode,
                     "episode_return": round(episode_return, 6),
                     "episode_length": episode_length,
+                    "episode_completion": completion,
                     "winner": info.get("winner") or "",
                     "players": len(current_scenario),
                     "colours": ",".join(current_scenario),
                     "pins_in_goal": info.get("pins_in_goal", ""),
                     "total_distance": info.get("total_distance", ""),
-                    "truncated": bool(info.get("truncated")),
                 }
                 append_csv(csv_path, row)
                 if writer:
                     writer.add_scalar("episode/return", episode_return, total_steps)
                     writer.add_scalar("episode/length", episode_length, total_steps)
+                    writer.add_scalar("episode/completion_win", 1.0 if completion == "WIN" else 0.0, total_steps)
                 current_scenario = sampler.next()
                 obs = env.reset(colours=current_scenario)
                 episode_return = 0.0
@@ -370,9 +411,12 @@ def train(config: TrainConfig) -> PPOAgent:
         eval_stats = {}
         if update % config.save_interval == 0 or total_steps >= config.total_timesteps:
             eval_stats = evaluate(agent, config, scenarios)
-            metric = eval_stats["eval_mean_return"]
-            if best_metric is None or metric > best_metric:
-                best_metric = metric
+            # Use completion rate as primary metric (win rate), then return as tiebreaker
+            metric = eval_stats.get("eval_completion_rate", 0.0)
+            metric_secondary = eval_stats.get("eval_mean_return", 0.0)
+            
+            if best_metric is None or metric > best_metric[0] or (metric == best_metric[0] and metric_secondary > best_metric[1]):
+                best_metric = (metric, metric_secondary)
                 agent.save(
                     agent.best_path(),
                     total_steps=total_steps,
@@ -380,6 +424,8 @@ def train(config: TrainConfig) -> PPOAgent:
                     best_metric=best_metric,
                     extra={"eval": eval_stats, "reward_version": REWARD_VERSION},
                 )
+                print(f"  New best model: completion_rate={metric:.4f}, return={metric_secondary:.4f}")
+            
             agent.save(
                 agent.latest_path(),
                 total_steps=total_steps,
@@ -387,20 +433,47 @@ def train(config: TrainConfig) -> PPOAgent:
                 best_metric=best_metric,
                 extra={"eval": eval_stats, "reward_version": REWARD_VERSION},
             )
+            
+            # Log evaluation stats
+            eval_row = {
+                "total_steps": total_steps,
+                "update": update,
+                "eval_completion_rate": round(eval_stats.get("eval_completion_rate", 0.0), 4),
+                "eval_games_completed": eval_stats.get("eval_games_completed", 0),
+                "eval_mean_return": round(eval_stats.get("eval_mean_return", 0.0), 6),
+                "eval_mean_length": round(eval_stats.get("eval_mean_length", 0.0), 2),
+                "eval_wins": str(eval_stats.get("eval_wins", {})),
+                "eval_completions": str(eval_stats.get("eval_completions", {})),
+            }
+            append_csv(eval_csv_path, eval_row)
 
         log_row = {
             "total_steps": total_steps,
             "update": update,
             **{key: round(value, 6) for key, value in metrics.items()},
-            "best_metric": "" if best_metric is None else round(float(best_metric), 6),
+            "best_completion_rate": "" if best_metric is None else round(float(best_metric[0]), 4),
+            "best_return": "" if best_metric is None else round(float(best_metric[1]), 6),
         }
         append_csv(os.path.join(log_dir, "ppo_updates.csv"), log_row)
         if writer:
             for key, value in metrics.items():
                 writer.add_scalar(f"ppo/{key}", value, total_steps)
-            if eval_stats:
-                writer.add_scalar("eval/mean_return", eval_stats["eval_mean_return"], total_steps)
-            writer.flush()
+            if best_metric:
+                writer.add_scalar("best/completion_rate", best_metric[0], total_steps)
+                writer.add_scalar("best/return", best_metric[1], total_steps)
+        
+        # Periodic progress printing
+        if update % (config.save_interval * 2) == 0:
+            best_rate = best_metric[0] if best_metric else 0.0
+            print(
+                f"[Step {total_steps:,}] Episode {episode} | "
+                f"Best completion_rate={best_rate:.4f} | "
+                f"Recent return={episode_return:.4f}"
+            )
+            if writer:
+                if eval_stats:
+                    writer.add_scalar("eval/mean_return", eval_stats["eval_mean_return"], total_steps)
+                writer.flush()
 
         print(
             f"step={total_steps} update={update} "
