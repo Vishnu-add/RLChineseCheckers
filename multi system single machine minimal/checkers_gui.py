@@ -70,6 +70,7 @@ class BoardGUI:
         self.root.mainloop()
 
     def refresh(self, newpins):
+        self.canvas.delete("all")
         self.pins = newpins
         self.draw_board()
         self.draw_pins()
