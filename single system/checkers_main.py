@@ -15,6 +15,7 @@ import time
 from rl.env import RLChineseCheckersEnv
 from rl.inference import RLMoveSelector
 from rl.train_ppo import TrainConfig, train as train_ppo_agent
+from rl.train_az import AZTrainConfig, train as train_az_agent
 
 running = True
 num_players = 0
@@ -28,9 +29,9 @@ def parse_cli_args():
     parser = argparse.ArgumentParser(description="Chinese Checkers single-system runner")
     parser.add_argument(
         "--rl-mode",
-        choices=["human", "train", "ai-vs-ai"],
+        choices=["human", "train", "train-az", "ai-vs-ai"],
         default="human",
-        help="human keeps the original prompt flow; train runs PPO; ai-vs-ai runs an autonomous match.",
+        help="human keeps the original prompt flow; train runs PPO; train-az runs AlphaZero-style self-play; ai-vs-ai runs an autonomous match.",
     )
     parser.add_argument(
         "--ai-colours",
@@ -117,6 +118,26 @@ def run_training_from_args(args):
     train_ppo_agent(config)
 
 
+def run_training_az_from_args(args):
+    colours = tuple(parse_colour_list(args.train_colours))
+    player_counts = tuple(int(count.strip()) for count in args.player_counts.split(",") if count.strip())
+    config = AZTrainConfig(
+        total_iterations=args.total_timesteps // 20 if args.total_timesteps > 20 else args.total_timesteps,
+        games_per_iteration=max(4, args.rollout_steps // 128),
+        num_simulations=32,
+        max_episode_steps=args.max_episode_steps,
+        player_counts=player_counts,
+        seed=args.seed,
+        checkpoint_dir=args.checkpoint_dir,
+        log_dir=args.log_dir,
+        learning_rate=args.learning_rate,
+        batch_size=args.minibatch_size,
+        epochs=args.update_epochs,
+        tensorboard=args.tensorboard,
+    )
+    train_az_agent(config)
+
+
 def run_ai_vs_ai_from_args(args):
     colours = tuple(parse_colour_list(args.train_colours) or ["red", "blue"])
     env = RLChineseCheckersEnv(
@@ -162,6 +183,9 @@ if __name__ == "__main__":
     args = parse_cli_args()
     if args.rl_mode == "train":
         run_training_from_args(args)
+        sys.exit(0)
+    if args.rl_mode == "train-az":
+        run_training_az_from_args(args)
         sys.exit(0)
     if args.rl_mode == "ai-vs-ai":
         run_ai_vs_ai_from_args(args)

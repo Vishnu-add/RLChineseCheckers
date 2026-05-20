@@ -21,12 +21,13 @@ def main():
     
     # Option 1: Train for 2 players only (fastest, good for initial testing)
     config = TrainConfig(
-        total_timesteps=1_000_000,
+        total_timesteps=3_000_000,
         num_of_players=(2,),           # Change this to (2, 4, 6) for all variants
         max_episode_steps=1000,
         eval_episodes=8,
         save_interval=10,
-        learning_rate=1e-4,
+        learning_rate=5e-5,
+        entropy_coef=0.08,
     )
     
     # Option 2: Train for 2 and 4 players

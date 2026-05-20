@@ -11,6 +11,8 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 from typing import List, Optional, Sequence, Tuple
+import copy
+import random
 
 import numpy as np
 
@@ -47,11 +49,14 @@ class TrainConfig:
     tensorboard: bool = False
     visualize: bool = False
     visualize_every: int = 50
-    learning_rate: float = 1e-4
+    learning_rate: float = 5e-5
     update_epochs: int = 4
     minibatch_size: int = 128
+    entropy_coef: float = 0.08
     memory_cleanup_interval: int = 5
     strict_training: bool = True
+    opponent_pool_size: int = 5
+    opponent_pool_size: int = 5
 
 
 def build_colour_scenarios(config: TrainConfig) -> List[Tuple[str, ...]]:
@@ -292,6 +297,7 @@ def train(config: TrainConfig) -> PPOAgent:
             learning_rate=config.learning_rate,
             update_epochs=config.update_epochs,
             minibatch_size=config.minibatch_size,
+            ent_coef=config.entropy_coef,
         ),
         checkpoint_dir=checkpoint_dir,
     )
@@ -312,11 +318,13 @@ def train(config: TrainConfig) -> PPOAgent:
         print("No PPO checkpoint found; starting fresh")
 
     obs = env.reset(seed=config.seed, colours=current_scenario)
+    training_colour = current_scenario[0]
     episode_return = 0.0
     episode_length = 0
     episode = 0
     csv_path = os.path.join(log_dir, "ppo_training.csv")
     eval_csv_path = os.path.join(log_dir, "ppo_evaluation.csv")
+    opponent_pool = []
 
     while total_steps < config.total_timesteps:
         obs_buf = []
@@ -328,24 +336,35 @@ def train(config: TrainConfig) -> PPOAgent:
         value_buf = []
 
         for _ in range(config.rollout_steps):
-            mask = env.get_valid_actions()
-            if not mask.any():
+            if env.done:
                 current_scenario = sampler.next()
+                training_colour = current_scenario[0]
                 obs = env.reset(colours=current_scenario)
                 episode_return = 0.0
                 episode_length = 0
-                mask = env.get_valid_actions()
+                if len(opponent_pool) < config.opponent_pool_size:
+                    opponent_pool.append(copy.deepcopy(agent))
 
-            action, log_prob, value = agent.act(obs, mask, deterministic=False)
+            obs = env.get_observation()
+            mask = env.get_valid_actions()
+            prev_colour = env.current_colour
+            if prev_colour == training_colour:
+                action, log_prob, value = agent.act(obs, mask, deterministic=False)
+                obs_buf.append(obs)
+                mask_buf.append(mask)
+                action_buf.append(action)
+                logprob_buf.append(log_prob)
+                value_buf.append(value)
+            else:
+                opp_agent = random.choice(opponent_pool) if opponent_pool else agent
+                action, _, _ = opp_agent.act(obs, mask, deterministic=True)
+
             next_obs, reward, done, info = env.step(action)
+            obs = next_obs
 
-            obs_buf.append(obs)
-            mask_buf.append(mask)
-            action_buf.append(action)
-            logprob_buf.append(log_prob)
-            reward_buf.append(reward)
-            done_buf.append(done)
-            value_buf.append(value)
+            if prev_colour == training_colour:
+                reward_buf.append(reward)
+                done_buf.append(done)
 
             total_steps += 1
             episode_return += reward
@@ -367,16 +386,21 @@ def train(config: TrainConfig) -> PPOAgent:
                     "colours": ",".join(current_scenario),
                     "pins_in_goal": info.get("pins_in_goal", ""),
                     "total_distance": info.get("total_distance", ""),
+                    "inactivity": 1 if completion == "INACTIVITY" else 0,
                 }
                 append_csv(csv_path, row)
                 if writer:
                     writer.add_scalar("episode/return", episode_return, total_steps)
                     writer.add_scalar("episode/length", episode_length, total_steps)
                     writer.add_scalar("episode/completion_win", 1.0 if completion == "WIN" else 0.0, total_steps)
+                    writer.add_scalar("episode/inactivity", 1 if completion == "INACTIVITY" else 0, total_steps)
                 current_scenario = sampler.next()
+                training_colour = current_scenario[0]
                 obs = env.reset(colours=current_scenario)
                 episode_return = 0.0
                 episode_length = 0
+                if len(opponent_pool) < config.opponent_pool_size:
+                    opponent_pool.append(copy.deepcopy(agent))
 
             if visualizer and total_steps % max(1, config.visualize_every) == 0:
                 visualizer.update(env, total_steps, episode, current_scenario)
@@ -530,10 +554,12 @@ def parse_args(argv=None) -> TrainConfig:
     parser.add_argument("--tensorboard", action="store_true")
     parser.add_argument("--visualize", action="store_true")
     parser.add_argument("--visualize-every", type=int, default=20)
-    parser.add_argument("--learning-rate", type=float, default=3e-4)
+    parser.add_argument("--learning-rate", type=float, default=5e-5)
+    parser.add_argument("--entropy-coef", type=float, default=0.08)
     parser.add_argument("--update-epochs", type=int, default=4)
     parser.add_argument("--minibatch-size", type=int, default=256)
     parser.add_argument("--memory-cleanup-interval", type=int, default=1)
+    parser.add_argument("--opponent-pool-size", type=int, default=5)
     args = parser.parse_args(argv)
     colours = tuple(colour.strip() for colour in args.colours.split(",") if colour.strip())
     player_counts = tuple(
@@ -545,8 +571,7 @@ def parse_args(argv=None) -> TrainConfig:
         total_timesteps=args.total_timesteps,
         rollout_steps=args.rollout_steps,
         max_episode_steps=args.max_episode_steps,
-        colours=colours,
-        player_counts=player_counts,
+        num_of_players=player_counts,
         all_combinations=not args.single_colour_scenario,
         seed=args.seed,
         checkpoint_dir=args.checkpoint_dir,
@@ -557,9 +582,11 @@ def parse_args(argv=None) -> TrainConfig:
         visualize=args.visualize,
         visualize_every=args.visualize_every,
         learning_rate=args.learning_rate,
+        entropy_coef=args.entropy_coef,
         update_epochs=args.update_epochs,
         minibatch_size=args.minibatch_size,
         memory_cleanup_interval=args.memory_cleanup_interval,
+        opponent_pool_size=args.opponent_pool_size,
     )
 
 

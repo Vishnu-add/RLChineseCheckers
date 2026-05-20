@@ -37,6 +37,7 @@ class ChineseCheckersStateEncoder:
       - target triangle
       - current-player colour one-hot
       - normalized move count
+      - progress features: own_pins_in_goal, own_avg_distance, opp_pins_in_goal, opp_avg_distance
     """
 
     feature_planes = 5
@@ -45,7 +46,8 @@ class ChineseCheckersStateEncoder:
         self.board = board if board is not None else make_quiet_board()
         self.max_steps = max(1, int(max_steps))
         self.board_size = len(self.board.cells)
-        self.observation_dim = self.board_size * self.feature_planes + len(COLOUR_ORDER) + 1
+        # Additional progress features: own_pins_in_goal, own_avg_distance, opp_pins_in_goal, opp_avg_distance
+        self.observation_dim = self.board_size * self.feature_planes + len(COLOUR_ORDER) + 1 + 4
 
     def _entry_to_index(self, entry) -> int:
         if hasattr(entry, "axialindex"):
@@ -54,6 +56,45 @@ class ChineseCheckersStateEncoder:
 
     def _indices(self, entries: Iterable) -> List[int]:
         return [self._entry_to_index(entry) for entry in entries]
+
+    def _axial_distance(self, a_idx: int, b_idx: int) -> int:
+        a = self.board.cells[a_idx]
+        b = self.board.cells[b_idx]
+        dq = abs(a.q - b.q)
+        dr = abs(a.r - b.r)
+        ds = abs((-a.q - a.r) - (-b.q - b.r))
+        return max(dq, dr, ds)
+
+    def _pin_distance_to_target(self, colour: str, pin_index: int) -> int:
+        """Return the nearest distance from a pin/cell to its target triangle."""
+        target_colour = self.board.colour_opposites[colour]
+        target_indices = self.board.axial_of_colour(target_colour)
+        return min(self._axial_distance(pin_index, target) for target in target_indices)
+
+    def _progress_features(self, pins_by_colour: Mapping[str, Iterable], current_colour: str) -> Tuple[float, float, float, float]:
+        """Compute progress features: own_pins_in_goal, own_avg_distance, opp_pins_in_goal, opp_avg_distance."""
+        own_pins = list(pins_by_colour.get(current_colour, []))
+        opp_colours = [c for c in pins_by_colour if c != current_colour]
+        opp_pins = [pin for c in opp_colours for pin in pins_by_colour[c]]
+
+        # Own progress
+        own_in_goal = sum(1 for pin in own_pins if self.board.cells[pin.axialindex].postype == self.board.colour_opposites[current_colour])
+        own_total_dist = sum(self._pin_distance_to_target(current_colour, pin.axialindex) for pin in own_pins)
+        own_avg_dist = own_total_dist / len(own_pins) if own_pins else 0.0
+        own_in_goal_norm = own_in_goal / 10.0  # 10 pins max
+        own_avg_dist_norm = own_avg_dist / 20.0  # rough max distance
+
+        # Opponent progress (average across opponents)
+        if opp_pins:
+            opp_in_goal = sum(1 for pin in opp_pins if self.board.cells[pin.axialindex].postype == self.board.colour_opposites[pin.color])
+            opp_total_dist = sum(self._pin_distance_to_target(pin.color, pin.axialindex) for pin in opp_pins)
+            opp_avg_dist = opp_total_dist / len(opp_pins)
+            opp_in_goal_norm = opp_in_goal / (len(opp_colours) * 10.0)
+            opp_avg_dist_norm = opp_avg_dist / 20.0
+        else:
+            opp_in_goal_norm = opp_avg_dist_norm = 0.0
+
+        return own_in_goal_norm, own_avg_dist_norm, opp_in_goal_norm, opp_avg_dist_norm
 
     def encode(
         self,
@@ -95,7 +136,15 @@ class ChineseCheckersStateEncoder:
         colour_offset = board_size * self.feature_planes
         if current_colour in COLOUR_ORDER:
             obs[colour_offset + COLOUR_ORDER.index(current_colour)] = 1.0
-        obs[-1] = min(float(move_count) / float(self.max_steps), 1.0)
+        obs[-5] = min(float(move_count) / float(self.max_steps), 1.0)
+        
+        # Add progress features
+        own_in_goal, own_avg_dist, opp_in_goal, opp_avg_dist = self._progress_features(pins_by_colour, current_colour)
+        obs[-4] = own_in_goal
+        obs[-3] = own_avg_dist
+        obs[-2] = opp_in_goal
+        obs[-1] = opp_avg_dist
+        
         return obs
 
 
@@ -114,14 +163,14 @@ class RLChineseCheckersEnv:
         max_steps: int = 1000,
         win_reward: float = 50.0,
         illegal_reward: float = -5.0,
-        step_penalty: float = 0.01,
-        distance_reward_scale: float = 0.50,
-        goal_entry_reward: float = 5.0,
-        goal_exit_penalty: float = 8.0,
-        repeat_position_penalty: float = 0.05,
-        truncation_progress_scale: float = -5.0,
-        inactivity_threshold: int = 200,
-        inactivity_penalty: float = -10.0,
+        step_penalty: float = 0.02,
+        distance_reward_scale: float = 0.75,
+        goal_entry_reward: float = 8.0,
+        goal_exit_penalty: float = 10.0,
+        repeat_position_penalty: float = 0.15,
+        truncation_progress_scale: float = -10.0,
+        inactivity_threshold: int = 150,
+        inactivity_penalty: float = -15.0,
         seed: Optional[int] = None,
     ):
         if len(colours) < 2:
@@ -184,9 +233,11 @@ class RLChineseCheckersEnv:
         self.winner = None
         self.inactivity_steps = 0
         self.last_progress_score = {colour: 0.0 for colour in self.colours}
+        self.state_visit_counts = defaultdict(int)
         for colour, pins in self.pins_by_colour.items():
             for pin in pins:
                 self.position_visit_counts[(colour, pin.id, pin.axialindex)] += 1
+        self._record_state_visit()
         return self.get_observation()
 
     def _compute_turn_order(self, colours: Sequence[str]) -> List[str]:
@@ -245,6 +296,16 @@ class RLChineseCheckersEnv:
         target_colour = self.board.colour_opposites[colour]
         target_indices = self.board.axial_of_colour(target_colour)
         return min(self._axial_distance(pin_index, target) for target in target_indices)
+
+    def _state_signature(self) -> Tuple[str, Tuple[Tuple[str, int, int], ...]]:
+        state = []
+        for colour in sorted(self.pins_by_colour):
+            for pin in sorted(self.pins_by_colour[colour], key=lambda pin: pin.id):
+                state.append((colour, pin.id, pin.axialindex))
+        return (self.current_colour, tuple(state))
+
+    def _record_state_visit(self) -> None:
+        self.state_visit_counts[self._state_signature()] += 1
 
     def target_stats(self, colour: str) -> Dict[str, float]:
         """Return interpretable progress stats for reward shaping and logging."""
@@ -331,19 +392,26 @@ class RLChineseCheckersEnv:
         # Base reward structure
         distance_reward = distance_delta * self.distance_reward_scale
         goal_reward = goal_delta * self.goal_entry_reward
-        move_reward = min(move_span, 6) * 0.05
-        
+        move_reward = min(move_span, 6) * 0.20
+
         reward = distance_reward + goal_reward + move_reward - self.step_penalty
-        
+
         if was_in_goal and not is_in_goal:
             reward -= self.goal_exit_penalty
 
         # Penalize repetitive moves
         visit_key = (colour, decoded.pin_id, decoded.to_index)
         repeat_count = self.position_visit_counts[visit_key]
-        if repeat_count > 2:
-            reward -= min(0.50, repeat_count * self.repeat_position_penalty)
+        if repeat_count > 0:
+            reward -= min(1.0, repeat_count * self.repeat_position_penalty)
         self.position_visit_counts[visit_key] += 1
+
+        # Penalize repeated board states to discourage circular play
+        state_key = self._state_signature()
+        state_repeat_count = self.state_visit_counts[state_key]
+        if state_repeat_count > 0:
+            reward -= min(1.0, state_repeat_count * 0.25)
+        self.state_visit_counts[state_key] += 1
 
         info = {
             "colour": colour,
